@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Polar Star Project: alerts from the records</title>
 <id>tag:polar-star,2026:watch</id>
-<updated>2026-11-17T00:00:00Z</updated>
+<updated>2026-11-24T00:00:00Z</updated>
 <link rel="alternate" href="./"/>
 <author><name>Polar Star Project</name></author>
 <entry>
@@ -10,7 +10,7 @@
 <id>tag:polar-star,2026:watch/ice-detention-stats/2026-10-09</id>
 <updated>2026-10-09T00:00:00Z</updated>
 <link href="./"/>
-<summary>ICE's last detention statistics file is dated July 20, 2026: 119 days with no new file when ICE's page was checked on November 16, 2026. Congress asked for this file every two weeks, so about 8 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
+<summary>ICE's last detention statistics file is dated July 20, 2026: 127 days with no new file when ICE's page was checked on November 24, 2026. Congress asked for this file every two weeks, so about 9 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
 </entry>
 <entry>
 <title>Share of people in ICE detention held more than a year</title>
@@ -126,10 +126,10 @@
 </entry>
 <entry>
 <title>Lawsuit, California, CA (2025-11-17)</title>
-<id>tag:polar-star,2026:dispute/683b4f5f96/2026-11-13</id>
-<updated>2026-11-13T00:00:00Z</updated>
+<id>tag:polar-star,2026:dispute/683b4f5f96/2026-11-17</id>
+<updated>2026-11-17T00:00:00Z</updated>
 <link href="./#disp"/>
-<summary>The Justice Department sued California over two 2025 laws that limit face coverings for officers and require them to show identification (United States v. California, C.D. Cal.). Latest on record (2026-11-13): From the court's docket: Judgment Source: https://www.justice.gov/opa/pr/justice-department-files-complaint-challenging-california-mask-ban-and-identification</summary>
+<summary>The Justice Department sued California over two 2025 laws that limit face coverings for officers and require them to show identification (United States v. California, C.D. Cal.). Latest on record (2026-11-17): From the court's docket: ORDER ENTERING PERMANENT INJUNCTION AND DISMISSING ACTION 89 by Judge Christina A. Snyder. It is hereby ORDERED that Defendants the State of California, Rob Bonta, in his official capacity as the Attorney General of the State of California; Gavin Newsom, in his official capacity as Governor of the S Source: https://www.justice.gov/opa/pr/justice-department-files-complaint-challenging-california-mask-ban-and-identification</summary>
 </entry>
 <entry>
 <title>Lawsuit, New Jersey, NJ (2026-02-23)</title>

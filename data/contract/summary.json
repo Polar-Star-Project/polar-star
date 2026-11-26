@@ -1,10 +1,17 @@
 {
- "entities": 549,
- "claims": 572,
+ "entities": 645,
+ "claims": 1122,
  "payee_rows_without_uei": 0,
  "window": {
   "from": "2023-10-01",
   "to": "2026-09-30",
-  "read": "2026-11-16"
+  "read": "2026-11-24"
+ },
+ "assistance": {
+  "93.676": {
+   "awards": 550,
+   "claims": 550,
+   "private_or_no_uei_counted": 0
+  }
  }
 }

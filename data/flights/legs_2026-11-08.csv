@@ -1,0 +1,2 @@
+date,registration,hex,aircraft_type,callsign,departed_utc,arrived_utc,origin,origin_country,origin_certain,dest,dest_country,dest_certain,kind,basis
+2026-11-08,N966AD,ad7274,A321,GXA6113,21:34,23:32,DEN,US,True,AEX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"

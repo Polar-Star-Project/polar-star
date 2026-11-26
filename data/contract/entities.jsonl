@@ -1,6 +1,7 @@
 {"global_id": "uei:C182PM2K1463", "identifiers": {"uei": ["uei:C182PM2K1463"]}, "names": ["LEMOINE DISASTER RECOVERY LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C18ZJMANFKM6", "identifiers": {"uei": ["uei:C18ZJMANFKM6"]}, "names": ["LUTHERAN SOCIAL SERVICES OF METROPOLITAN NEW YORK, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C19UCN8MLRE5", "identifiers": {"uei": ["uei:C19UCN8MLRE5"]}, "names": ["ADVANTIX ENGINEERING CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:C1G1W8U2GQH7", "identifiers": {"uei": ["uei:C1G1W8U2GQH7"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:C1G6S1HJFEQ4", "identifiers": {"uei": ["uei:C1G6S1HJFEQ4"]}, "names": ["RESPONSIVE DEPLOYMENT LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C1QFLXKDG958", "identifiers": {"uei": ["uei:C1QFLXKDG958"]}, "names": ["SURVPATH LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C2TKJFL5CKP7", "identifiers": {"uei": ["uei:C2TKJFL5CKP7"]}, "names": ["WORLD RELIEF CORPORATION OF NATIONAL ASSOCIATION OF EVANGELICALS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -9,6 +10,7 @@
 {"global_id": "uei:C5C8XHL7ZCY5", "identifiers": {"uei": ["uei:C5C8XHL7ZCY5"]}, "names": ["KCI-ACUITY, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C77UAXMKABU5", "identifiers": {"uei": ["uei:C77UAXMKABU5"]}, "names": ["NEW LIFE FOSTER FAMILY AGENCY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C89ALDVJ4VJ3", "identifiers": {"uei": ["uei:C89ALDVJ4VJ3"]}, "names": ["LATIN AMERICAN YOUTH CENTER, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:C8HRU7RMK8J8", "identifiers": {"uei": ["uei:C8HRU7RMK8J8"]}, "names": ["ETHIOPIAN TEWAHEDO SOCIAL SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:C8Q3FR2KA2K8", "identifiers": {"uei": ["uei:C8Q3FR2KA2K8"]}, "names": ["GULF COAST JEWISH FAMILY AND COMMUNITY SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C9R7FV81P3A7", "identifiers": {"uei": ["uei:C9R7FV81P3A7"]}, "names": ["COLORES UNITED"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:C9STCNAJ9YV5", "identifiers": {"uei": ["uei:C9STCNAJ9YV5"]}, "names": ["TRAINING, REHABILITATION, & DEVELOPMENT INSTITUTE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -51,10 +53,14 @@
 {"global_id": "uei:DBEDWRMSZ5A5", "identifiers": {"uei": ["uei:DBEDWRMSZ5A5"]}, "names": ["TEXAS OFFICE OF THE GOVERNOR"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DBL5ZPBLQC11", "identifiers": {"uei": ["uei:DBL5ZPBLQC11"]}, "names": ["OPENING DOORS, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DCJTF4NGTW78", "identifiers": {"uei": ["uei:DCJTF4NGTW78"]}, "names": ["BROWNSVILLE, CITY OF"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:DDAZYVZR46U5", "identifiers": {"uei": ["uei:DDAZYVZR46U5"]}, "names": ["VERMONT AFGHAN ALLIANCE INCORPORATED"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:DDNJR9SNQDU4", "identifiers": {"uei": ["uei:DDNJR9SNQDU4"]}, "names": ["AMERICAN INSTITUTE IN TAIWAN"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:DDPBSANYDMW4", "identifiers": {"uei": ["uei:DDPBSANYDMW4"]}, "names": ["CENTER FOR IMMIGRANTS AND IMMIGRATION SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:DETDHHNUY2C5", "identifiers": {"uei": ["uei:DETDHHNUY2C5"]}, "names": ["CAYUGA HOME FOR CHILDREN"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DFEKRCYPZD84", "identifiers": {"uei": ["uei:DFEKRCYPZD84"]}, "names": ["GEO TRANSPORT, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DGJ7M32ZMKN3", "identifiers": {"uei": ["uei:DGJ7M32ZMKN3"]}, "names": ["ACUITY-CHS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:DHXBKP72SG54", "identifiers": {"uei": ["uei:DHXBKP72SG54"]}, "names": ["CATHOLIC CHARITIES OF LOUISVILLE INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:DJ5ABTJDCU13", "identifiers": {"uei": ["uei:DJ5ABTJDCU13"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:DJACUETFQUL8", "identifiers": {"uei": ["uei:DJACUETFQUL8"]}, "names": ["GOVSMART, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DKFGF41MVR41", "identifiers": {"uei": ["uei:DKFGF41MVR41"]}, "names": ["SEVERANCE SECURITY SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:DKJ1R5ABCN48", "identifiers": {"uei": ["uei:DKJ1R5ABCN48"]}, "names": ["SERCO INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -95,6 +101,7 @@
 {"global_id": "uei:EM7LMJJCF6B7", "identifiers": {"uei": ["uei:EM7LMJJCF6B7"]}, "names": ["FEDERAL EXPRESS CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EMFSYRQHWLM4", "identifiers": {"uei": ["uei:EMFSYRQHWLM4"]}, "names": ["CHENEGA DEFENSE & AEROSPACE SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EMHFNF3LKVM6", "identifiers": {"uei": ["uei:EMHFNF3LKVM6"]}, "names": ["FFF ENTERPRISES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:EMJTMEKN8TR4", "identifiers": {"uei": ["uei:EMJTMEKN8TR4"]}, "names": ["LUTHERAN FAMILY SERVICES IN THE CAROLINAS"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:EMNSGMGP3CP8", "identifiers": {"uei": ["uei:EMNSGMGP3CP8"]}, "names": ["GSS - GOVERNMENT SUPPORT SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EN59W2CED1A5", "identifiers": {"uei": ["uei:EN59W2CED1A5"]}, "names": ["PERSONABLE.COM, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ENR9ZAAGMWJ5", "identifiers": {"uei": ["uei:ENR9ZAAGMWJ5"]}, "names": ["THE KINETIC GROUP SALES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -104,34 +111,44 @@
 {"global_id": "uei:EQCNW8RV7JV1", "identifiers": {"uei": ["uei:EQCNW8RV7JV1"]}, "names": ["NEOSTEK, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ER1GY7796WG8", "identifiers": {"uei": ["uei:ER1GY7796WG8"]}, "names": ["ELDER RESEARCH, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ERPXEMP5LLX9", "identifiers": {"uei": ["uei:ERPXEMP5LLX9"]}, "names": ["CHILD RESCUE COALITION, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ESRTB2X2JTS8", "identifiers": {"uei": ["uei:ESRTB2X2JTS8"]}, "names": ["CATHOLIC CHARITIES WEST MICHIGAN"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:EVY2J1BJUFJ3", "identifiers": {"uei": ["uei:EVY2J1BJUFJ3"]}, "names": ["AFGHAN AMERICAN ALLIANCE OF GEORGIA, CORPORATION"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:EW97MHKPD1P8", "identifiers": {"uei": ["uei:EW97MHKPD1P8"]}, "names": ["TRM LABS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EYK1AZLM8DN3", "identifiers": {"uei": ["uei:EYK1AZLM8DN3"]}, "names": ["THE CHILDREN'S COMMUNITY PROGRAMS OF CONNECTICUT, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EZ3SMGBR74X6", "identifiers": {"uei": ["uei:EZ3SMGBR74X6"]}, "names": ["INTER-CON SECURITY SYSTEMS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:EZEEYT9FDDD5", "identifiers": {"uei": ["uei:EZEEYT9FDDD5"]}, "names": ["EDGE OPS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:F1EUGVJ8BGP6", "identifiers": {"uei": ["uei:F1EUGVJ8BGP6"]}, "names": ["LUTHERAN FAMILY SERVICES OF NEBRASKA INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:F24RPMW58DL3", "identifiers": {"uei": ["uei:F24RPMW58DL3"]}, "names": ["LUTHERAN SOCIAL SERVICES OF THE SOUTH, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:F2B9EJKHL9A4", "identifiers": {"uei": ["uei:F2B9EJKHL9A4"]}, "names": ["PILLARS 4 HUMANITY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:F3BFTPX2GTN9", "identifiers": {"uei": ["uei:F3BFTPX2GTN9"]}, "names": ["INTERNATIONAL COUNCIL FOR REFUGEES AND IMMIGRANTS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:F3UJJU6BFJ69", "identifiers": {"uei": ["uei:F3UJJU6BFJ69"]}, "names": ["SOLV LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:F4EQF8UKA2K5", "identifiers": {"uei": ["uei:F4EQF8UKA2K5"]}, "names": ["ALETHIX, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:F5JZUL8JTEK3", "identifiers": {"uei": ["uei:F5JZUL8JTEK3"]}, "names": ["GLOBAL PRECISION SYSTEMS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:F8GUESLHSWJ7", "identifiers": {"uei": ["uei:F8GUESLHSWJ7"]}, "names": ["GAP SOLUTIONS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:F93GMYJCTJR8", "identifiers": {"uei": ["uei:F93GMYJCTJR8"]}, "names": ["CONSTELLATION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:F9FNM8MD24F3", "identifiers": {"uei": ["uei:F9FNM8MD24F3"]}, "names": ["PACIFIC ASIAN CONSORTIUM IN EMPLOYMENT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FAQYB9J9EA36", "identifiers": {"uei": ["uei:FAQYB9J9EA36"]}, "names": ["CONTINUITY GLOBAL SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:FB7JJSNAJ3H3", "identifiers": {"uei": ["uei:FB7JJSNAJ3H3"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FBRMCGPMN963", "identifiers": {"uei": ["uei:FBRMCGPMN963"]}, "names": ["ENTERPRISE TECHNOLOGY SOLUTIONS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FCJYHNPMDK55", "identifiers": {"uei": ["uei:FCJYHNPMDK55"]}, "names": ["STRATEGIC OPERATIONAL SOLUTIONS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FD9WGFKHHRL4", "identifiers": {"uei": ["uei:FD9WGFKHHRL4"]}, "names": ["CELEEN LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FDMLJDLL2QK3", "identifiers": {"uei": ["uei:FDMLJDLL2QK3"]}, "names": ["UNITED WAY OF SAN ANTONIO AND BEXAR COUNTY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FDNXL5D5KUF3", "identifiers": {"uei": ["uei:FDNXL5D5KUF3"]}, "names": ["DANA SAFETY SUPPLY, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FGKEVGYL3ZF3", "identifiers": {"uei": ["uei:FGKEVGYL3ZF3"]}, "names": ["FLYWHEEL DATA LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:FHD3USLKUC77", "identifiers": {"uei": ["uei:FHD3USLKUC77"]}, "names": ["JEWISH FAMILY SERVICES OF WASHTENAW COUNTY, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FHKLJV1NP651", "identifiers": {"uei": ["uei:FHKLJV1NP651"]}, "names": ["SMITHS DETECTION INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:FJ5MQ7PY5JW6", "identifiers": {"uei": ["uei:FJ5MQ7PY5JW6"]}, "names": ["ETTIE LEE HOMES, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FJLMN2N34M93", "identifiers": {"uei": ["uei:FJLMN2N34M93"]}, "names": ["GARDAWORLD FEDERAL SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FJVDUJQAHDB1", "identifiers": {"uei": ["uei:FJVDUJQAHDB1"]}, "names": ["BETHANY CHRISTIAN SERVICES USA, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FKM2V8CMA8N3", "identifiers": {"uei": ["uei:FKM2V8CMA8N3"]}, "names": ["CREATIVE CORRECTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FMJFFFXHQJ93", "identifiers": {"uei": ["uei:FMJFFFXHQJ93"]}, "names": ["DOMESTIC AND FOREIGN MISSIONARY SOCIETY OF THE PROTESTANT EPISCOPAL CHURCH IN THE USA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:FMX3ANDQWMX5", "identifiers": {"uei": ["uei:FMX3ANDQWMX5"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FPKEMKS2G6D3", "identifiers": {"uei": ["uei:FPKEMKS2G6D3"]}, "names": ["CALLYO 2009 CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FPN9K4TA97H7", "identifiers": {"uei": ["uei:FPN9K4TA97H7"]}, "names": ["SOUTHWEST KEY PROGRAMS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FQ5KVM25RSN9", "identifiers": {"uei": ["uei:FQ5KVM25RSN9"]}, "names": ["FLORENCE CRITTENTON SERVICES OF ORANGE COUNTY, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FQ7MHJBDSZ77", "identifiers": {"uei": ["uei:FQ7MHJBDSZ77"]}, "names": ["FEDRATECH LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FQTSAVNH5876", "identifiers": {"uei": ["uei:FQTSAVNH5876"]}, "names": ["LINCOLN HALL"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:FRG2H9XQUK83", "identifiers": {"uei": ["uei:FRG2H9XQUK83"]}, "names": ["MINNESOTA AFRICAN WOMENS ASSOCIATION"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:FSY4LVSBGWB7", "identifiers": {"uei": ["uei:FSY4LVSBGWB7"]}, "names": ["PALANTIR TECHNOLOGIES INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FT7ER6XRHNU1", "identifiers": {"uei": ["uei:FT7ER6XRHNU1"]}, "names": ["CORRECTIONS CONSULTING SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:FU9LCQB88HK3", "identifiers": {"uei": ["uei:FU9LCQB88HK3"]}, "names": ["RESOLVESOFT, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -151,11 +168,16 @@
 {"global_id": "uei:G6CGLEPPSC85", "identifiers": {"uei": ["uei:G6CGLEPPSC85"]}, "names": ["O2X HUMAN PERFORMANCE, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:G6L9P98J4US8", "identifiers": {"uei": ["uei:G6L9P98J4US8"]}, "names": ["A GREATER LOVE FOSTER FAMILY AGENCY INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:G6PRUPQ33ZM3", "identifiers": {"uei": ["uei:G6PRUPQ33ZM3"]}, "names": ["BURROW GLOBAL JV LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:G88KLJR3KYT5", "identifiers": {"uei": ["uei:G88KLJR3KYT5"]}, "names": ["UNIVERSITY OF SOUTHERN CALIFORNIA"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:G8LCAVK5AVW7", "identifiers": {"uei": ["uei:G8LCAVK5AVW7"]}, "names": ["NORSEMAN INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:G9NEBUJJYE13", "identifiers": {"uei": ["uei:G9NEBUJJYE13"]}, "names": ["THERMO SCIENTIFIC PORTABLE ANALYTICAL INSTRUMENTS INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GA2DPN5PSSP9", "identifiers": {"uei": ["uei:GA2DPN5PSSP9"]}, "names": ["YERKES SOUTH INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:GA9DGWP5CG78", "identifiers": {"uei": ["uei:GA9DGWP5CG78"]}, "names": ["REFUGEE ASSISTANCE ALLIANCE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:GAN4M14A9N45", "identifiers": {"uei": ["uei:GAN4M14A9N45"]}, "names": ["TRIANGLE LAND CONSERVANCY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:GC27EN7RG7K1", "identifiers": {"uei": ["uei:GC27EN7RG7K1"]}, "names": ["WOMEN'S OPPORTUNITIES RESOURCE CENTER"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:GCBXLCS9X287", "identifiers": {"uei": ["uei:GCBXLCS9X287"]}, "names": ["CATHOLIC CHARITIES USA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GD67JZM12S72", "identifiers": {"uei": ["uei:GD67JZM12S72"]}, "names": ["COBWEBS AMERICA INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:GEEUZ91HMYH7", "identifiers": {"uei": ["uei:GEEUZ91HMYH7"]}, "names": ["WESTMINSTER ECONOMIC DEVELOPMENT INITIATIVE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:GEGMCJMMZ634", "identifiers": {"uei": ["uei:GEGMCJMMZ634"]}, "names": ["THE BAPTISTE GROUP, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GFD5CHYBGTH5", "identifiers": {"uei": ["uei:GFD5CHYBGTH5"]}, "names": ["PRUDENTIAL PROTECTIVE SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GFM3CRFKMQN1", "identifiers": {"uei": ["uei:GFM3CRFKMQN1"]}, "names": ["AMAR HEALTH IT, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -164,6 +186,7 @@
 {"global_id": "uei:GGR5TV1UFBV4", "identifiers": {"uei": ["uei:GGR5TV1UFBV4"]}, "names": ["THE DEVEREUX FOUNDATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GGUKWUUBXYR3", "identifiers": {"uei": ["uei:GGUKWUUBXYR3"]}, "names": ["INSIGHT TECHNOLOGY SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GH6GLNLLDX99", "identifiers": {"uei": ["uei:GH6GLNLLDX99"]}, "names": ["HENDRICK INVESTMENTS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:GJ37NWT9LTZ7", "identifiers": {"uei": ["uei:GJ37NWT9LTZ7"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:GJJHZSZVQWR6", "identifiers": {"uei": ["uei:GJJHZSZVQWR6"]}, "names": ["EL PASO, COUNTY OF"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GJMSFBCNMSK3", "identifiers": {"uei": ["uei:GJMSFBCNMSK3"]}, "names": ["ATLANTIC DIVING SUPPLY, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GJPTAMFL4894", "identifiers": {"uei": ["uei:GJPTAMFL4894"]}, "names": ["CHEVIN FLEET SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -178,16 +201,19 @@
 {"global_id": "uei:GS9LV7EPJQ74", "identifiers": {"uei": ["uei:GS9LV7EPJQ74"]}, "names": ["SECURITY INSIGHTS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GVE4KUG6UP95", "identifiers": {"uei": ["uei:GVE4KUG6UP95"]}, "names": ["NAXO LABS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:GWMAY9613LM3", "identifiers": {"uei": ["uei:GWMAY9613LM3"]}, "names": ["OCT CONSULTING LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:H1G7SR89K9E8", "identifiers": {"uei": ["uei:H1G7SR89K9E8"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:H1KHJPJH9R51", "identifiers": {"uei": ["uei:H1KHJPJH9R51"]}, "names": ["FOUR POINTS TECHNOLOGY, L.L.C."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H2A3ZLJ375K1", "identifiers": {"uei": ["uei:H2A3ZLJ375K1"]}, "names": ["DAVID AND MARGARET HOME, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H3UEVKGGU2A4", "identifiers": {"uei": ["uei:H3UEVKGGU2A4"]}, "names": ["CHEVO LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H4H3J7SJCT76", "identifiers": {"uei": ["uei:H4H3J7SJCT76"]}, "names": ["CENTERRA GROUP, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H4HTRFZTL683", "identifiers": {"uei": ["uei:H4HTRFZTL683"]}, "names": ["CHICANOS POR LA CAUSA, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:H4KGPY44SYL8", "identifiers": {"uei": ["uei:H4KGPY44SYL8"]}, "names": ["LANCASTER LEBANON INTERMEDIATE UNIT 13"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:H4WHPLHWHYQ4", "identifiers": {"uei": ["uei:H4WHPLHWHYQ4"]}, "names": ["SK2 LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H5AKPL6N4L96", "identifiers": {"uei": ["uei:H5AKPL6N4L96"]}, "names": ["LEXISNEXIS SPECIAL SERVICES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H5M2KCZCA9M3", "identifiers": {"uei": ["uei:H5M2KCZCA9M3"]}, "names": ["G4S SECURE SOLUTIONS (USA) INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H6NCLMPBP565", "identifiers": {"uei": ["uei:H6NCLMPBP565"]}, "names": ["ROCKWELL AMERICAN SERVICES, LTD."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:H77AVLJNZL46", "identifiers": {"uei": ["uei:H77AVLJNZL46"]}, "names": ["UNITED WAY OF SOUTHWEST NEW MEXICO"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:H8Z9SLKY5NM5", "identifiers": {"uei": ["uei:H8Z9SLKY5NM5"]}, "names": ["INTERNATIONAL INSTITUTE OF METROPOLITAN ST. LOUIS"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:H9HKLAJLBSM3", "identifiers": {"uei": ["uei:H9HKLAJLBSM3"]}, "names": ["ST. PETER - ST. JOSEPH CHILDREN'S HOME"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HAAWKXL2PLE3", "identifiers": {"uei": ["uei:HAAWKXL2PLE3"]}, "names": ["CITY OF ATLANTA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HAFSH1F8QB34", "identifiers": {"uei": ["uei:HAFSH1F8QB34"]}, "names": ["ARDENT GROUP, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -199,6 +225,8 @@
 {"global_id": "uei:HERXJEEWZFL7", "identifiers": {"uei": ["uei:HERXJEEWZFL7"]}, "names": ["KVG LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HFK9V1G2B513", "identifiers": {"uei": ["uei:HFK9V1G2B513"]}, "names": ["MOTOROLA SOLUTIONS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HFLNHFBMBSX7", "identifiers": {"uei": ["uei:HFLNHFBMBSX7"]}, "names": ["CITY OF LAREDO"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:HFMPG1FAMS21", "identifiers": {"uei": ["uei:HFMPG1FAMS21"]}, "names": ["THERE IS HOPE FOSTER FAMILY AGENCY INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:HG5QLSEREAK4", "identifiers": {"uei": ["uei:HG5QLSEREAK4"]}, "names": ["SYRIAN COMMUNITY NETWORK INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:HHG7NL294M57", "identifiers": {"uei": ["uei:HHG7NL294M57"]}, "names": ["MARSELL CONSULTING AND MHS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HHMJF9LPFMD2", "identifiers": {"uei": ["uei:HHMJF9LPFMD2"]}, "names": ["SNA INTERNATIONAL LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HHZZRGNWPL44", "identifiers": {"uei": ["uei:HHZZRGNWPL44"]}, "names": ["SAVVY PROFESSOR LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -212,6 +240,9 @@
 {"global_id": "uei:HVS7JBEK3KG7", "identifiers": {"uei": ["uei:HVS7JBEK3KG7"]}, "names": ["FORA PATHWAYS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:HZK5J5MCMVV6", "identifiers": {"uei": ["uei:HZK5J5MCMVV6"]}, "names": ["GEISSELE AUTOMATICS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:J2DBH63BPDN3", "identifiers": {"uei": ["uei:J2DBH63BPDN3"]}, "names": ["KONIAG IT SYSTEMS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:J3SCHA3WS9G5", "identifiers": {"uei": ["uei:J3SCHA3WS9G5"]}, "names": ["WORKFORCE DEVELOPMENT COUNCIL SNOHOMISH COUNTY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:J456WQSC8MQ6", "identifiers": {"uei": ["uei:J456WQSC8MQ6"]}, "names": ["YOSEMITE COMMUNITY COLLEGE DISTRICT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:J5JDK92V9BF7", "identifiers": {"uei": ["uei:J5JDK92V9BF7"]}, "names": ["CENTER FOR JUVENILE MANAGEMENT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:J7LHKL7E7JJ8", "identifiers": {"uei": ["uei:J7LHKL7E7JJ8"]}, "names": ["HOLITNA CONSTRUCTION, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:J8EZJJDGSGK1", "identifiers": {"uei": ["uei:J8EZJJDGSGK1"]}, "names": ["SATELLITE SERVICES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JASLBM5MJ4K7", "identifiers": {"uei": ["uei:JASLBM5MJ4K7"]}, "names": ["VISTA DEL MAR CHILD AND FAMILY SERVICES"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -219,6 +250,7 @@
 {"global_id": "uei:JCGFHM1L1JX9", "identifiers": {"uei": ["uei:JCGFHM1L1JX9"]}, "names": ["AMERGIS HEALTHCARE STAFFING, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JD35CGEUK584", "identifiers": {"uei": ["uei:JD35CGEUK584"]}, "names": ["DEPENDABLE HEALTH SERVICES, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JDCDV8ZDMGZ4", "identifiers": {"uei": ["uei:JDCDV8ZDMGZ4"]}, "names": ["YOUTH FOR TOMORROW - NEW LIFE CENTER, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:JDNMMSPCYEZ8", "identifiers": {"uei": ["uei:JDNMMSPCYEZ8"]}, "names": ["LAS CUMBRES COMMUNITY SERVICES, INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:JEANDJTZ8HJ3", "identifiers": {"uei": ["uei:JEANDJTZ8HJ3"]}, "names": ["FCN, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JF9KZLKWG4S3", "identifiers": {"uei": ["uei:JF9KZLKWG4S3"]}, "names": ["DNI TREND JOINT VENTURES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JFPEJR7JWHC1", "identifiers": {"uei": ["uei:JFPEJR7JWHC1"]}, "names": ["CATHOLIC CHARITIES OF DALLAS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -234,11 +266,13 @@
 {"global_id": "uei:JMLELBFBDZP9", "identifiers": {"uei": ["uei:JMLELBFBDZP9"]}, "names": ["LIVEVIEW TECHNOLOGIES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JMLKZZ1NL2Z6", "identifiers": {"uei": ["uei:JMLKZZ1NL2Z6"]}, "names": ["THE GEO GROUP, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JMVMGGNJGA29", "identifiers": {"uei": ["uei:JMVMGGNJGA29"]}, "names": ["GOVPLACE, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:JMW6QV2KDEM3", "identifiers": {"uei": ["uei:JMW6QV2KDEM3"]}, "names": ["NEW BRIDGES FOR HAITIAN SUCCESS INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:JP1AJYKRSMC4", "identifiers": {"uei": ["uei:JP1AJYKRSMC4"]}, "names": ["ITC FEDERAL, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JPBVRK5HMA63", "identifiers": {"uei": ["uei:JPBVRK5HMA63"]}, "names": ["ACHIEVE HUMAN SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JQPFGAJ1P7D1", "identifiers": {"uei": ["uei:JQPFGAJ1P7D1"]}, "names": ["RITE OF PASSAGE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JRJYMWG89KJ4", "identifiers": {"uei": ["uei:JRJYMWG89KJ4"]}, "names": ["URBAN STRATEGIES, L.L.C."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JTNLSVRJGFM3", "identifiers": {"uei": ["uei:JTNLSVRJGFM3"]}, "names": ["U.S. BANCORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:JWBHM487RV38", "identifiers": {"uei": ["uei:JWBHM487RV38"]}, "names": ["NUEVO AMANECER LATINO CHILDREN'S SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:JZ2AJ2KAZE17", "identifiers": {"uei": ["uei:JZ2AJ2KAZE17"]}, "names": ["VITAL GROUP SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:JZCEBWLRBZ61", "identifiers": {"uei": ["uei:JZCEBWLRBZ61"]}, "names": ["NEW AMERICAN PATHWAYS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K18HRGF7HW21", "identifiers": {"uei": ["uei:K18HRGF7HW21"]}, "names": ["INSERSO CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -246,6 +280,7 @@
 {"global_id": "uei:K3SLHSEN7965", "identifiers": {"uei": ["uei:K3SLHSEN7965"]}, "names": ["NAFI CONNECTICUT, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K45PLHZ5MMS3", "identifiers": {"uei": ["uei:K45PLHZ5MMS3"]}, "names": ["HIGH PRAIRIE SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K4V5LZ9H16G5", "identifiers": {"uei": ["uei:K4V5LZ9H16G5"]}, "names": ["CELERITY GOVERNMENT SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:K4YJM3QN4JK9", "identifiers": {"uei": ["uei:K4YJM3QN4JK9"]}, "names": ["CATHERINE MCAULEY CENTER"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:K5KCZKYXAYL8", "identifiers": {"uei": ["uei:K5KCZKYXAYL8"]}, "names": ["MORRISON CHILD AND FAMILY SERVICES"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K5RNSKQRA5R5", "identifiers": {"uei": ["uei:K5RNSKQRA5R5"]}, "names": ["FILEONQ, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K5WASFGRFAG5", "identifiers": {"uei": ["uei:K5WASFGRFAG5"]}, "names": ["DATA SYSTEMS ANALYSTS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -254,25 +289,33 @@
 {"global_id": "uei:K87GBMDQNEX8", "identifiers": {"uei": ["uei:K87GBMDQNEX8"]}, "names": ["OMNIPLEX WORLD SERVICES CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K8RNMK1CCQW3", "identifiers": {"uei": ["uei:K8RNMK1CCQW3"]}, "names": ["PARAGON PROFESSIONAL SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:K8W4TFU9L6E4", "identifiers": {"uei": ["uei:K8W4TFU9L6E4"]}, "names": ["NEW YORK CITY OFFICE OF MANAGEMENT & BUDGET"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KAGJRU4LN8K9", "identifiers": {"uei": ["uei:KAGJRU4LN8K9"]}, "names": ["LUTHERAN SOCIAL SERVICES OF THE SOUTHWEST"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:KBQWP4JGA355", "identifiers": {"uei": ["uei:KBQWP4JGA355"]}, "names": ["LOS RIOS COMMUNITY COLLEGE DISTRICT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KCJLLAYLT1B9", "identifiers": {"uei": ["uei:KCJLLAYLT1B9"]}, "names": ["CHAINALYSIS INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KCJVUZCD13K3", "identifiers": {"uei": ["uei:KCJVUZCD13K3"]}, "names": ["TEAM CARNEY, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KDMWHAGLN6D4", "identifiers": {"uei": ["uei:KDMWHAGLN6D4"]}, "names": ["GREATER PORTLAND IMMIGRANT WELCOME CENTER"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KE7ZAT98UBM7", "identifiers": {"uei": ["uei:KE7ZAT98UBM7"]}, "names": ["DAEDALUS AVIATION CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KEAMVMYXAF48", "identifiers": {"uei": ["uei:KEAMVMYXAF48"]}, "names": ["ECLINICALWORKS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KFG8Z3VYJER3", "identifiers": {"uei": ["uei:KFG8Z3VYJER3"]}, "names": ["ALBA CARE SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KJ1HZF2TAFS9", "identifiers": {"uei": ["uei:KJ1HZF2TAFS9"]}, "names": ["BUSINESS OUTREACH CENTER NETWORK, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KJB1WJG4NXS7", "identifiers": {"uei": ["uei:KJB1WJG4NXS7"]}, "names": ["IRON MOUNTAIN INFORMATION MANAGEMENT LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KK3KQ9NC5GK3", "identifiers": {"uei": ["uei:KK3KQ9NC5GK3"]}, "names": ["COMMUNITY REFUGEE AND IMMIGRATION SERVICES INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KL17KL1JD7B9", "identifiers": {"uei": ["uei:KL17KL1JD7B9"]}, "names": ["BONA FIDE CONGLOMERATE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KL5NHJFK1KT6", "identifiers": {"uei": ["uei:KL5NHJFK1KT6"]}, "names": ["INDEV LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KLECEMMPX9V6", "identifiers": {"uei": ["uei:KLECEMMPX9V6"]}, "names": ["IMPERIAL COUNTY WORK TRAINING CENTER, INCORPORATED"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KLZGKXNFVTL4", "identifiers": {"uei": ["uei:KLZGKXNFVTL4"]}, "names": ["CITY OF EL PASO"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KM4CWJRJHM77", "identifiers": {"uei": ["uei:KM4CWJRJHM77"]}, "names": ["SHENANDOAH VALLEY JUVENILE DETENTION HOME"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KMEQKMPV2JN1", "identifiers": {"uei": ["uei:KMEQKMPV2JN1"]}, "names": ["PELICAN SALES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KMH5K9V7S518", "identifiers": {"uei": ["uei:KMH5K9V7S518"]}, "names": ["REGENTS OF THE UNIVERSITY OF CALIFORNIA, SAN FRANCISCO, THE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KMKUAFKECJ83", "identifiers": {"uei": ["uei:KMKUAFKECJ83"]}, "names": ["EXCELLA, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KNKPMDF9EUB8", "identifiers": {"uei": ["uei:KNKPMDF9EUB8"]}, "names": ["CHURCH WORLD SERVICE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KNXQN5KFLPR9", "identifiers": {"uei": ["uei:KNXQN5KFLPR9"]}, "names": ["BHUTANESE COMMUNITY OF CENTRAL OHIO"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KPGEH1F7E1M4", "identifiers": {"uei": ["uei:KPGEH1F7E1M4"]}, "names": ["PROCENTRIX, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KT33KG7P4ER6", "identifiers": {"uei": ["uei:KT33KG7P4ER6"]}, "names": ["CINCINNATI UNION COOPERATIVE INITIATIVE INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:KVMTJANNET58", "identifiers": {"uei": ["uei:KVMTJANNET58"]}, "names": ["GREENBRIER GOVERNMENT SOLUTIONS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KW7MEJXRX4H8", "identifiers": {"uei": ["uei:KW7MEJXRX4H8"]}, "names": ["INALAB CONSULTING, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:KYN9K7FSCVN4", "identifiers": {"uei": ["uei:KYN9K7FSCVN4"]}, "names": ["KONIAG SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:KYWFXJ9FJUS5", "identifiers": {"uei": ["uei:KYWFXJ9FJUS5"]}, "names": ["MIDDLE EASTERN IMMIGRANT AND REFUGEE ALLIANCE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:L2B7QQDWRGB7", "identifiers": {"uei": ["uei:L2B7QQDWRGB7"]}, "names": ["OLD HARBOR SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L2LMMGFF12A3", "identifiers": {"uei": ["uei:L2LMMGFF12A3"]}, "names": ["APTIVE HTG LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L3CNHTLEFS44", "identifiers": {"uei": ["uei:L3CNHTLEFS44"]}, "names": ["SAMARITAS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -281,6 +324,8 @@
 {"global_id": "uei:L41KVW5HYLA7", "identifiers": {"uei": ["uei:L41KVW5HYLA7"]}, "names": ["SUVI GLOBAL SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L4D6NDBWN885", "identifiers": {"uei": ["uei:L4D6NDBWN885"]}, "names": ["TECHOP SOLUTIONS INTERNATIONAL, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L4Z2X1LWYUD5", "identifiers": {"uei": ["uei:L4Z2X1LWYUD5"]}, "names": ["STRATEGIC FACILITY ALLIANCE, L.L.C."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:L53KN8PNVTC5", "identifiers": {"uei": ["uei:L53KN8PNVTC5"]}, "names": ["THE VILLAGE FAMILY SERVICES, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:L7JXPTTD5D18", "identifiers": {"uei": ["uei:L7JXPTTD5D18"]}, "names": ["CATHOLIC CHARITIES OF NE KANSAS INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:L8B6G753K3Y5", "identifiers": {"uei": ["uei:L8B6G753K3Y5"]}, "names": ["ARC - IMPERIAL VALLEY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L8KJCAW6D9D4", "identifiers": {"uei": ["uei:L8KJCAW6D9D4"]}, "names": ["VETS2 SYNERGY LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:L9L8GC2LJNP1", "identifiers": {"uei": ["uei:L9L8GC2LJNP1"]}, "names": ["COMPASS CONNECTIONS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -294,11 +339,14 @@
 {"global_id": "uei:LE5DMBV7HME5", "identifiers": {"uei": ["uei:LE5DMBV7HME5"]}, "names": ["KONIAG PROFESSIONAL SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LF2CZQCKXTL7", "identifiers": {"uei": ["uei:LF2CZQCKXTL7"]}, "names": ["POTOMAC CENTER NORTH INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LFDFJPULHSF5", "identifiers": {"uei": ["uei:LFDFJPULHSF5"]}, "names": ["PKH ENTERPRISES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:LFQHLBLPZQ46", "identifiers": {"uei": ["uei:LFQHLBLPZQ46"]}, "names": ["REFUGEES AND IMMIGRANTS COMMUNITY FOR EMPOWERMENT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:LJ93K5X4BJN7", "identifiers": {"uei": ["uei:LJ93K5X4BJN7"]}, "names": ["BLUEHAWK LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LJDLU7EA4SK1", "identifiers": {"uei": ["uei:LJDLU7EA4SK1"]}, "names": ["BOSTON, CITY OF"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LJZTDJWPG431", "identifiers": {"uei": ["uei:LJZTDJWPG431"]}, "names": ["STEAMPUNK, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LKAAJG8KK4U1", "identifiers": {"uei": ["uei:LKAAJG8KK4U1"]}, "names": ["RELX INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:LL4AD27VXUY9", "identifiers": {"uei": ["uei:LL4AD27VXUY9"]}, "names": ["UNITED WAY OF THE COLUMBIA-WILLAMETTE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:LLCJBDTLK9M7", "identifiers": {"uei": ["uei:LLCJBDTLK9M7"]}, "names": ["HANNA'S HOUSE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:LMJZJSJN6Z85", "identifiers": {"uei": ["uei:LMJZJSJN6Z85"]}, "names": ["REFUGEES HELPING REFUGEES, INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:LMT4KEETLDL5", "identifiers": {"uei": ["uei:LMT4KEETLDL5"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LNGDKXU4TCJ7", "identifiers": {"uei": ["uei:LNGDKXU4TCJ7"]}, "names": ["CUBE ROOT CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LNLJPLNR7GF5", "identifiers": {"uei": ["uei:LNLJPLNR7GF5"]}, "names": ["CITY OF MCALLEN"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -307,18 +355,22 @@
 {"global_id": "uei:LT1AZYC3CXK5", "identifiers": {"uei": ["uei:LT1AZYC3CXK5"]}, "names": ["DIGNARI, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LTMGBJ76B9D8", "identifiers": {"uei": ["uei:LTMGBJ76B9D8"]}, "names": ["APPLIED RESEARCH ASSOCIATES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:LUDNH5K4XQU9", "identifiers": {"uei": ["uei:LUDNH5K4XQU9"]}, "names": ["AKIMA GLOBAL SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:LYECB8MUKCJ3", "identifiers": {"uei": ["uei:LYECB8MUKCJ3"]}, "names": ["MONARCH IMMIGRANT SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:M2NYTB5V2D77", "identifiers": {"uei": ["uei:M2NYTB5V2D77"]}, "names": ["LUTHERAN IMMIGRATION AND REFUGEE SERVICE INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:M46UYYHVH4B1", "identifiers": {"uei": ["uei:M46UYYHVH4B1"]}, "names": ["AFFIGENT, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:M4HVQE2B8AU8", "identifiers": {"uei": ["uei:M4HVQE2B8AU8"]}, "names": ["REFUGEE COMMUNITY PARTNERSHIP INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:M5V7T33FDAZ5", "identifiers": {"uei": ["uei:M5V7T33FDAZ5"]}, "names": ["GOOD NEIGHBOR SETTLEMENT HOUSE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MA2YSN2NQM61", "identifiers": {"uei": ["uei:MA2YSN2NQM61"]}, "names": ["CATHOLIC CHARITIES, ARCHDIOCESE OF SAN ANTONIO, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MA2ZMFR58156", "identifiers": {"uei": ["uei:MA2ZMFR58156"]}, "names": ["BCFS HEALTH AND HUMAN SERVICES"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MBBKMVW4UQN7", "identifiers": {"uei": ["uei:MBBKMVW4UQN7"]}, "names": ["CELLEBRITE INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MCQPHDQN9H14", "identifiers": {"uei": ["uei:MCQPHDQN9H14"]}, "names": ["UNITED MIGRANT OPPORTUNITY SERVICES/UMOS INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MCQSMNWYJBL9", "identifiers": {"uei": ["uei:MCQSMNWYJBL9"]}, "names": ["INTEGRATED FINANCE AND ACCOUNTING SOLUTIONS, LLC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MD59JF9UJM48", "identifiers": {"uei": ["uei:MD59JF9UJM48"]}, "names": ["RING POWER CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MDC5LDZKQAM4", "identifiers": {"uei": ["uei:MDC5LDZKQAM4"]}, "names": ["BLUE TECH INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MDSWM6MB1BH7", "identifiers": {"uei": ["uei:MDSWM6MB1BH7"]}, "names": ["LEIDOS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MDUNMWMF3YT5", "identifiers": {"uei": ["uei:MDUNMWMF3YT5"]}, "names": ["CASCADE CONNECTIONS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ME4ZZVXWP5Y1", "identifiers": {"uei": ["uei:ME4ZZVXWP5Y1"]}, "names": ["BCOMPLEX LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MF4XN9LF1PT1", "identifiers": {"uei": ["uei:MF4XN9LF1PT1"]}, "names": ["BETHANY CHRISTIAN SERVICES OF GEORGIA, INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MG75EJJPLFZ7", "identifiers": {"uei": ["uei:MG75EJJPLFZ7"]}, "names": ["RED CARROT INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MGE1M55J4RM3", "identifiers": {"uei": ["uei:MGE1M55J4RM3"]}, "names": ["PER-GEESH TEKSOL JV, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MHLWVTNDP5B8", "identifiers": {"uei": ["uei:MHLWVTNDP5B8"]}, "names": ["SPECTRUM SECURITY SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -326,17 +378,24 @@
 {"global_id": "uei:MJNJZE4LAHP6", "identifiers": {"uei": ["uei:MJNJZE4LAHP6"]}, "names": ["CHENEGA FACILITIES MANAGEMENT LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MJPAS1BM8HM1", "identifiers": {"uei": ["uei:MJPAS1BM8HM1"]}, "names": ["BROWN POINT FACILITY MANAGEMENT SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MKJGBYTR5MM4", "identifiers": {"uei": ["uei:MKJGBYTR5MM4"]}, "names": ["WIDEPOINT INTEGRATED SOLUTIONS CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ML3SKNTN8AW5", "identifiers": {"uei": ["uei:ML3SKNTN8AW5"]}, "names": ["PARTNERSHIPS FOR TRAUMA RECOVERY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MLM7BJXXQXA9", "identifiers": {"uei": ["uei:MLM7BJXXQXA9"]}, "names": ["BI2 TECHNOLOGIES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MLZVKA7M2219", "identifiers": {"uei": ["uei:MLZVKA7M2219"]}, "names": ["A NEW LEAF, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MM1LLSDF5NU1", "identifiers": {"uei": ["uei:MM1LLSDF5NU1"]}, "names": ["HUMAN MIGRATION INSTITUTE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MMSKCFU39JJ4", "identifiers": {"uei": ["uei:MMSKCFU39JJ4"]}, "names": ["LOGISTICS APPLICATIONS INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MMVWGT1JAQZ6", "identifiers": {"uei": ["uei:MMVWGT1JAQZ6"]}, "names": ["CATHOLIC GUARDIAN SERVICES"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MN1HJ72DTDF9", "identifiers": {"uei": ["uei:MN1HJ72DTDF9"]}, "names": ["COUNTY OF RIVERSIDE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MNH2R27KRAX4", "identifiers": {"uei": ["uei:MNH2R27KRAX4"]}, "names": ["SAN ANTONIO FOOD BANK"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MNH6LYJ3DH97", "identifiers": {"uei": ["uei:MNH6LYJ3DH97"]}, "names": ["ALIGHT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MNV8N37Y5WJ5", "identifiers": {"uei": ["uei:MNV8N37Y5WJ5"]}, "names": ["GLOBAL SECURITY MANAGEMENT AGENCY, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MNXZAXJQTMN6", "identifiers": {"uei": ["uei:MNXZAXJQTMN6"]}, "names": ["COUNTY OF INGHAM"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:MPKJSSVW4GY7", "identifiers": {"uei": ["uei:MPKJSSVW4GY7"]}, "names": ["YOSEMITE COMMUNITY COLLEGE DISTRICT"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MS1BCDHRWS67", "identifiers": {"uei": ["uei:MS1BCDHRWS67"]}, "names": ["AVANI SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MSSQQ551LG41", "identifiers": {"uei": ["uei:MSSQQ551LG41"]}, "names": ["IMPRES TECHNOLOGY SOLUTIONS, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:MTMCML95GNC9", "identifiers": {"uei": ["uei:MTMCML95GNC9"]}, "names": ["INTERNATIONAL INSTITUTE OF NEW ENGLAND, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MW52M4QEDFQ3", "identifiers": {"uei": ["uei:MW52M4QEDFQ3"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MWF1NF9E9375", "identifiers": {"uei": ["uei:MWF1NF9E9375"]}, "names": ["HOMELAND SECURITY AND MANAGEMENT SOLUTIONS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:MXBGNCYDG744", "identifiers": {"uei": ["uei:MXBGNCYDG744"]}, "names": ["BURMESE AMERICAN COMMUNITY INSTITUTE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:MZ63RAG7TX13", "identifiers": {"uei": ["uei:MZ63RAG7TX13"]}, "names": ["NOANK COMMUNITY SUPPORT SERVICES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:N19BZQQSEUV4", "identifiers": {"uei": ["uei:N19BZQQSEUV4"]}, "names": ["KONIAG DATA SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:N1C5QLNPJLS4", "identifiers": {"uei": ["uei:N1C5QLNPJLS4"]}, "names": ["DELL FEDERAL SYSTEMS L.P"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -350,8 +409,11 @@
 {"global_id": "uei:N8MAWLN45HN5", "identifiers": {"uei": ["uei:N8MAWLN45HN5"]}, "names": ["ENVISAGE TECHNOLOGIES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:N9NJK877QJK9", "identifiers": {"uei": ["uei:N9NJK877QJK9"]}, "names": ["GUIDEHOUSE INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NA37S3SKQW65", "identifiers": {"uei": ["uei:NA37S3SKQW65"]}, "names": ["THE ESCAL INSTITUTE OF ADVANCED TECHNOLOGIES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:NBHWWE4H3VD6", "identifiers": {"uei": ["uei:NBHWWE4H3VD6"]}, "names": ["WISCONSIN WORKFORCE TRANSFORMATION INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:NBLJXNCZYR17", "identifiers": {"uei": ["uei:NBLJXNCZYR17"]}, "names": ["LIONBRIDGE GLOBAL SOLUTIONS II INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:NCBNNNMBAEL3", "identifiers": {"uei": ["uei:NCBNNNMBAEL3"]}, "names": ["ECONOMIC AND COMMUNITY DEVELOPMENT INSTITUTE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:NDHBBJ4B1LN5", "identifiers": {"uei": ["uei:NDHBBJ4B1LN5"]}, "names": ["CITY OF CHICAGO"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:NE1NLENL9MU7", "identifiers": {"uei": ["uei:NE1NLENL9MU7"]}, "names": ["NILE SISTERS DEVELOPMENT INITIATIVE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:NEMDM7AC9V68", "identifiers": {"uei": ["uei:NEMDM7AC9V68"]}, "names": ["CLASSIC AIR CHARTER INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NF34JCA2PME3", "identifiers": {"uei": ["uei:NF34JCA2PME3"]}, "names": ["ALPHA OMEGA INTEGRATION LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NG5WN4P7J6T3", "identifiers": {"uei": ["uei:NG5WN4P7J6T3"]}, "names": ["POWER & INSTRUMENTATION SERVICES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -371,11 +433,13 @@
 {"global_id": "uei:NQFJGDLJDLN1", "identifiers": {"uei": ["uei:NQFJGDLJDLN1"]}, "names": ["HAMILTON ENTERPRISES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NSEVGMJ1FHN5", "identifiers": {"uei": ["uei:NSEVGMJ1FHN5"]}, "names": ["BOTACH INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NTJEBGS7AJC1", "identifiers": {"uei": ["uei:NTJEBGS7AJC1"]}, "names": ["KPB SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:NTLHJXM55KZ6", "identifiers": {"uei": ["uei:NTLHJXM55KZ6"]}, "names": ["ARIZONA STATE UNIVERSITY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:NUNVJJM2UYY1", "identifiers": {"uei": ["uei:NUNVJJM2UYY1"]}, "names": ["EMERGENT, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NV46ALUKKSL5", "identifiers": {"uei": ["uei:NV46ALUKKSL5"]}, "names": ["VISTRA COMMUNICATIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NVD1LDF22BG1", "identifiers": {"uei": ["uei:NVD1LDF22BG1"]}, "names": ["ITSC SECURE SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NVU7USSM7U48", "identifiers": {"uei": ["uei:NVU7USSM7U48"]}, "names": ["CHILD CRISIS ARIZONA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:NW6QFTZACWM7", "identifiers": {"uei": ["uei:NW6QFTZACWM7"]}, "names": ["PARAGON SOLUTIONS (US) INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:NWCAN4VJ15L4", "identifiers": {"uei": ["uei:NWCAN4VJ15L4"]}, "names": ["REFUGEE EMPOWERMENT PROGRAM"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:P3LNRFU5L122", "identifiers": {"uei": ["uei:P3LNRFU5L122"]}, "names": ["MANAGED CARE ADVISORS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:P4XNSMKPNGM5", "identifiers": {"uei": ["uei:P4XNSMKPNGM5"]}, "names": ["PRICE MODERN LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:P5HGGKZN8TQ3", "identifiers": {"uei": ["uei:P5HGGKZN8TQ3"]}, "names": ["CPLC TEXAS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -386,12 +450,18 @@
 {"global_id": "uei:PC8MDM9DDWT6", "identifiers": {"uei": ["uei:PC8MDM9DDWT6"]}, "names": ["INGENESIS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PDG7UND3CWN8", "identifiers": {"uei": ["uei:PDG7UND3CWN8"]}, "names": ["GLOBAL RECOVERY GROUP, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PGFUJQE2S778", "identifiers": {"uei": ["uei:PGFUJQE2S778"]}, "names": ["MARSELL WELLNESS CENTER"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:PJCUA3VNN1D5", "identifiers": {"uei": ["uei:PJCUA3VNN1D5"]}, "names": ["HEARTLAND COMMUNITIES INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:PKFBD7MR9Q41", "identifiers": {"uei": ["uei:PKFBD7MR9Q41"]}, "names": ["MID AMERICA REGIONAL COUNCIL"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:PKK6L9KLMYR5", "identifiers": {"uei": ["uei:PKK6L9KLMYR5"]}, "names": ["B.I. INCORPORATED"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PLKJMJKQVMM6", "identifiers": {"uei": ["uei:PLKJMJKQVMM6"]}, "names": ["ETHIOPIAN COMMUNITY DEVELOPMENT COUNCIL, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PN2VP795LLB9", "identifiers": {"uei": ["uei:PN2VP795LLB9"]}, "names": ["ALLIANCE FOR AFRICAN ASSISTANCE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:PRLRAUFLDJJ3", "identifiers": {"uei": ["uei:PRLRAUFLDJJ3"]}, "names": ["GREATER HOPE FOUNDATION FOR CHILDREN, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:PSJHFXBF4GJ9", "identifiers": {"uei": ["uei:PSJHFXBF4GJ9"]}, "names": ["ETHIC TECH, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PVFKXDGJJQZ2", "identifiers": {"uei": ["uei:PVFKXDGJJQZ2"]}, "names": ["TALTON COMMUNICATIONS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:PWDMGS6YP9P3", "identifiers": {"uei": ["uei:PWDMGS6YP9P3"]}, "names": ["A TENDER LOVE AND CARE INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:PWFXCUYM3A33", "identifiers": {"uei": ["uei:PWFXCUYM3A33"]}, "names": ["ARIZONA ALLNATION REFUGEE RESOURCE CENTER"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:PXRBVT33M529", "identifiers": {"uei": ["uei:PXRBVT33M529"]}, "names": ["ISUROON"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:Q14UJLVBLT98", "identifiers": {"uei": ["uei:Q14UJLVBLT98"]}, "names": ["REFUGEE & IMMIGRANT SELF-EMPOWERMENT, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:Q4Z8J7C6DRZ6", "identifiers": {"uei": ["uei:Q4Z8J7C6DRZ6"]}, "names": ["TEYA DIVERSIFIED SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:Q5LJNF15T2R5", "identifiers": {"uei": ["uei:Q5LJNF15T2R5"]}, "names": ["SALIENT CRGT, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:Q6ULESYWUAG6", "identifiers": {"uei": ["uei:Q6ULESYWUAG6"]}, "names": ["SCHATZ PUBLISHING GROUP, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -412,11 +482,13 @@
 {"global_id": "uei:QJYJGH624QN3", "identifiers": {"uei": ["uei:QJYJGH624QN3"]}, "names": ["NATIONALITIES SERVICE CENTER OF PHILADELPHIA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QKELA8U9HRQ1", "identifiers": {"uei": ["uei:QKELA8U9HRQ1"]}, "names": ["EASTERN AIR EXPRESS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QM4EZDV15JL8", "identifiers": {"uei": ["uei:QM4EZDV15JL8"]}, "names": ["L3HARRIS TECHNOLOGIES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:QML2K29A7CR3", "identifiers": {"uei": ["uei:QML2K29A7CR3"]}, "names": ["LA SALLE SCHOOL"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:QPLRBVZTTLM9", "identifiers": {"uei": ["uei:QPLRBVZTTLM9"]}, "names": ["UNITED TACTICAL SYSTEMS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QRM5TFUJ1735", "identifiers": {"uei": ["uei:QRM5TFUJ1735"]}, "names": ["ASSOCIATION OF CERTIFIED ANTI-MONEY LAUNDERING SPECIALISTS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QS7KRGY1LDF6", "identifiers": {"uei": ["uei:QS7KRGY1LDF6"]}, "names": ["HENNEPIN COUNTY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QWGGY6WKJH25", "identifiers": {"uei": ["uei:QWGGY6WKJH25"]}, "names": ["UNITED STATES CONFERENCE OF CATHOLIC BISHOPS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:QXZCQHMKTLA8", "identifiers": {"uei": ["uei:QXZCQHMKTLA8"]}, "names": ["AIRCRAFT TRANSPORT SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:R1EEKCG4F585", "identifiers": {"uei": ["uei:R1EEKCG4F585"]}, "names": ["THE REFUGEE COLLECTIVE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:R2J5U5J96JJ1", "identifiers": {"uei": ["uei:R2J5U5J96JJ1"]}, "names": ["GENCO GENERAL CONTRACTORS OF PUERTO RICO CORP."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:R34HTYQ629L7", "identifiers": {"uei": ["uei:R34HTYQ629L7"]}, "names": ["CATHOLIC CHARITIES - DIOCESE OF LAREDO"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:R5KXGA7V9AL8", "identifiers": {"uei": ["uei:R5KXGA7V9AL8"]}, "names": ["SIG SAUER INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -425,8 +497,10 @@
 {"global_id": "uei:R8JUHEXBCZB9", "identifiers": {"uei": ["uei:R8JUHEXBCZB9"]}, "names": ["ALPHA RECOVERY LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:R98MW4ZKUUK3", "identifiers": {"uei": ["uei:R98MW4ZKUUK3"]}, "names": ["GOVERNMENT ACQUISITIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:RAM6S6BDRQW3", "identifiers": {"uei": ["uei:RAM6S6BDRQW3"]}, "names": ["STOP STICK LTD"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:RBC8LV348G16", "identifiers": {"uei": ["uei:RBC8LV348G16"]}, "names": ["ASYLUMWORKS INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:RDWHWEJZ9ME6", "identifiers": {"uei": ["uei:RDWHWEJZ9ME6"]}, "names": ["INNOVATIVE CONSULTING & MANAGEMENT SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:RE8RHUP7G1H7", "identifiers": {"uei": ["uei:RE8RHUP7G1H7"]}, "names": ["DISTRICT COLUMBIA GOVERNMENT"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:RFJBL58NSGA3", "identifiers": {"uei": ["uei:RFJBL58NSGA3"]}, "names": ["VILLAGE EXCHANGE CENTER, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:RG1VD6RNMXB5", "identifiers": {"uei": ["uei:RG1VD6RNMXB5"]}, "names": ["PARAGON SYSTEMS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:RLG9MXNCHTR5", "identifiers": {"uei": ["uei:RLG9MXNCHTR5"]}, "names": ["TEEL, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:RUJHF55469D6", "identifiers": {"uei": ["uei:RUJHF55469D6"]}, "names": ["BOARD OF CHILD CARE OF THE UNITED METHODIST CHURCH INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -438,6 +512,7 @@
 {"global_id": "uei:S9PQZM9ZTKT7", "identifiers": {"uei": ["uei:S9PQZM9ZTKT7"]}, "names": ["PEGASUS SUPPORT SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SFKFN7RQHNV3", "identifiers": {"uei": ["uei:SFKFN7RQHNV3"]}, "names": ["CHENEGA TRI-SERVICES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SJHANNQ8XZT6", "identifiers": {"uei": ["uei:SJHANNQ8XZT6"]}, "names": ["REVOLUTIONAL, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:SKAFH8WEQ4Z3", "identifiers": {"uei": ["uei:SKAFH8WEQ4Z3"]}, "names": ["THE INTERNATIONAL INSTITUTE OF BUFFALO"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:SKBPY3CHMJB6", "identifiers": {"uei": ["uei:SKBPY3CHMJB6"]}, "names": ["MARYVILLE ACADEMY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SKDNFVJ9K8U3", "identifiers": {"uei": ["uei:SKDNFVJ9K8U3"]}, "names": ["APPLIED INTELLECT LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SL5DUHMP9163", "identifiers": {"uei": ["uei:SL5DUHMP9163"]}, "names": ["SEPTIMO SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -445,14 +520,18 @@
 {"global_id": "uei:SN53TCNKFDF3", "identifiers": {"uei": ["uei:SN53TCNKFDF3"]}, "names": ["VH BLACKINTON & CO INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SQLVDBFQ4SD8", "identifiers": {"uei": ["uei:SQLVDBFQ4SD8"]}, "names": ["WORKWEAR OUTFITTERS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SR5DVLHL3HX3", "identifiers": {"uei": ["uei:SR5DVLHL3HX3"]}, "names": ["GLOBAL ALLIANCE SOLUTIONS FOUNDATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:SU2KAGYY15L4", "identifiers": {"uei": ["uei:SU2KAGYY15L4"]}, "names": ["OHIO CDC ASSOCIATION"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:SW56UKW28L15", "identifiers": {"uei": ["uei:SW56UKW28L15"]}, "names": ["EAGLEGRACE GLOBAL LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:SYHEG33KADN7", "identifiers": {"uei": ["uei:SYHEG33KADN7"]}, "names": ["ROSHEL LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:T3AKBWA7X4H6", "identifiers": {"uei": ["uei:T3AKBWA7X4H6"]}, "names": ["UPWARDLY GLOBAL"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:T4T8AHYNF9V3", "identifiers": {"uei": ["uei:T4T8AHYNF9V3"]}, "names": ["PROFESSIONAL CONTRACT SERVICES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:T821GX5YR7D5", "identifiers": {"uei": ["uei:T821GX5YR7D5"]}, "names": ["ARMAG CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:T91KCP2KDZ52", "identifiers": {"uei": ["uei:T91KCP2KDZ52"]}, "names": ["APPLIED FUNDAMENTALS CONSULTING LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TBW7MGPYURM7", "identifiers": {"uei": ["uei:TBW7MGPYURM7"]}, "names": ["AXON ENTERPRISE, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TDJ4QPRJKSY4", "identifiers": {"uei": ["uei:TDJ4QPRJKSY4"]}, "names": ["BROADPOINT FEDERAL INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TFDRAMZKP3P8", "identifiers": {"uei": ["uei:TFDRAMZKP3P8"]}, "names": ["PERFECT FIT"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:TGWNWSGED383", "identifiers": {"uei": ["uei:TGWNWSGED383"]}, "names": ["WOMEN FOR AFGHAN WOMEN INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:TL1GXSM5USD7", "identifiers": {"uei": ["uei:TL1GXSM5USD7"]}, "names": ["FAMILY HEALTH CENTERS OF SAN DIEGO INC"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:TLSDQXVD51D7", "identifiers": {"uei": ["uei:TLSDQXVD51D7"]}, "names": ["RANGER LAND SYSTEMS, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TPX8Q4RBBYK4", "identifiers": {"uei": ["uei:TPX8Q4RBBYK4"]}, "names": ["GLOCK, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TQ2KDQLRL8F1", "identifiers": {"uei": ["uei:TQ2KDQLRL8F1"]}, "names": ["BAHFED CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -463,8 +542,10 @@
 {"global_id": "uei:TR6FT4XBRGN8", "identifiers": {"uei": ["uei:TR6FT4XBRGN8"]}, "names": ["CINKA CONSTRUCTION & CONSULTING SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TRJ2YRVP4A26", "identifiers": {"uei": ["uei:TRJ2YRVP4A26"]}, "names": ["PEN-LINK, LTD"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TRT5JBUD3WM1", "identifiers": {"uei": ["uei:TRT5JBUD3WM1"]}, "names": ["ALTANA TECHNOLOGIES USG INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:TSQ3CMB85GR1", "identifiers": {"uei": ["uei:TSQ3CMB85GR1"]}, "names": ["COMMONPOINT NY, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:TW9WHRB69KA5", "identifiers": {"uei": ["uei:TW9WHRB69KA5"]}, "names": ["THE IMMIGRANT AND REFUGEE COMMUNITY ORGANIZATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:TWJJLKD99KB7", "identifiers": {"uei": ["uei:TWJJLKD99KB7"]}, "names": ["AMDEX CORPORATION"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:U4FCEBCRNNY7", "identifiers": {"uei": ["uei:U4FCEBCRNNY7"]}, "names": ["ARK HOMES FOSTER FAMILY AGENCY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:U78CMQZJ63D1", "identifiers": {"uei": ["uei:U78CMQZJ63D1"]}, "names": ["DE LA PAZ CLEANING & RENTAL SERVICE LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:UER4AJLUB8D5", "identifiers": {"uei": ["uei:UER4AJLUB8D5"]}, "names": ["THUNDERCAT TECHNOLOGY, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:UGZBFLT3JCG4", "identifiers": {"uei": ["uei:UGZBFLT3JCG4"]}, "names": ["REFUGEE CONGRESS"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -473,18 +554,23 @@
 {"global_id": "uei:UR5TFK3LAVL5", "identifiers": {"uei": ["uei:UR5TFK3LAVL5"]}, "names": ["FEDERAL RESOURCES SUPPLY COMPANY, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:UTPDQS1LJBA5", "identifiers": {"uei": ["uei:UTPDQS1LJBA5"]}, "names": ["BLUE TACTICAL, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:UWP6G73WBGG9", "identifiers": {"uei": ["uei:UWP6G73WBGG9"]}, "names": ["COMMUNITY SPONSORSHIP HUB, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:UZQMFED3NAU6", "identifiers": {"uei": ["uei:UZQMFED3NAU6"]}, "names": ["PIONEER HUMAN SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:V2QBKNNM3WP8", "identifiers": {"uei": ["uei:V2QBKNNM3WP8"]}, "names": ["TRINITY YOUTH SERVICES"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:V2UPEMBKN6T4", "identifiers": {"uei": ["uei:V2UPEMBKN6T4"]}, "names": ["CENTER FOR FAMILY SERVICES INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:V2ZBS5GE8GJ4", "identifiers": {"uei": ["uei:V2ZBS5GE8GJ4"]}, "names": ["CHENEGA MISSION OPERATIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:V36CWGK7TWS1", "identifiers": {"uei": ["uei:V36CWGK7TWS1"]}, "names": ["EG&R ENGINEERING PC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:V3WCCSNVYD24", "identifiers": {"uei": ["uei:V3WCCSNVYD24"]}, "names": ["FORTIS NATIVE GROUP LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:V45JGNE6SCZ5", "identifiers": {"uei": ["uei:V45JGNE6SCZ5"]}, "names": ["HIP OF SPOKANE COUNTY"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:V8BGUPM84WL7", "identifiers": {"uei": ["uei:V8BGUPM84WL7"]}, "names": ["BUILDING BRIDGES FOSTER FAMILY AGENCY"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:VGKBUJHLCD91", "identifiers": {"uei": ["uei:VGKBUJHLCD91"]}, "names": ["JOURNEY'S END REFUGEE SERVICES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:VH4RGBBMUMP1", "identifiers": {"uei": ["uei:VH4RGBBMUMP1"]}, "names": ["CREDENCE DYNAMO SOLUTIONS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:VKHRRMJ4A264", "identifiers": {"uei": ["uei:VKHRRMJ4A264"]}, "names": ["ALLIANCE FOR MULTICULTURAL COMMUNITY SERVICES (AMCS)"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:VM3QMKZQ9JC4", "identifiers": {"uei": ["uei:VM3QMKZQ9JC4"]}, "names": ["JEWISH CHILD CARE ASSOCIATION OF NEW YORK"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:VQK9LJAHKKD5", "identifiers": {"uei": ["uei:VQK9LJAHKKD5"]}, "names": ["JESUIT REFUGEE SERVICE USA"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:VSF3D5VZABZ5", "identifiers": {"uei": ["uei:VSF3D5VZABZ5"]}, "names": ["ORIGIN INVESTIGATIONS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:VSPND4K15ZD9", "identifiers": {"uei": ["uei:VSPND4K15ZD9"]}, "names": ["SHILOH TREATMENT CENTER INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:VYA1CTLLYL87", "identifiers": {"uei": ["uei:VYA1CTLLYL87"]}, "names": ["HOLY FAMILY INSTITUTE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:VYJKCDDX9G95", "identifiers": {"uei": ["uei:VYJKCDDX9G95"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:VYUMS7L1EGL1", "identifiers": {"uei": ["uei:VYUMS7L1EGL1"]}, "names": ["STARSIDE SECURITY & INVESTIGATION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:W1KTDYYP2SD6", "identifiers": {"uei": ["uei:W1KTDYYP2SD6"]}, "names": ["RECOVERY SOLUTIONS OF SOUTH CAROLINA, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:W32AQK4BCKG3", "identifiers": {"uei": ["uei:W32AQK4BCKG3"]}, "names": ["CASTLE HILL PARTNERS, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -499,6 +585,7 @@
 {"global_id": "uei:WLZML2ZZKFU6", "identifiers": {"uei": ["uei:WLZML2ZZKFU6"]}, "names": ["AT&T ENTERPRISES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:WMB4N3A54287", "identifiers": {"uei": ["uei:WMB4N3A54287"]}, "names": ["VALOR NETWORK, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:WN3FDXV6XD13", "identifiers": {"uei": ["uei:WN3FDXV6XD13"]}, "names": ["BETHANY HOME, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:WSH3Y3RHM3A9", "identifiers": {"uei": ["uei:WSH3Y3RHM3A9"]}, "names": ["NEW AMERICAN ASSOCIATION OF MASSACHUSETTS, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:WUJYJNCB92W5", "identifiers": {"uei": ["uei:WUJYJNCB92W5"]}, "names": ["INTERNATIONAL CARTRIDGE CORP"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:WX5JXZDE7QN5", "identifiers": {"uei": ["uei:WX5JXZDE7QN5"]}, "names": ["LIBERTY WILDERNESS CROSSROADS CAMP, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:WXX7HLZPXER6", "identifiers": {"uei": ["uei:WXX7HLZPXER6"]}, "names": ["ABBOTT HOUSE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -506,6 +593,7 @@
 {"global_id": "uei:WYZXSVNJ3S87", "identifiers": {"uei": ["uei:WYZXSVNJ3S87"]}, "names": ["ACUITY INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:X2YBWXNFGC45", "identifiers": {"uei": ["uei:X2YBWXNFGC45"]}, "names": ["THOMSON REUTERS SPECIAL SERVICES LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:X4DERM4CJSN1", "identifiers": {"uei": ["uei:X4DERM4CJSN1"]}, "names": ["MISSION BORDER HOPE"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:X6ZKDKCP5AR3", "identifiers": {"uei": ["uei:X6ZKDKCP5AR3"]}, "names": ["ECDC ENTERPRISE DEVELOPMENT GROUP"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:XB2BWDUTN7A6", "identifiers": {"uei": ["uei:XB2BWDUTN7A6"]}, "names": ["ELLIPTIC INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:XBL5RDNQYX19", "identifiers": {"uei": ["uei:XBL5RDNQYX19"]}, "names": ["CATHOLIC CHARITIES OF THE ARCHDIOCESE OF MIAMI, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:XD6PZ3H92U27", "identifiers": {"uei": ["uei:XD6PZ3H92U27"]}, "names": ["JOSE ERNESTO SALAZAR, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -525,8 +613,10 @@
 {"global_id": "uei:Y5U3BSK2G389", "identifiers": {"uei": ["uei:Y5U3BSK2G389"]}, "names": ["ACQUISITION LOGISTICS LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:Y8ABCWTEM4Y5", "identifiers": {"uei": ["uei:Y8ABCWTEM4Y5"]}, "names": ["LUTHERAN SERVICES FLORIDA, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:YAA2G7MSDK57", "identifiers": {"uei": ["uei:YAA2G7MSDK57"]}, "names": ["INTEGRATED SECURITY TECHNOLOGIES, INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:YJEPH2ZX99F5", "identifiers": {"uei": ["uei:YJEPH2ZX99F5"]}, "names": ["MOMAND FOUNDATION"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:YLE5AAYNVPK6", "identifiers": {"uei": ["uei:YLE5AAYNVPK6"]}, "names": ["NOBLE SUPPLY & LOGISTICS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:YMJWCZNHVLN9", "identifiers": {"uei": ["uei:YMJWCZNHVLN9"]}, "names": ["J.P. INDUSTRIES, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:YNL3AKNCTAV7", "identifiers": {"uei": ["uei:YNL3AKNCTAV7"]}, "names": ["REFUGEE AND IMMIGRANT ASSISTANCE CENTER, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:YPABB25UK1L3", "identifiers": {"uei": ["uei:YPABB25UK1L3"]}, "names": ["DELTA POINT LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:YQ7JUXEFJYY3", "identifiers": {"uei": ["uei:YQ7JUXEFJYY3"]}, "names": ["JBW PKS JV LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:YRC9C2Z99C53", "identifiers": {"uei": ["uei:YRC9C2Z99C53"]}, "names": ["YUKON 11, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
@@ -537,13 +627,19 @@
 {"global_id": "uei:Z2HCDA277BT8", "identifiers": {"uei": ["uei:Z2HCDA277BT8"]}, "names": ["AMIVERO LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:Z4UXD1X1HL99", "identifiers": {"uei": ["uei:Z4UXD1X1HL99"]}, "names": ["PEOPLE WHO THINK, L.L.C."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:Z78DJNKYJ2K5", "identifiers": {"uei": ["uei:Z78DJNKYJ2K5"]}, "names": ["DYNAMIC SYSTEMS INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:Z9ZXTM2Z54X8", "identifiers": {"uei": ["uei:Z9ZXTM2Z54X8"]}, "names": ["INTERNATIONAL RESCUE COMMITTEE, INC."], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZDN8V5GKJ959", "identifiers": {"uei": ["uei:ZDN8V5GKJ959"]}, "names": ["CRITICAL RESPONSE STRATEGIES, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZDQKRAJ71K78", "identifiers": {"uei": ["uei:ZDQKRAJ71K78"]}, "names": ["ASIAN ASSOCIATION OF UTAH"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZE2JVFS8ML75", "identifiers": {"uei": ["uei:ZE2JVFS8ML75"]}, "names": ["RESPONSE AI SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZH8ACM4ZWDL7", "identifiers": {"uei": ["uei:ZH8ACM4ZWDL7"]}, "names": ["METAPHASE CONSULTING LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZHJYA5NN32Z5", "identifiers": {"uei": ["uei:ZHJYA5NN32Z5"]}, "names": ["MVM, INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZHVAW86N4J44", "identifiers": {"uei": ["uei:ZHVAW86N4J44"]}, "names": ["CYNWAVE SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZJ9HA84KDTJ9", "identifiers": {"uei": ["uei:ZJ9HA84KDTJ9"]}, "names": ["GUARDIAN CENTERS OF GEORGIA, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZKTGRL7XJNN3", "identifiers": {"uei": ["uei:ZKTGRL7XJNN3"]}, "names": ["BLUEGRASS COMMUNITY & TECHNICAL COLLEGE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZNP3WJKLFEW3", "identifiers": {"uei": ["uei:ZNP3WJKLFEW3"]}, "names": ["HUMANGO SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
-{"global_id": "uei:ZNWLBCD4KMS9", "identifiers": {"uei": ["uei:ZNWLBCD4KMS9"]}, "names": ["ASIAN SERVICES IN ACTION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZNWLBCD4KMS9", "identifiers": {"uei": ["uei:ZNWLBCD4KMS9"]}, "names": ["ALLIED SERVICES IN ACTION INC", "ASIAN SERVICES IN ACTION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZNZBBWBJQC58", "identifiers": {"uei": ["uei:ZNZBBWBJQC58"]}, "names": ["SEAMEN'S SOCIETY FOR CHILDREN AND FAMILIES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
+{"global_id": "uei:ZRF2LJJ89FU7", "identifiers": {"uei": ["uei:ZRF2LJJ89FU7"]}, "names": ["SOMALI FAMILY SERVICE OF SAN DIEGO"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZX23KR32ZH32", "identifiers": {"uei": ["uei:ZX23KR32ZH32"]}, "names": ["CADUCEUS INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZXJMLJNNRBK1", "identifiers": {"uei": ["uei:ZXJMLJNNRBK1"]}, "names": ["A TO Z MANAGEMENT CONSULTING, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZYA3HFMGVVH4", "identifiers": {"uei": ["uei:ZYA3HFMGVVH4"]}, "names": ["KAREN SOCIETY OF BUFFALO"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
