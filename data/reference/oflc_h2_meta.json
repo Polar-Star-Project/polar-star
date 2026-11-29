@@ -1,0 +1,147 @@
+{
+ "files": {
+  "H-2A FY2026": {
+   "url": "https://www.dol.gov/media/H-2A_Disclosure_Data_FY2026_Q4.xlsx",
+   "file": "H-2A_Disclosure_Data_FY2026_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 83790384
+  },
+  "H-2B FY2026": {
+   "url": "https://www.dol.gov/media/H-2B_Disclosure_Data_FY2026_Q4.xlsx",
+   "file": "H-2B_Disclosure_Data_FY2026_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 76982574
+  },
+  "H-2A FY2024": {
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/H-2A_Disclosure_Data_FY2024_Q4.xlsx",
+   "file": "H-2A_Disclosure_Data_FY2024_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 20698562
+  },
+  "H-2A FY2025": {
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/H-2A_Disclosure_Data_FY2025_Q4.xlsx",
+   "file": "H-2A_Disclosure_Data_FY2025_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 80636352
+  },
+  "H-2B FY2024": {
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/H-2B_Disclosure_FY2024_Q4.xlsx",
+   "file": "H-2B_Disclosure_FY2024_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 55032249
+  },
+  "H-2B FY2025": {
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/H-2B_Disclosure_Data_FY2025_Q4.xlsx",
+   "file": "H-2B_Disclosure_Data_FY2025_Q4.xlsx",
+   "quarter": "4",
+   "bytes": 70882380
+  }
+ },
+ "years": {
+  "H-2A FY2026": {
+   "rows": 24259,
+   "statuses": {
+    "Determination Issued - Certification": 19157,
+    "Determination Issued - Certification (Expired)": 4479,
+    "Determination Issued - Denied": 162,
+    "Determination Issued - Partial Certification": 53,
+    "Determination Issued - Partial Certification (Expired)": 21,
+    "Determination Issued - Withdrawn": 387
+   },
+   "quarter": "4",
+   "workers_certified": 435980,
+   "employers": 16354,
+   "employers_named": 13283,
+   "employers_left_out_as_private_people": 3071,
+   "applications_with_more_worksites": 12363
+  },
+  "H-2B FY2026": {
+   "rows": 20741,
+   "statuses": {
+    "Determination Issued - Certification": 14035,
+    "Determination Issued - Certification (Returned)": 1343,
+    "Determination Issued - Denied": 1232,
+    "Determination Issued - Partial Certification": 287,
+    "Determination Issued - Partial Certification (Returned)": 21,
+    "Determination Issued - Rejected": 74,
+    "Withdrawn": 3749
+   },
+   "quarter": "4",
+   "workers_certified": 266330,
+   "employers": 10232,
+   "employers_named": 9719,
+   "employers_left_out_as_private_people": 513,
+   "applications_with_more_worksites": 13907
+  },
+  "H-2A FY2024": {
+   "rows": 22621,
+   "statuses": {
+    "Determination Issued - Certification": 22118,
+    "Determination Issued - Denied": 158,
+    "Determination Issued - Partial Certification": 54,
+    "Determination Issued - Withdrawn": 291
+   },
+   "quarter": "4",
+   "workers_certified": 384865,
+   "employers": 14450,
+   "employers_named": 11658,
+   "employers_left_out_as_private_people": 2792,
+   "applications_with_more_worksites": 11831
+  },
+  "H-2A FY2025": {
+   "rows": 24526,
+   "statuses": {
+    "Determination Issued - Certification": 12888,
+    "Determination Issued - Certification (Expired)": 10479,
+    "Determination Issued - Denied": 148,
+    "Determination Issued - Partial Certification": 31,
+    "Determination Issued - Partial Certification (Expired)": 26,
+    "Determination Issued - Withdrawn": 954
+   },
+   "quarter": "4",
+   "workers_certified": 398059,
+   "employers": 15108,
+   "employers_named": 12265,
+   "employers_left_out_as_private_people": 2843,
+   "applications_with_more_worksites": 12810
+  },
+  "H-2B FY2024": {
+   "rows": 17674,
+   "statuses": {
+    "Determination Issued - Certification": 13462,
+    "Determination Issued - Certification (Returned)": 428,
+    "Determination Issued - Denied": 1571,
+    "Determination Issued - Partial Certification": 244,
+    "Determination Issued - Partial Certification (Returned)": 5,
+    "Determination Issued - Rejected": 81,
+    "Withdrawn": 1883
+   },
+   "quarter": "4",
+   "workers_certified": 243798,
+   "employers": 10050,
+   "employers_named": 9490,
+   "employers_left_out_as_private_people": 560,
+   "applications_with_more_worksites": 10310
+  },
+  "H-2B FY2025": {
+   "rows": 17553,
+   "statuses": {
+    "Determination Issued - Certification": 13199,
+    "Determination Issued - Certification (Returned)": 351,
+    "Determination Issued - Denied": 1221,
+    "Determination Issued - Partial Certification": 294,
+    "Determination Issued - Partial Certification (Returned)": 6,
+    "Determination Issued - Rejected": 86,
+    "Withdrawn": 2396
+   },
+   "quarter": "4",
+   "workers_certified": 232434,
+   "employers": 9881,
+   "employers_named": 9344,
+   "employers_left_out_as_private_people": 537,
+   "applications_with_more_worksites": 11066
+  }
+ },
+ "read": "2026-11-28",
+ "not_read": []
+}

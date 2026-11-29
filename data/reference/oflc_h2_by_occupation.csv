@@ -1,0 +1,1199 @@
+program|fiscal_year|quarter|soc_code|soc_title|applications|certified|workers_certified
+H-2A|2024|4|11-3012.00|Administrative Services Managers|1|0|0
+H-2A|2024|4|11-9013.00|Farmers, Ranchers, and Other Agricultural Managers|5|3|6
+H-2A|2024|4|13-1074.00|Farm Labor Contractors|8|7|528
+H-2A|2024|4|19-1013.00|Soil and Plant Scientists|1|1|1
+H-2A|2024|4|19-4012|Agricultural Technicians|1|0|0
+H-2A|2024|4|19-4012.00|Agricultural Technicians|4|4|11
+H-2A|2024|4|35-2012|Cooks, Institution and Cafeteria|1|1|1
+H-2A|2024|4|35-2012.00|Cooks, Institution and Cafeteria|17|17|48
+H-2A|2024|4|35-2019.00|Cooks, All Other|2|2|5
+H-2A|2024|4|35-2021.00|Food Preparation Workers|9|9|61
+H-2A|2024|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|1|1|10
+H-2A|2024|4|37-2012.00|Maids and Housekeeping Cleaners.|1|1|14
+H-2A|2024|4|37-3011.00|Landscaping and Groundskeeping Workers|2|2|2
+H-2A|2024|4|37-3012|Pesticide Handlers, Sprayers, and Applicators, Vegetation|2|1|1
+H-2A|2024|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|20|20|172
+H-2A|2024|4|39-2011|Animal Trainers|1|1|6
+H-2A|2024|4|39-2011.00|Animal Trainers|5|4|15
+H-2A|2024|4|39-7011.00|Tour Guides and Escorts|1|0|0
+H-2A|2024|4|41-1011.00|First-Line Supervisors of Retail Sales Workers|1|1|1
+H-2A|2024|4|43-4161.00|Human Resources Assistants, Except Payroll and Timekeeping|1|1|2
+H-2A|2024|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|2|2|5
+H-2A|2024|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|8|8|9
+H-2A|2024|4|43-9061.00|Office Clerks, General|2|2|2
+H-2A|2024|4|45-1011|First-Line Supervisors of Farming, Fishing, and Forestry Workers|3|3|6
+H-2A|2024|4|45-1011.00|First-Line Supervisors of Farming, Fishing, and Forestry Workers|120|117|443
+H-2A|2024|4|45-2011.00|Agricultural Inspectors|3|3|18
+H-2A|2024|4|45-2021.00|Animal Breeders|1|1|3
+H-2A|2024|4|45-2041|Agricultural Equipment Operator|1|1|5
+H-2A|2024|4|45-2041.00|Graders and Sorters, Agricultural Products|95|91|1241
+H-2A|2024|4|45-2091|Agricultural Equipment Operators|45|44|225
+H-2A|2024|4|45-2091.00|Agricultural Equipment Operators|5350|5260|31612
+H-2A|2024|4|45-2092|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|40|39|493
+H-2A|2024|4|45-2092'00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|1|1|6
+H-2A|2024|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|11773|11569|318794
+H-2A|2024|4|45-2092.02|Farmworkers and laborers, crop|5|4|252
+H-2A|2024|4|45-2093|Farmworkers, Farm, Ranch, and Aquacultural Animals|16|15|136
+H-2A|2024|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|3688|3595|17902
+H-2A|2024|4|45-2093300|Farmworkers, Farm, Ranch, and Aquacultural Animals|1|1|4
+H-2A|2024|4|45-2099.00|Agricultural Workers, All Other|15|9|55
+H-2A|2024|4|45-4011.00|Forest and Conservation Workers|1|0|0
+H-2A|2024|4|45-4022.00|Logging Equipment Operators|25|25|79
+H-2A|2024|4|47-2031.00|Carpenters|9|9|11
+H-2A|2024|4|47-2061|Construction Laborers|4|4|32
+H-2A|2024|4|47-2061.00|Construction Laborers|187|181|2296
+H-2A|2024|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|5|4|15
+H-2A|2024|4|47-2111.00|Electricians|1|1|1
+H-2A|2024|4|47-3012.00|Helpers--Carpenters|19|19|336
+H-2A|2024|4|47-3013.00|Helpers--Electricians|4|3|16
+H-2A|2024|4|47-3019.00|Helpers, Construction Trades, All Other|3|3|76
+H-2A|2024|4|47-4031|Fence Erectors|3|3|11
+H-2A|2024|4|47-4031.00|Fence Erectors|19|17|128
+H-2A|2024|4|47-4099.00|Construction and Related Workers, All Other|1|0|0
+H-2A|2024|4|49-2092.00|Electric Motor, Power Tool, and Related Repairers|1|1|13
+H-2A|2024|4|49-3023.00|Automotive Service Technicians and Mechanics|1|1|1
+H-2A|2024|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|2|2|15
+H-2A|2024|4|49-3041|Farm Equipment Mechanics and Service Technicians|3|3|4
+H-2A|2024|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|127|125|391
+H-2A|2024|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|3|3|7
+H-2A|2024|4|49-9071.00|Maintenance and Repair Workers, General|17|17|93
+H-2A|2024|4|49-9095|Manufactured Building and Mobile home Installers|1|1|40
+H-2A|2024|4|49-9095.00|Manufactured Building and Mobile Home Installers|2|2|54
+H-2A|2024|4|49-9098|Helper - Installation, Maintenance, and Repair Worker|1|1|1
+H-2A|2024|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|38|37|533
+H-2A|2024|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|1|1|1
+H-2A|2024|4|51-3021.00|Butchers and Meat Cutters|2|2|18
+H-2A|2024|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|9|9|122
+H-2A|2024|4|51-3023.00|Slaughterers and Meat Packers|1|1|21
+H-2A|2024|4|51-4121|Welders, Cutters, Solderers, and Brazers|1|1|3
+H-2A|2024|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|5|4|12
+H-2A|2024|4|51-9011.00|Chemical Equipment Operators and Tenders|1|1|1
+H-2A|2024|4|51-9012.00|Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders|1|1|1
+H-2A|2024|4|51-9198.00|Helpers--Production Workers|4|4|91
+H-2A|2024|4|53-2012|Commercial Pilots|1|1|1
+H-2A|2024|4|53-2012.00|Commercial Pilots|6|5|26
+H-2A|2024|4|53-3032|Heavy and Tractor Trailer Truck Drivers|16|16|101
+H-2A|2024|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|454|441|5515
+H-2A|2024|4|53-3033|light truck driver|1|1|7
+H-2A|2024|4|53-3033.00|Light Truck Drivers|29|27|129
+H-2A|2024|4|53-3052.00|Bus Drivers, Transit and Intercity|24|23|84
+H-2A|2024|4|53-3053|Shuttle Drivers and Chauffeurs|15|15|95
+H-2A|2024|4|53-3053.00|Shuttle Drivers and Chauffeurs|295|291|1790
+H-2A|2024|4|53-6032|Aircraft Service Attendants|3|3|10
+H-2A|2024|4|53-6032.00|Aircraft Service Attendants|1|1|4
+H-2A|2024|4|53-7021.00|Crane and Tower Operators|1|1|1
+H-2A|2024|4|53-7061|Cleaner of Vehicles and Equipment|1|1|10
+H-2A|2024|4|53-7061.00|Cleaners of Vehicles and Equipment|1|1|20
+H-2A|2024|4|53-7062|Laborers and Freight, Stock, and Material Movers, Hand|1|1|3
+H-2A|2024|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|2|2|43
+H-2A|2024|4|53-7064|Packers and Packagers, Hand|1|1|7
+H-2A|2024|4|53-7064.00|Packers and Packagers, Hand|14|14|501
+H-2A|2025|4|11-9013.00|Farmers, Ranchers, and Other Agricultural Managers|17|10|126
+H-2A|2025|4|11-9021.00|Construction Managers|1|0|0
+H-2A|2025|4|13-1074.00|Farm Labor Contractors|3|1|14
+H-2A|2025|4|19-1013.00|Soil and Plant Scientists|2|2|3
+H-2A|2025|4|19-4012|Agricultural Technician|1|1|1
+H-2A|2025|4|19-4012.00|Agricultural Technicians|5|5|13
+H-2A|2025|4|35-2012.00|Cooks, Institution and Cafeteria|14|14|43
+H-2A|2025|4|35-2021.00|Food Preparation Workers|12|12|74
+H-2A|2025|4|37-1012.00|First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers|1|0|0
+H-2A|2025|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|3|3|14
+H-2A|2025|4|37-2012|Maids and Housekeeping Cleaners|1|1|2
+H-2A|2025|4|37-2012.00|Maids and Housekeeping Cleaners|2|2|32
+H-2A|2025|4|37-3011.00|Landscaping and Groundskeeping Workers|5|3|7
+H-2A|2025|4|37-3012|Pesticide Handlers, Sprayers, and Applicators, Vegetation|2|2|4
+H-2A|2025|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|14|13|19
+H-2A|2025|4|37-3013.00|Tree Trimmers and Pruners|1|0|0
+H-2A|2025|4|39-2011|Animal Trainers|1|0|0
+H-2A|2025|4|39-2011.00|Animal Trainers|2|2|13
+H-2A|2025|4|41-1011.00|First-Line Supervisors of Retail Sales Workers|1|1|1
+H-2A|2025|4|43-4161.00|Human Resources Assistants, Except Payroll and Timekeeping|1|1|2
+H-2A|2025|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|2|2|5
+H-2A|2025|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|7|7|8
+H-2A|2025|4|43-6014.00|Secretaries and Administrative Assistants, Except Legal, Medical, and Executive|1|1|1
+H-2A|2025|4|43-9061.00|Office Clerks, General|12|9|11
+H-2A|2025|4|45-1011|First-Line Supervisors of Farming, Fishing, and Forestry Workers|1|1|1
+H-2A|2025|4|45-1011.00|First-Line Supervisors of Farming, Fishing, and Forestry Workers|115|113|366
+H-2A|2025|4|45-2011.00|Agricultural Inspectors|7|7|32
+H-2A|2025|4|45-2021.00|Animal Breeders|3|2|8
+H-2A|2025|4|45-2041|Graders and Sorters|1|1|3
+H-2A|2025|4|45-2041.00|Graders and Sorters, Agricultural Products|87|84|1148
+H-2A|2025|4|45-2091|Ag Equipment Operators|15|13|88
+H-2A|2025|4|45-2091-00|Agricultural Equipment Operators|1|1|2
+H-2A|2025|4|45-2091.00|Agricultural Equipment Operators|6209|5976|37088
+H-2A|2025|4|45-2092|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|7|7|103
+H-2A|2025|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|12067|11623|326144
+H-2A|2025|4|45-2093|Farmworkers, Farm, Ranch, and Aquacultural Animals|13|13|37
+H-2A|2025|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|4343|4016|19792
+H-2A|2025|4|45-2099.00|Agricultural Workers, All Other|4|4|44
+H-2A|2025|4|45-4022|Logging Equipment Operator|1|1|6
+H-2A|2025|4|45-4022.00|Logging Equipment Operators|30|28|85
+H-2A|2025|4|47-2031|Carpenters|1|1|1
+H-2A|2025|4|47-2031.00|Carpenters|4|4|4
+H-2A|2025|4|47-2061.00|Construction Laborers|218|212|2663
+H-2A|2025|4|47-2073|Operating Engineers and Other Construction Equipment Operators|1|1|1
+H-2A|2025|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|5|5|17
+H-2A|2025|4|47-3012.00|Helpers--Carpenters|37|35|595
+H-2A|2025|4|47-3013.00|Helpers--Electricians|4|4|20
+H-2A|2025|4|47-3015.00|Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters|1|1|2
+H-2A|2025|4|47-3019.00|Helpers, Construction Trades, All Other|7|7|82
+H-2A|2025|4|47-4031|Fence Erectors|1|1|1
+H-2A|2025|4|47-4031.00|Fence Erectors|15|15|142
+H-2A|2025|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|3|3|16
+H-2A|2025|4|49-3041|Farm Equipment Mechanics and Service Technicians|2|1|3
+H-2A|2025|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|174|165|480
+H-2A|2025|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|5|4|7
+H-2A|2025|4|49-3093.00|Tire Repairers and Changers|1|1|2
+H-2A|2025|4|49-9071.00|Maintenance and Repair Workers, General|17|16|95
+H-2A|2025|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|38|38|600
+H-2A|2025|4|49-9099.00|Installation, Maintenance, and Repair Workers, All Other|2|2|7
+H-2A|2025|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|1|1|1
+H-2A|2025|4|51-2041.00|Structural Metal Fabricators and Fitters|1|1|18
+H-2A|2025|4|51-2099.00|Assemblers and Fabricators, All Other|1|0|0
+H-2A|2025|4|51-3021.00|Butchers and Meat Cutters|3|3|22
+H-2A|2025|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|7|6|67
+H-2A|2025|4|51-3023.00|Slaughterers and Meat Packers|2|2|44
+H-2A|2025|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|3|3|13
+H-2A|2025|4|51-7041.00|Sawing Machine Setters, Operators, and Tenders, Wood|1|1|6
+H-2A|2025|4|51-9011.00|Chemical Equipment Operators and Tenders|2|2|17
+H-2A|2025|4|51-9012.00|Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders|1|1|1
+H-2A|2025|4|51-9198|Helpers--Production Workers|1|1|35
+H-2A|2025|4|51-9198.00|Helpers--Production Workers|1|1|2
+H-2A|2025|4|53-2012.00|Commercial Pilots|6|6|7
+H-2A|2025|4|53-3032|Heavy and Tractor Trailer Truck Drivers|4|4|34
+H-2A|2025|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|437|416|4503
+H-2A|2025|4|53-3033|Light Truck Drivers|1|1|1
+H-2A|2025|4|53-3033.00|Light Truck Drivers|44|40|166
+H-2A|2025|4|53-3052.00|Bus Drivers, Transit and Intercity|8|8|40
+H-2A|2025|4|53-3053|Shuttle Drivers and Chauffeurs|4|4|20
+H-2A|2025|4|53-3053.00|Shuttle Drivers and Chauffeurs|401|381|2105
+H-2A|2025|4|53-6032|Aircraft Service Attendants|1|1|2
+H-2A|2025|4|53-6032.00|Aircraft Service Attendants|5|5|22
+H-2A|2025|4|53-7011.00|Conveyor Operators and Tenders|1|1|2
+H-2A|2025|4|53-7021.00|Crane and Tower Operators|1|1|4
+H-2A|2025|4|53-7051.00|Industrial Truck and Tractor Operators|1|1|5
+H-2A|2025|4|53-7061|Cleaners of Vehicles and Equipment|2|2|20
+H-2A|2025|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|4|4|41
+H-2A|2025|4|53-7064.00|Packers and Packagers, Hand|31|29|783
+H-2A|2026|4|11-9013.00|Farmers, Ranchers, and Other Agricultural Managers|5|2|4
+H-2A|2026|4|13-1021.00|Buyers and Purchasing Agents, Farm Products|1|1|1
+H-2A|2026|4|17-2112.03|Manufacturing Engineers|1|0|0
+H-2A|2026|4|19-1013.00|Soil and Plant Scientists|1|1|1
+H-2A|2026|4|19-4012.00|Agricultural Technicians|7|6|16
+H-2A|2026|4|29-2056.00|Veterinary Technologists and Technicians|1|1|1
+H-2A|2026|4|35-2012.00|Cooks, Institution and Cafeteria|14|14|42
+H-2A|2026|4|35-2021.00|Food Preparation Workers|11|9|58
+H-2A|2026|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|4|4|47
+H-2A|2026|4|37-2012.00|Maids and Housekeeping Cleaners|3|3|34
+H-2A|2026|4|37-3011.00|Landscaping and Groundskeeping Workers|3|3|10
+H-2A|2026|4|37-3012|Pesticide Handlers, Sprayers, and Applicators, Vegetation|1|1|102
+H-2A|2026|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|10|10|18
+H-2A|2026|4|37-3013.00|Tree Trimmers and Pruners|1|1|10
+H-2A|2026|4|39-2011.00|Animal Trainers|2|1|2
+H-2A|2026|4|41-1011.00|First-Line Supervisors of Retail Sales Workers|1|1|1
+H-2A|2026|4|43-4161|Human Resources Assistants, Except Payroll and Timekeeping|2|2|2
+H-2A|2026|4|43-4161.00|Human Resources Assistants, Except Payroll and Timekeeping|4|4|5
+H-2A|2026|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|2|2|5
+H-2A|2026|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|7|7|9
+H-2A|2026|4|43-9061.00|Office Clerks, General|7|7|8
+H-2A|2026|4|45-1011|First-Line Supervisors of Farming, Fishing, and Forestry Workers|7|7|31
+H-2A|2026|4|45-1011.00|First-Line Supervisors of Farming, Fishing, and Forestry Workers|131|130|419
+H-2A|2026|4|45-2011.00|Agricultural Inspectors|6|6|28
+H-2A|2026|4|45-2021.00|Animal Breeders|4|2|2
+H-2A|2026|4|45-2041|Graders and Sorters, Agricultural Products|1|1|16
+H-2A|2026|4|45-2041.00|Graders and Sorters, Agricultural Products|106|104|1406
+H-2A|2026|4|45-2091|Agricultural Equipment Operators|31|31|162
+H-2A|2026|4|45-2091.00|Agricultural Equipment Operators|6561|6439|43462
+H-2A|2026|4|45-2092|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|30|30|365
+H-2A|2026|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|11258|11011|354003
+H-2A|2026|4|45-2093|Farmworkers, Farm, Ranch, and Aquacultural Animals|15|15|52
+H-2A|2026|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|4640|4529|23641
+H-2A|2026|4|45-2099.00|Agricultural Workers, All Other|7|4|20
+H-2A|2026|4|45-3031.00|Fishing and Hunting Workers|1|1|23
+H-2A|2026|4|45-4022.00|Logging Equipment Operators|32|32|108
+H-2A|2026|4|47-1011.00|First-Line Supervisors of Construction Trades and Extraction Workers|1|1|5
+H-2A|2026|4|47-2031.00|Carpenters|9|9|212
+H-2A|2026|4|47-2061|Construction Laborers|3|2|16
+H-2A|2026|4|47-2061.00|Construction Laborers|194|182|2436
+H-2A|2026|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|4|4|15
+H-2A|2026|4|47-2221.00|Structural Iron and Steel Workers|22|21|389
+H-2A|2026|4|47-3012.00|Helpers--Carpenters|32|30|536
+H-2A|2026|4|47-3013.00|Helpers--Electricians|5|4|24
+H-2A|2026|4|47-3019.00|Helpers, Construction Trades, All Other|5|5|98
+H-2A|2026|4|47-4031.00|Fence Erectors|14|13|147
+H-2A|2026|4|49-3011.00|Aircraft Mechanics and Service Technicians|1|1|2
+H-2A|2026|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|5|5|21
+H-2A|2026|4|49-3041|Farm Equipment Mechanic and Service Technicians|3|3|10
+H-2A|2026|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|274|269|740
+H-2A|2026|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|4|4|7
+H-2A|2026|4|49-3053.00|Outdoor Power Equipment and Other Small Engine Mechanics|1|1|1
+H-2A|2026|4|49-3093.00|Tire Repairers and Changers|1|1|3
+H-2A|2026|4|49-9043.00|Maintenance Workers, Machinery|1|1|3
+H-2A|2026|4|49-9071|Maintenance and Repair Workers, General|1|1|6
+H-2A|2026|4|49-9071.00|Maintenance and Repair Workers, General|24|23|205
+H-2A|2026|4|49-9098|Helpers--Installation, Maintenance, and Repair Workers|1|1|8
+H-2A|2026|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|32|27|315
+H-2A|2026|4|49-9099.00|Installation, Maintenance, and Repair Workers, All Other|12|10|243
+H-2A|2026|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|1|1|1
+H-2A|2026|4|51-2041.00|Structural Metal Fabricators and Fitters|1|1|19
+H-2A|2026|4|51-3021.00|Butchers and Meat Cutters|3|3|22
+H-2A|2026|4|51-3022|Meat, Poultry, and Fish Cutters and Trimmers|2|2|15
+H-2A|2026|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|6|6|101
+H-2A|2026|4|51-3023.00|Slaughterers and Meat Packers|3|3|47
+H-2A|2026|4|51-3093.00|Food Cooking Machine Operators and Tenders|2|2|10
+H-2A|2026|4|51-3099.00|Food Processing Workers, All Other|1|1|4
+H-2A|2026|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|1|1|8
+H-2A|2026|4|51-7041.00|Sawing Machine Setters, Operators, and Tenders, Wood|1|1|12
+H-2A|2026|4|51-9011.00|Chemical Equipment Operators and Tenders|1|1|2
+H-2A|2026|4|51-9198.00|Helpers--Production Workers|1|1|30
+H-2A|2026|4|53-2012|Commercial Pilot|1|1|1
+H-2A|2026|4|53-2012.00|Commercial Pilots|11|10|38
+H-2A|2026|4|53-3032|Heavy and  Tractor-Trailer Truck Drivers|5|5|24
+H-2A|2026|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|335|321|4107
+H-2A|2026|4|53-3033|Light Truck Drivers|3|3|9
+H-2A|2026|4|53-3033.00|Light Truck Drivers|44|43|200
+H-2A|2026|4|53-3052.00|Bus Drivers, Transit and Intercity|1|1|10
+H-2A|2026|4|53-3053|Shuttle Drivers and Chauffeurs|7|7|50
+H-2A|2026|4|53-3053.00|Shuttle Drivers and Chauffeurs|180|176|886
+H-2A|2026|4|53-6032.00|Aircraft Service Attendants|5|5|20
+H-2A|2026|4|53-7011.00|Conveyor Operators and Tenders|1|1|2
+H-2A|2026|4|53-7051.00|Industrial Truck and Tractor Operators|2|2|9
+H-2A|2026|4|53-7061|Cleaners of Vehicles and Equipment|1|1|6
+H-2A|2026|4|53-7061.00|Cleaners of Vehicles and Equipment|1|0|0
+H-2A|2026|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|2|2|8
+H-2A|2026|4|53-7064.00|Packers and Packagers, Hand|70|69|783
+H-2B|2024|4||ELECTRICIAN|2|0|0
+H-2B|2024|4|11-1021.00|General and Operations Managers|2|0|0
+H-2B|2024|4|11-2021.00|Marketing Managers|2|0|0
+H-2B|2024|4|11-2022.00|Sales Managers|6|0|0
+H-2B|2024|4|11-3012.00|Administrative Services Managers|1|0|0
+H-2B|2024|4|11-3013.00|Facilities Managers|2|1|1
+H-2B|2024|4|11-3021.00|Computer and Information Systems Managers|1|0|0
+H-2B|2024|4|11-3051.00|Industrial Production Managers|2|0|0
+H-2B|2024|4|11-3120, 11-2020|Human Resources Managers, Marketing &Sales Managers|1|0|0
+H-2B|2024|4|11-9021.00|Construction Managers|6|0|0
+H-2B|2024|4|11-9051.00|Food Service Managers|11|6|15
+H-2B|2024|4|11-9072.00|Entertainment and Recreation Managers, Except Gambling|1|1|4
+H-2B|2024|4|11-9081.00|Lodging Managers|5|4|10
+H-2B|2024|4|11-9141.00|Property, Real Estate, and Community Association Managers|2|2|2
+H-2B|2024|4|11-9179.02|Spa Managers|1|0|0
+H-2B|2024|4|11-9199.00|Managers, All Other|1|0|0
+H-2B|2024|4|13-1051.00|Cost Estimators|1|0|0
+H-2B|2024|4|13-1082.00|Project Management Specialists|3|2|3
+H-2B|2024|4|13-1121.00|Meeting, Convention, and Event Planners|2|0|0
+H-2B|2024|4|13-1151.00|Training and Development Specialists|4|3|3
+H-2B|2024|4|13-1161.00|Market Research Analysts and Marketing Specialists|2|0|0
+H-2B|2024|4|13-1199.00|Business Operations Specialists, All Other|1|0|0
+H-2B|2024|4|13-2082.00|Tax Preparers|1|0|0
+H-2B|2024|4|15-1241.01|Telecommunications Engineering Specialists|1|0|0
+H-2B|2024|4|15-1251.00|Computer Programmers|1|0|0
+H-2B|2024|4|15-2051.01|Business Intelligence Analysts|2|1|1
+H-2B|2024|4|17-2071.00|Electrical Engineers|1|0|0
+H-2B|2024|4|17-2072.00|Electronics Engineers, Except Computer|1|0|0
+H-2B|2024|4|17-2112.00|Industrial Engineers|4|2|2
+H-2B|2024|4|17-2121.00|Marine Engineers and Naval Architects|1|1|1
+H-2B|2024|4|17-2141.00|Mechanical Engineers|2|0|0
+H-2B|2024|4|17-3011.00|Architectural and Civil Drafters|2|1|14
+H-2B|2024|4|17-3012.00|Electrical and Electronics Drafters|1|0|0
+H-2B|2024|4|17-3023.00|Electrical and Electronic Engineering Technologists and Technicians|2|0|0
+H-2B|2024|4|17-3026.00|Industrial Engineering Technologists and Technicians|6|0|0
+H-2B|2024|4|17-3027.00|Mechanical Engineering Technologists and Technicians|3|0|0
+H-2B|2024|4|17-3031.00|Surveying and Mapping Technicians|1|0|0
+H-2B|2024|4|19-3022.00|Survey Researchers|2|1|3
+H-2B|2024|4|19-4013.00|Food Science Technicians|1|1|1
+H-2B|2024|4|19-4043.00|Geological Technicians, Except Hydrologic Technicians|2|0|0
+H-2B|2024|4|19-4071.00|Forest and Conservation Technicians|1|1|24
+H-2B|2024|4|19-5011.00|Occupational Health and Safety Specialists|1|0|0
+H-2B|2024|4|21-2011.00|Clergy|1|1|1
+H-2B|2024|4|23-2011.00|Paralegals and Legal Assistants|1|0|0
+H-2B|2024|4|25-1124.00|Foreign Language and Literature Teachers, Postsecondary|1|0|0
+H-2B|2024|4|25-2011.00|Preschool Teachers, Except Special Education|3|0|0
+H-2B|2024|4|25-2021.00|Elementary School Teachers, Except Special Education|1|0|0
+H-2B|2024|4|25-2059.01|Adapted Physical Education Specialists|1|0|0
+H-2B|2024|4|25-3021.00|Self-Enrichment Teachers|36|30|451
+H-2B|2024|4|25-3041.00|Tutors|1|0|0
+H-2B|2024|4|25-9043.00|Teaching Assistants, Special Education|2|0|0
+H-2B|2024|4|27-1012.00|Craft Artists|3|0|0
+H-2B|2024|4|27-1013.00|Fine Artists, Including Painters, Sculptors, and Illustrators|1|0|0
+H-2B|2024|4|27-1019.00|Artists and Related Workers, All Other|1|0|0
+H-2B|2024|4|27-1023.00|Floral Designers|7|7|696
+H-2B|2024|4|27-1024.00|Graphic Designers|1|0|0
+H-2B|2024|4|27-1029.00|Designers, All Other|1|0|0
+H-2B|2024|4|27-2022.00|Coaches and Scouts|19|13|50
+H-2B|2024|4|27-3042.00|Technical Writers|1|0|0
+H-2B|2024|4|27-3091.00|Interpreters and Translators|4|0|0
+H-2B|2024|4|29-1131.00|Veterinarians|1|0|0
+H-2B|2024|4|29-1141.00|Registered Nurses|1|0|0
+H-2B|2024|4|29-2053.00|Psychiatric Technicians|1|1|10
+H-2B|2024|4|29-2056.00|Veterinary Technologists and Technicians|2|2|14
+H-2B|2024|4|29-2072.00|Medical Records Specialists|1|0|0
+H-2B|2024|4|31-1121.00|Home Health Aides|33|5|5
+H-2B|2024|4|31-1122.00|Personal Care Aides|35|8|11
+H-2B|2024|4|31-1131.00|Nursing Assistants|18|4|79
+H-2B|2024|4|31-9011.00|Massage Therapists|3|1|2
+H-2B|2024|4|31-9092.00|Medical Assistants|2|0|0
+H-2B|2024|4|31-9096.00|Veterinary Assistants and Laboratory Animal Caretakers|2|2|2
+H-2B|2024|4|31-9099.00|Healthcare Support Workers, All Other|1|0|0
+H-2B|2024|4|33-9032.00|Security Guards|6|4|12
+H-2B|2024|4|33-9091.00|Crossing Guards and Flaggers|3|3|80
+H-2B|2024|4|33-9092.00|Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers|32|29|920
+H-2B|2024|4|35-1011.00|Chefs and Head Cooks|38|17|43
+H-2B|2024|4|35-1012.00|First-Line Supervisors of Food Preparation and Serving Workers|114|109|403
+H-2B|2024|4|35-2011.00|Cooks, Fast Food|40|26|334
+H-2B|2024|4|35-2012.00|Cooks, Institution and Cafeteria|19|14|571
+H-2B|2024|4|35-2013.00|Cooks, Private Household|11|0|0
+H-2B|2024|4|35-2014|Cooks, Restaurant|1|0|0
+H-2B|2024|4|35-2014.00|Cooks, Restaurant|1299|1090|11515
+H-2B|2024|4|35-2015|Cooks, Short Order|2|1|13
+H-2B|2024|4|35-2015.00|Cooks, Short Order|111|87|711
+H-2B|2024|4|35-2021.00|Food Preparation Workers|290|233|2114
+H-2B|2024|4|35-3011.00|Bartenders|146|132|759
+H-2B|2024|4|35-3023.00|Fast Food and Counter Workers|400|341|6693
+H-2B|2024|4|35-3023.01|Baristas|19|15|115
+H-2B|2024|4|35-3031|waiter & waitress|1|0|0
+H-2B|2024|4|35-3031.00|Waiters and Waitresses|615|553|7294
+H-2B|2024|4|35-3041.00|Food Servers, Nonrestaurant|14|9|54
+H-2B|2024|4|35-9011.00|Dining Room and Cafeteria Attendants and Bartender Helpers|217|195|2288
+H-2B|2024|4|35-9021.00|Dishwashers|290|252|2356
+H-2B|2024|4|35-9031.00|Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop|51|45|311
+H-2B|2024|4|37-1011.00|First-Line Supervisors of Housekeeping and Janitorial Workers|17|16|46
+H-2B|2024|4|37-1012.00|First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers|80|74|407
+H-2B|2024|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|369|289|4621
+H-2B|2024|4|37-2012|Maids and Housekeeping Cleaners|1|0|0
+H-2B|2024|4|37-2012.00|Maids and Housekeeping Cleaners|1278|1088|19138
+H-2B|2024|4|37-2019.00|Building Cleaning Workers, All Other|2|1|14
+H-2B|2024|4|37-2021.00|Pest Control Workers|1|1|3
+H-2B|2024|4|37-3011|Landscaping and Groundskeeping Workers|1|0|0
+H-2B|2024|4|37-3011.00|Landscaping and Groundskeeping Workers|5733|4785|90121
+H-2B|2024|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|15|11|76
+H-2B|2024|4|37-3013.00|Tree Trimmers and Pruners|91|82|1861
+H-2B|2024|4|37-3019.00|Grounds Maintenance Workers, All Other|16|11|121
+H-2B|2024|4|39-1013.00|First-Line Supervisors of Gambling Services Workers|2|0|0
+H-2B|2024|4|39-1014.00|First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services|4|4|4
+H-2B|2024|4|39-1022.00|First-Line Supervisors of Personal Service Workers|2|0|0
+H-2B|2024|4|39-2011.00|Animal Trainers|4|2|13
+H-2B|2024|4|39-2021.00|Animal Caretakers|283|259|3298
+H-2B|2024|4|39-3011.00|Gambling Dealers|1|1|20
+H-2B|2024|4|39-3091.00|Amusement and Recreation Attendants|490|440|12398
+H-2B|2024|4|39-3093|Locker Room, Coatroom, and Dressing Room Attendants|2|0|0
+H-2B|2024|4|39-3093.00|Locker Room, Coatroom, and Dressing Room Attendants|11|11|53
+H-2B|2024|4|39-5012.00|Hairdressers, Hairstylists, and Cosmetologists|2|0|0
+H-2B|2024|4|39-5092.00|Manicurists and Pedicurists|2|1|3
+H-2B|2024|4|39-5093.00|Shampooers|2|0|0
+H-2B|2024|4|39-6011|Baggage Porters and Bellhops|1|0|0
+H-2B|2024|4|39-6011.00|Baggage Porters and Bellhops|49|44|299
+H-2B|2024|4|39-6012.00|Concierges|8|6|13
+H-2B|2024|4|39-7011.00|Tour Guides and Escorts|2|0|0
+H-2B|2024|4|39-7012.00|Travel Guides|7|5|75
+H-2B|2024|4|39-9011.00|Childcare Workers|17|7|47
+H-2B|2024|4|39-9011.01|Nannies|104|57|57
+H-2B|2024|4|39-9031.00|Exercise Trainers and Group Fitness Instructors|2|0|0
+H-2B|2024|4|39-9032.00|Recreation Workers|16|14|90
+H-2B|2024|4|39-9099.00|Personal Care and Service Workers, All Other|1|1|2
+H-2B|2024|4|4 7-2051.00|Cement Masons and Concrete Finishers|2|0|0
+H-2B|2024|4|41-1011.00|First-Line Supervisors of Retail Sales Workers|1|0|0
+H-2B|2024|4|41-2011.00|Cashiers|57|31|376
+H-2B|2024|4|41-2021.00|Counter and Rental Clerks|4|2|9
+H-2B|2024|4|41-2022.00|Parts Salespersons|1|0|0
+H-2B|2024|4|41-2031.00|Retail Salespersons|58|44|296
+H-2B|2024|4|41-3091.00|Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel|2|0|0
+H-2B|2024|4|41-4011.00|Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products|1|0|0
+H-2B|2024|4|41-4012.00|Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products|1|0|0
+H-2B|2024|4|41-9091.00|Door-to-Door Sales Workers, News and Street Vendors, and Related Workers|65|62|2346
+H-2B|2024|4|43-2021.00|Telephone Operators|1|1|2
+H-2B|2024|4|43-3021.00|Billing and Posting Clerks|1|1|1
+H-2B|2024|4|43-3031.00|Bookkeeping, Accounting, and Auditing Clerks|2|0|0
+H-2B|2024|4|43-3061.00|Procurement Clerks|2|2|4
+H-2B|2024|4|43-4051.00|Customer Service Representatives|3|2|20
+H-2B|2024|4|43-4071.00|File Clerks|1|0|0
+H-2B|2024|4|43-4081.00|Hotel, Motel, and Resort Desk Clerks|219|191|1155
+H-2B|2024|4|43-4171.00|Receptionists and Information Clerks|3|3|20
+H-2B|2024|4|43-4181.00|Reservation and Transportation Ticket Agents and Travel Clerks|1|1|3
+H-2B|2024|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|3|2|5
+H-2B|2024|4|43-5061.00|Production, Planning, and Expediting Clerks|1|0|0
+H-2B|2024|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|4|2|6
+H-2B|2024|4|43-6011.00|Executive Secretaries and Executive Administrative Assistants|1|0|0
+H-2B|2024|4|43-6013.00|Medical Secretaries and Administrative Assistants|1|0|0
+H-2B|2024|4|43-6014.00|Secretaries and Administrative Assistants, Except Legal, Medical, and Executive|3|1|2
+H-2B|2024|4|43-9061.00|Office Clerks, General|11|11|46
+H-2B|2024|4|45-1011.00|First-Line Supervisors of Farming, Fishing, and Forestry Workers|1|0|0
+H-2B|2024|4|45-2041.00|Graders and Sorters, Agricultural Products|16|16|541
+H-2B|2024|4|45-2091.00|Agricultural Equipment Operators|6|4|14
+H-2B|2024|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|38|30|629
+H-2B|2024|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|4|4|22
+H-2B|2024|4|45-3031.00|Fishing and Hunting Workers|76|72|1885
+H-2B|2024|4|45-4011.00|Forest and Conservation Workers|271|239|14934
+H-2B|2024|4|45-4022.00|Logging Equipment Operators|1|1|8
+H-2B|2024|4|47-1011.00|First-Line Supervisors of Construction Trades and Extraction Workers|13|4|10
+H-2B|2024|4|47-2021.00|Brickmasons and Blockmasons|16|6|80
+H-2B|2024|4|47-2022.00|Stonemasons|16|7|92
+H-2B|2024|4|47-2031.00|Carpenters|69|46|473
+H-2B|2024|4|47-2041.00|Carpet Installers|2|1|28
+H-2B|2024|4|47-2042.00|Floor Layers, Except Carpet, Wood, and Hard Tiles|3|1|3
+H-2B|2024|4|47-2043.00|Floor Sanders and Finishers|1|1|30
+H-2B|2024|4|47-2044.00|Tile and Stone Setters|20|15|263
+H-2B|2024|4|47-2051.00|Cement Masons and Concrete Finishers|219|184|2484
+H-2B|2024|4|47-2061.00|Construction Laborers|759|586|9210
+H-2B|2024|4|47-2071.00|Paving, Surfacing, and Tamping Equipment Operators|28|21|115
+H-2B|2024|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|33|27|268
+H-2B|2024|4|47-2081.00|Drywall and Ceiling Tile Installers|13|6|91
+H-2B|2024|4|47-2082.00|Tapers|3|0|0
+H-2B|2024|4|47-2111.00|Electricians|8|2|16
+H-2B|2024|4|47-2121.00|Glaziers|1|0|0
+H-2B|2024|4|47-2131.00|Insulation Workers, Floor, Ceiling, and Wall|4|1|6
+H-2B|2024|4|47-2141.00|Painters, Construction and Maintenance|32|15|175
+H-2B|2024|4|47-2151.00|Pipelayers|5|2|10
+H-2B|2024|4|47-2152.00|Plumbers, Pipefitters, and Steamfitters|24|4|76
+H-2B|2024|4|47-2161.00|Plasterers and Stucco Masons|9|5|40
+H-2B|2024|4|47-2171.00|Reinforcing Iron and Rebar Workers|9|5|78
+H-2B|2024|4|47-2181.00|Roofers|68|53|845
+H-2B|2024|4|47-2211.00|Sheet Metal Workers|5|2|9
+H-2B|2024|4|47-2221.00|Structural Iron and Steel Workers|14|2|98
+H-2B|2024|4|47-2231.00|Solar Photovoltaic Installers|1|1|4
+H-2B|2024|4|47-3011.00|Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters|52|40|562
+H-2B|2024|4|47-3012.00|Helpers--Carpenters|144|106|1928
+H-2B|2024|4|47-3013.00|Helpers--Electricians|9|4|145
+H-2B|2024|4|47-3014.00|Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons|43|36|342
+H-2B|2024|4|47-3015.00|Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters|21|14|137
+H-2B|2024|4|47-3016.00|Helpers--Roofers|143|112|1717
+H-2B|2024|4|47-3019.00|Helpers, Construction Trades, All Other|17|12|82
+H-2B|2024|4|47-4031.00|Fence Erectors|32|28|313
+H-2B|2024|4|47-4041.00|Hazardous Materials Removal Workers|4|3|32
+H-2B|2024|4|47-4051|Highway Maintenance Workers|1|0|0
+H-2B|2024|4|47-4051.00|Highway Maintenance Workers|37|35|858
+H-2B|2024|4|47-4071.00|Septic Tank Servicers and Sewer Pipe Cleaners|2|1|4
+H-2B|2024|4|47-4091.00|Segmental Pavers|36|29|257
+H-2B|2024|4|47-4099.00|Construction and Related Workers, All Other|2|1|3
+H-2B|2024|4|47-5022.00|Excavating and Loading Machine and Dragline Operators, Surface Mining|4|3|16
+H-2B|2024|4|47-5023.00|Earth Drillers, Except Oil and Gas|6|0|0
+H-2B|2024|4|47-5051.00|Rock Splitters, Quarry|33|29|554
+H-2B|2024|4|47-5071.00|Roustabouts, Oil and Gas|2|0|0
+H-2B|2024|4|47-5081.00|Helpers--Extraction Workers|1|1|15
+H-2B|2024|4|49-1011.00|First-Line Supervisors of Mechanics, Installers, and Repairers|3|2|10
+H-2B|2024|4|49-2021.00|Radio, Cellular, and Tower Equipment Installers and Repairers|3|1|45
+H-2B|2024|4|49-2091.00|Avionics Technicians|1|0|0
+H-2B|2024|4|49-2092.00|Electric Motor, Power Tool, and Related Repairers|2|1|3
+H-2B|2024|4|49-2095.00|Electrical and Electronics Repairers, Powerhouse, Substation, and Relay|1|1|1
+H-2B|2024|4|49-2096.00|Electronic Equipment Installers and Repairers, Motor Vehicles|1|1|12
+H-2B|2024|4|49-2098.00|Security and Fire Alarm Systems Installers|1|0|0
+H-2B|2024|4|49-3011.00|Aircraft Mechanics and Service Technicians|3|1|1
+H-2B|2024|4|49-3021.00|Automotive Body and Related Repairers|23|3|18
+H-2B|2024|4|49-3023.00|Automotive Service Technicians and Mechanics|21|11|47
+H-2B|2024|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|29|20|72
+H-2B|2024|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|11|5|21
+H-2B|2024|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|4|3|26
+H-2B|2024|4|49-3051.00|Motorboat Mechanics and Service Technicians|1|0|0
+H-2B|2024|4|49-3053.00|Outdoor Power Equipment and Other Small Engine Mechanics|12|5|35
+H-2B|2024|4|49-3091.00|Bicycle Repairers|4|3|6
+H-2B|2024|4|49-3093.00|Tire Repairers and Changers|6|4|17
+H-2B|2024|4|49-9021.00|Heating, Air Conditioning, and Refrigeration Mechanics and Installers|10|1|2
+H-2B|2024|4|49-9031.00|Home Appliance Repairers|1|0|0
+H-2B|2024|4|49-9041.00|Industrial Machinery Mechanics|2|2|60
+H-2B|2024|4|49-9043.00|Maintenance Workers, Machinery|4|4|12
+H-2B|2024|4|49-9051.00|Electrical Power-Line Installers and Repairers|5|1|4
+H-2B|2024|4|49-9052.00|Telecommunications Line Installers and Repairers|5|2|4
+H-2B|2024|4|49-9071.00|Maintenance and Repair Workers, General|80|57|269
+H-2B|2024|4|49-9081.00|Wind Turbine Service Technicians|7|3|125
+H-2B|2024|4|49-9091.00|Coin, Vending, and Amusement Machine Servicers and Repairers|1|1|6
+H-2B|2024|4|49-9095.00|Manufactured Building and Mobile Home Installers|1|1|4
+H-2B|2024|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|220|190|2710
+H-2B|2024|4|49-9099.00|Installation, Maintenance, and Repair Workers, All Other|64|56|1198
+H-2B|2024|4|49000|Job I Install, maintenance, Repair|1|0|0
+H-2B|2024|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|4|2|2
+H-2B|2024|4|51-2021.00|Coil Winders, Tapers, and Finishers|1|0|0
+H-2B|2024|4|51-2031.00|Engine and Other Machine Assemblers|6|0|0
+H-2B|2024|4|51-2041.00|Structural Metal Fabricators and Fitters|58|4|204
+H-2B|2024|4|51-2051.00|Fiberglass Laminators and Fabricators|1|1|12
+H-2B|2024|4|51-2092.00|Team Assemblers|67|39|697
+H-2B|2024|4|51-2099.00|Assemblers and Fabricators, All Other|5|2|33
+H-2B|2024|4|51-3011.00|Bakers|25|11|69
+H-2B|2024|4|51-3021.00|Butchers and Meat Cutters|8|4|46
+H-2B|2024|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|244|180|9116
+H-2B|2024|4|51-3023.00|Slaughterers and Meat Packers|24|9|265
+H-2B|2024|4|51-3091.00|Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders|1|1|22
+H-2B|2024|4|51-3092.00|Food Batchmakers|37|32|381
+H-2B|2024|4|51-3093.00|Food Cooking Machine Operators and Tenders|34|31|675
+H-2B|2024|4|51-3099.00|Food Preparation Worker|2|1|12
+H-2B|2024|4|51-4035.00|Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic|4|0|0
+H-2B|2024|4|51-4061.00|Model Makers, Metal and Plastic|1|0|0
+H-2B|2024|4|51-4072.00|Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic|2|1|9
+H-2B|2024|4|51-4081.00|Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic|1|0|0
+H-2B|2024|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|48|8|111
+H-2B|2024|4|51-4122.00|Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders|1|1|10
+H-2B|2024|4|51-5112.00|Printing Press Operators|1|0|0
+H-2B|2024|4|51-6011.00|Laundry and Dry-Cleaning Workers|73|57|1146
+H-2B|2024|4|51-6031.00|Sewing Machine Operators|6|5|147
+H-2B|2024|4|51-6051.00|Sewers, Hand|1|0|0
+H-2B|2024|4|51-6052.00|Tailors, Dressmakers, and Custom Sewers|3|2|20
+H-2B|2024|4|51-6062.00|Textile Cutting Machine Setters, Operators, and Tenders|2|2|120
+H-2B|2024|4|51-6064.00|Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders|2|1|20
+H-2B|2024|4|51-6093.00|Upholsterers|5|0|0
+H-2B|2024|4|51-6099.00|Textile, Apparel, and Furnishings Workers, All Other|1|0|0
+H-2B|2024|4|51-7011.00|Cabinetmakers and Bench Carpenters|1|1|10
+H-2B|2024|4|51-7041.00|Sawing Machine Setters, Operators, and Tenders, Wood|6|4|47
+H-2B|2024|4|51-7042.00|Woodworking Machine Setters, Operators, and Tenders, Except Sawing|16|9|109
+H-2B|2024|4|51-7099.00|Woodworkers, All Other|1|1|5
+H-2B|2024|4|51-8099.00|Plant and System Operators, All Other|1|1|1
+H-2B|2024|4|51-9012.00|Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders|8|7|19
+H-2B|2024|4|51-9023.00|Mixing and Blending Machine Setters, Operators, and Tenders|1|0|0
+H-2B|2024|4|51-9031.00|Cutters and Trimmers, Hand|9|9|110
+H-2B|2024|4|51-9032.00|Cutting and Slicing Machine Setters, Operators, and Tenders|7|5|81
+H-2B|2024|4|51-9061.00|Inspectors, Testers, Sorters, Samplers, and Weighers|1|0|0
+H-2B|2024|4|51-9071.06|Gem and Diamond Workers|1|1|7
+H-2B|2024|4|51-9111.00|Packaging and Filling Machine Operators and Tenders|19|18|183
+H-2B|2024|4|51-9123.00|Painting, Coating, and Decorating Workers|1|0|0
+H-2B|2024|4|51-9124.00|Coating, Painting, and Spraying Machine Setters, Operators, and Tenders|10|4|51
+H-2B|2024|4|51-9141.00|Semiconductor Processing Technicians|1|0|0
+H-2B|2024|4|51-9161.00|Computer Numerically Controlled Tool Operators|6|0|0
+H-2B|2024|4|51-9192.00|Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders|2|2|11
+H-2B|2024|4|51-9193.00|Cooling and Freezing Equipment Operators and Tenders|14|14|94
+H-2B|2024|4|51-9194.00|Etchers and Engravers|1|1|4
+H-2B|2024|4|51-9195.00|Molders, Shapers, and Casters, Except Metal and Plastic|2|2|24
+H-2B|2024|4|51-9195.03|Stone Cutters and Carvers, Manufacturing|5|2|35
+H-2B|2024|4|51-9195.04|Glass Blowers, Molders, Benders, and Finishers|1|1|3
+H-2B|2024|4|51-9196.00|Paper Goods Machine Setters, Operators, and Tenders|1|0|0
+H-2B|2024|4|51-9198.00|Helpers--Production Workers|121|82|2083
+H-2B|2024|4|51-9199.00|Production Workers, All Other|1|1|4
+H-2B|2024|4|53-0000|TRANSPORTATION AND MATERIAL OCCUPATIONS|1|0|0
+H-2B|2024|4|53-1042.00|First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand|5|5|12
+H-2B|2024|4|53-1043.00|First-Line Supervisors of Material-Moving Machine and Vehicle Operators|2|2|15
+H-2B|2024|4|53-1049.00|First-Line Supervisors of Transportation Workers, All Other|1|1|2
+H-2B|2024|4|53-2012.00|Commercial Pilots|2|2|3
+H-2B|2024|4|53-3031.00|Driver/Sales Workers|13|11|155
+H-2B|2024|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|190|103|1125
+H-2B|2024|4|53-3033.00|Light Truck Drivers|40|24|311
+H-2B|2024|4|53-3052.00|Bus Drivers, Transit and Intercity|2|2|17
+H-2B|2024|4|53-3053.00|Shuttle Drivers and Chauffeurs|14|11|93
+H-2B|2024|4|53-4013.00|Rail Yard Engineers, Dinkey Operators, and Hostlers|1|1|13
+H-2B|2024|4|53-6021.00|Parking Attendants|7|7|58
+H-2B|2024|4|53-6031.00|Automotive and Watercraft Service Attendants|5|3|29
+H-2B|2024|4|53-7011.00|Conveyor Operators and Tenders|2|0|0
+H-2B|2024|4|53-7051.00|Industrial Truck and Tractor Operators|34|21|182
+H-2B|2024|4|53-7061|Automotive Service Technicians and Mechanics|1|0|0
+H-2B|2024|4|53-7061.00|Cleaners of Vehicles and Equipment|24|18|240
+H-2B|2024|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|280|211|3002
+H-2B|2024|4|53-7062.04|Recycling and Reclamation Workers|5|4|37
+H-2B|2024|4|53-7063.00|Machine Feeders and Offbearers|4|4|25
+H-2B|2024|4|53-7064.00|Packers and Packagers, Hand|91|75|2410
+H-2B|2024|4|53-7065.00|Stockers and Order Fillers|53|35|673
+H-2B|2024|4|53-7072.00|Pump Operators, Except Wellhead Pumpers|17|16|88
+H-2B|2024|4|53-7081.00|Refuse and Recyclable Material Collectors|4|4|28
+H-2B|2024|4|53-7121.00|Tank Car, Truck, and Ship Loaders|2|1|4
+H-2B|2024|4|53-7199.00|Material Moving Workers, All Other|1|1|6
+H-2B|2025|4|||1|0|0
+H-2B|2025|4|11-1011.00|Chief Executives|1|0|0
+H-2B|2025|4|11-1021.00|General and Operations Managers|3|0|0
+H-2B|2025|4|11-2011.00|Advertising and Promotions Managers|1|0|0
+H-2B|2025|4|11-2022.00|Sales Managers|3|0|0
+H-2B|2025|4|11-3013.00|Facilities Managers|3|0|0
+H-2B|2025|4|11-3051.00|Industrial Production Managers|1|0|0
+H-2B|2025|4|11-3071.00|Transportation, Storage, and Distribution Managers|1|0|0
+H-2B|2025|4|11-9013.00|Farmers, Ranchers, and Other Agricultural Managers|2|0|0
+H-2B|2025|4|11-9021.00|Construction Managers|2|1|1
+H-2B|2025|4|11-9051.00|Food Service Managers|8|5|15
+H-2B|2025|4|11-9081.00|Lodging Managers|3|3|9
+H-2B|2025|4|11-9141.00|Property, Real Estate, and Community Association Managers|3|1|1
+H-2B|2025|4|11-9179.00|Personal Service Managers, All Other|3|2|2
+H-2B|2025|4|11941|Property, Real Estate and Community Association Manager|1|0|0
+H-2B|2025|4|13-1071.00|Human Resources Specialists|1|1|1
+H-2B|2025|4|13-1081.00|Logisticians|3|2|2
+H-2B|2025|4|13-1082.00|Project Management Specialists|2|1|2
+H-2B|2025|4|13-1121.00|Meeting, Convention, and Event Planners|3|1|1
+H-2B|2025|4|13-1151.00|Training and Development Specialists|4|3|3
+H-2B|2025|4|13-1161.00|Market Research Analysts and Marketing Specialists|3|0|0
+H-2B|2025|4|13-1199.07|Security Management Specialists|1|0|0
+H-2B|2025|4|13-2082.00|Tax Preparers|1|0|0
+H-2B|2025|4|15-1211.00|Computer Systems Analysts|1|0|0
+H-2B|2025|4|15-1232.00|Computer User Support Specialists|1|0|0
+H-2B|2025|4|15-1252.00|Software Developers|2|0|0
+H-2B|2025|4|17-1022.00|Surveyors|1|0|0
+H-2B|2025|4|17-2112.00|Industrial Engineers|1|1|1
+H-2B|2025|4|17-2121.00|Marine Engineers and Naval Architects|1|1|1
+H-2B|2025|4|17-2141.00|Mechanical Engineers|1|0|0
+H-2B|2025|4|17-2199.08|Robotics Engineers|1|0|0
+H-2B|2025|4|17-3011.00|Architectural and Civil Drafters|1|0|0
+H-2B|2025|4|17-3022.00|Civil Engineering Technologists and Technicians|1|0|0
+H-2B|2025|4|17-3023.00|Electrical and Electronic Engineering Technologists and Technicians|1|0|0
+H-2B|2025|4|17-3024.00|Electro-Mechanical and Mechatronics Technologists and Technicians|1|0|0
+H-2B|2025|4|17-3026.00|Industrial Engineering Technologists and Technicians|1|0|0
+H-2B|2025|4|17-3027.00|Mechanical Engineering Technologists and Technicians|1|1|2
+H-2B|2025|4|17-3027.01|Automotive Engineering Technicians|1|0|0
+H-2B|2025|4|17-3029.00|Engineering Technologists and Technicians, Except Drafters, All Other|1|1|1
+H-2B|2025|4|19-3022.00|Survey Researchers|2|2|6
+H-2B|2025|4|19-4012.00|Agricultural Technicians|1|1|1
+H-2B|2025|4|19-4099.01|Quality Control Analysts|1|0|0
+H-2B|2025|4|19-5011.00|Occupational Health and Safety Specialists|2|0|0
+H-2B|2025|4|21-1011.00|Substance Abuse and Behavioral Disorder Counselors|2|0|0
+H-2B|2025|4|21-1014.00|Mental Health Counselors|1|0|0
+H-2B|2025|4|21-1029.00|Social Workers, All Other|1|0|0
+H-2B|2025|4|21-2011.00|Clergy|1|0|0
+H-2B|2025|4|23-2011.00|Paralegals and Legal Assistants|2|0|0
+H-2B|2025|4|25-2011.00|Preschool Teachers, Except Special Education|2|0|0
+H-2B|2025|4|25-2021.00|Elementary School Teachers, Except Special Education|1|1|1
+H-2B|2025|4|25-2031.00|Secondary School Teachers, Except Special and Career/Technical Education|1|0|0
+H-2B|2025|4|25-3021.00|Self-Enrichment Teachers|14|14|194
+H-2B|2025|4|25-3041.00|Tutors|1|0|0
+H-2B|2025|4|25-9042.00|Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education|1|1|12
+H-2B|2025|4|27-1013.00|Fine Artists, Including Painters, Sculptors, and Illustrators|2|1|10
+H-2B|2025|4|27-1021.00|Commercial and Industrial Designers|1|0|0
+H-2B|2025|4|27-1023.00|Floral Designers|11|10|675
+H-2B|2025|4|27-1024.00|Graphic Designers|2|0|0
+H-2B|2025|4|27-2012.00|Producers and Directors|2|0|0
+H-2B|2025|4|27-2022.00|Coaches and Scouts|24|17|62
+H-2B|2025|4|27-2023.00|Umpires, Referees, and Other Sports Officials|1|0|0
+H-2B|2025|4|27-2032.00|Choreographers|1|0|0
+H-2B|2025|4|27-3091.00|Interpreters and Translators|2|0|0
+H-2B|2025|4|29-2052.00|Pharmacy Technicians|1|0|0
+H-2B|2025|4|29-2053.00|Psychiatric Technicians|1|0|0
+H-2B|2025|4|29-2056.00|Veterinary Technologists and Technicians|2|2|15
+H-2B|2025|4|29-2072.00|Medical Records Specialists|1|1|1
+H-2B|2025|4|31-1121.00|Home Health Aides|23|2|2
+H-2B|2025|4|31-1122.00|Personal Care Aides|24|9|23
+H-2B|2025|4|31-1131|Nursing Assistant|1|0|0
+H-2B|2025|4|31-1131.00|Nursing Assistants|6|1|25
+H-2B|2025|4|31-9011.00|Massage Therapists|5|3|8
+H-2B|2025|4|31-9096.00|Veterinary Assistants and Laboratory Animal Caretakers|2|2|3
+H-2B|2025|4|31-9099.00|Healthcare Support Workers, All Other|2|0|0
+H-2B|2025|4|33-3012.00|Correctional Officers and Jailers|1|0|0
+H-2B|2025|4|33-9032.00|Security Guards|2|2|10
+H-2B|2025|4|33-9091.00|Crossing Guards and Flaggers|3|3|104
+H-2B|2025|4|33-9092.00|Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers|50|45|1309
+H-2B|2025|4|35-1011.00|Chefs and Head Cooks|40|14|39
+H-2B|2025|4|35-1012.00|First-Line Supervisors of Food Preparation and Serving Workers|139|130|498
+H-2B|2025|4|35-2011.00|Cooks, Fast Food|56|44|675
+H-2B|2025|4|35-2012.00|Cooks, Institution and Cafeteria|12|8|97
+H-2B|2025|4|35-2013.00|Cooks, Private Household|12|5|5
+H-2B|2025|4|35-2014.00|Cooks, Restaurant|1169|1023|11110
+H-2B|2025|4|35-2015.00|Cooks, Short Order|137|114|1103
+H-2B|2025|4|35-2019.00|Cooks, All Other|2|2|5
+H-2B|2025|4|35-2021|Food Preparation Worker|1|1|30
+H-2B|2025|4|35-2021.00|Food Preparation Workers|278|215|1862
+H-2B|2025|4|35-3011.00|Bartenders|158|151|871
+H-2B|2025|4|35-3023.00|Fast Food and Counter Workers|360|333|8408
+H-2B|2025|4|35-3023.01|Baristas|25|18|146
+H-2B|2025|4|35-3031.00|Waiters and Waitresses|591|547|7100
+H-2B|2025|4|35-3041.00|Food Servers, Nonrestaurant|12|9|66
+H-2B|2025|4|35-9011.00|Dining Room and Cafeteria Attendants and Bartender Helpers|178|159|1880
+H-2B|2025|4|35-9021.00|Dishwashers|274|232|2277
+H-2B|2025|4|35-9031.00|Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop|52|42|301
+H-2B|2025|4|35-9099.00|Food Preparation and Serving Related Workers, All Other|2|2|18
+H-2B|2025|4|37-1011.00|First-Line Supervisors of Housekeeping and Janitorial Workers|21|18|79
+H-2B|2025|4|37-1012.00|First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers|81|72|463
+H-2B|2025|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|359|279|4200
+H-2B|2025|4|37-2012.00|Maids and Housekeeping Cleaners|1124|978|15727
+H-2B|2025|4|37-2019.00|Building Cleaning Workers, All Other|5|4|50
+H-2B|2025|4|37-2021.00|Pest Control Workers|1|0|0
+H-2B|2025|4|37-3011|Landscaping and Groundskeeping Workers|1|0|0
+H-2B|2025|4|37-3011.00|Landscaping and Groundskeeping Workers|5843|4792|89013
+H-2B|2025|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|25|17|168
+H-2B|2025|4|37-3013.00|Tree Trimmers and Pruners|106|90|1924
+H-2B|2025|4|37-3019.00|Grounds Maintenance Workers, All Other|16|12|135
+H-2B|2025|4|39-1014.00|First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services|4|4|5
+H-2B|2025|4|39-2011.00|Animal Trainers|5|3|19
+H-2B|2025|4|39-2021.00|Animal Caretakers|250|228|2973
+H-2B|2025|4|39-3011.00|Gambling Dealers|2|0|0
+H-2B|2025|4|39-3091.00|Amusement and Recreation Attendants|388|362|9622
+H-2B|2025|4|39-3093.00|Locker Room, Coatroom, and Dressing Room Attendants|14|12|59
+H-2B|2025|4|39-5011.00|Barbers|1|0|0
+H-2B|2025|4|39-5012.00|Hairdressers, Hairstylists, and Cosmetologists|4|1|4
+H-2B|2025|4|39-5092.00|Manicurists and Pedicurists|3|1|3
+H-2B|2025|4|39-6011.00|Baggage Porters and Bellhops|36|34|277
+H-2B|2025|4|39-6012.00|Concierges|18|8|25
+H-2B|2025|4|39-7011.00|Tour Guides and Escorts|4|1|6
+H-2B|2025|4|39-7012.00|Travel Guides|6|5|77
+H-2B|2025|4|39-9011.00|Childcare Workers|13|8|56
+H-2B|2025|4|39-9011.01|Nannies|100|57|57
+H-2B|2025|4|39-9031.00|Exercise Trainers and Group Fitness Instructors|3|0|0
+H-2B|2025|4|39-9032.00|Recreation Workers|19|13|62
+H-2B|2025|4|39-9099.00|Personal Care and Service Workers, All Other|3|0|0
+H-2B|2025|4|41-2011.00|Cashiers|48|34|362
+H-2B|2025|4|41-2021.00|Counter and Rental Clerks|2|1|6
+H-2B|2025|4|41-2031.00|Retail Salespersons|63|46|367
+H-2B|2025|4|41-3031.00|Securities, Commodities, and Financial Services Sales Agents|1|0|0
+H-2B|2025|4|41-3041.00|Travel Agents|1|0|0
+H-2B|2025|4|41-3091.00|Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel|1|1|2
+H-2B|2025|4|41-4011.00|Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products|1|0|0
+H-2B|2025|4|41-4011.07|Solar Sales Representatives and Assessors|2|0|0
+H-2B|2025|4|41-9091.00|Door-to-Door Sales Workers, News and Street Vendors, and Related Workers|50|49|1586
+H-2B|2025|4|43-2011.00|Switchboard Operators, Including Answering Service|1|0|0
+H-2B|2025|4|43-3021.00|Billing and Posting Clerks|2|1|1
+H-2B|2025|4|43-3031.00|Bookkeeping, Accounting, and Auditing Clerks|3|1|1
+H-2B|2025|4|43-3061.00|Procurement Clerks|2|1|3
+H-2B|2025|4|43-4051.00|Customer Service Representatives|4|3|23
+H-2B|2025|4|43-4071.00|File Clerks|1|0|0
+H-2B|2025|4|43-4081.00|Hotel, Motel, and Resort Desk Clerks|225|201|1159
+H-2B|2025|4|43-4111.00|Interviewers, Except Eligibility and Loan|1|1|6
+H-2B|2025|4|43-4171.00|Receptionists and Information Clerks|6|4|16
+H-2B|2025|4|43-4181.00|Reservation and Transportation Ticket Agents and Travel Clerks|2|1|3
+H-2B|2025|4|43-5021.00|Couriers and Messengers|3|2|27
+H-2B|2025|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|3|1|3
+H-2B|2025|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|5|5|35
+H-2B|2025|4|43-6011.00|Executive Secretaries and Executive Administrative Assistants|1|0|0
+H-2B|2025|4|43-6012.00|Legal Secretaries and Administrative Assistants|1|0|0
+H-2B|2025|4|43-6014.00|Secretaries and Administrative Assistants, Except Legal, Medical, and Executive|4|2|2
+H-2B|2025|4|43-9021.00|Data Entry Keyers|2|0|0
+H-2B|2025|4|43-9051.00|Mail Clerks and Mail Machine Operators, Except Postal Service|1|0|0
+H-2B|2025|4|43-9061.00|Office Clerks, General|15|10|41
+H-2B|2025|4|45-1011.00|First-Line Supervisors of Farming, Fishing, and Forestry Workers|2|0|0
+H-2B|2025|4|45-2041.00|Graders and Sorters, Agricultural Products|13|12|392
+H-2B|2025|4|45-2091.00|Agricultural Equipment Operators|5|4|49
+H-2B|2025|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|41|31|661
+H-2B|2025|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|7|3|10
+H-2B|2025|4|45-2099.00|Agricultural Workers, All Other|2|1|4
+H-2B|2025|4|45-3031.00|Fishing and Hunting Workers|75|66|1769
+H-2B|2025|4|45-4011.00|Forest and Conservation Workers|253|229|13756
+H-2B|2025|4|45-4022.00|Logging Equipment Operators|1|1|75
+H-2B|2025|4|45-4029.00|Logging Workers, All Other|1|0|0
+H-2B|2025|4|47-1011.00|First-Line Supervisors of Construction Trades and Extraction Workers|3|1|3
+H-2B|2025|4|47-2021.00|Brickmasons and Blockmasons|11|7|77
+H-2B|2025|4|47-2022.00|Stonemasons|10|5|41
+H-2B|2025|4|47-2031.00|Carpenters|61|35|369
+H-2B|2025|4|47-2041.00|Carpet Installers|1|1|28
+H-2B|2025|4|47-2042.00|Floor Layers, Except Carpet, Wood, and Hard Tiles|4|2|9
+H-2B|2025|4|47-2043.00|Floor Sanders and Finishers|2|1|30
+H-2B|2025|4|47-2044.00|Tile and Stone Setters|20|13|157
+H-2B|2025|4|47-2051.00|Cement Masons and Concrete Finishers|270|209|2599
+H-2B|2025|4|47-2061.00|Construction Laborers|1064|604|8847
+H-2B|2025|4|47-2071.00|Paving, Surfacing, and Tamping Equipment Operators|20|13|77
+H-2B|2025|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|36|28|353
+H-2B|2025|4|47-2081.00|Drywall and Ceiling Tile Installers|12|7|146
+H-2B|2025|4|47-2111.00|Electricians|10|4|31
+H-2B|2025|4|47-2121.00|Glaziers|1|0|0
+H-2B|2025|4|47-2131.00|Insulation Workers, Floor, Ceiling, and Wall|5|5|27
+H-2B|2025|4|47-2141.00|Painters, Construction and Maintenance|17|14|127
+H-2B|2025|4|47-2151.00|Pipelayers|9|4|18
+H-2B|2025|4|47-2152.00|Plumbers, Pipefitters, and Steamfitters|15|9|92
+H-2B|2025|4|47-2161.00|Plasterers and Stucco Masons|4|3|48
+H-2B|2025|4|47-2171.00|Reinforcing Iron and Rebar Workers|100|8|165
+H-2B|2025|4|47-2181.00|Roofers|72|51|854
+H-2B|2025|4|47-2211.00|Sheet Metal Workers|38|3|12
+H-2B|2025|4|47-2221.00|Structural Iron and Steel Workers|17|6|268
+H-2B|2025|4|47-2231.00|Solar Photovoltaic Installers|1|0|0
+H-2B|2025|4|47-3011.00|Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters|59|40|518
+H-2B|2025|4|47-3012.00|Helpers--Carpenters|118|94|1636
+H-2B|2025|4|47-3013.00|Helpers--Electricians|24|1|2
+H-2B|2025|4|47-3014.00|Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons|43|34|301
+H-2B|2025|4|47-3015.00|Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters|18|13|222
+H-2B|2025|4|47-3016.00|Helpers--Roofers|141|113|1874
+H-2B|2025|4|47-3019.00|Helpers, Construction Trades, All Other|24|12|152
+H-2B|2025|4|47-4031.00|Fence Erectors|32|22|235
+H-2B|2025|4|47-4041.00|Hazardous Materials Removal Workers|5|3|33
+H-2B|2025|4|47-4051.00|Highway Maintenance Workers|46|41|733
+H-2B|2025|4|47-4071.00|Septic Tank Servicers and Sewer Pipe Cleaners|1|1|2
+H-2B|2025|4|47-4091.00|Segmental Pavers|39|35|282
+H-2B|2025|4|47-4099.00|Construction and Related Workers, All Other|2|2|41
+H-2B|2025|4|47-5022.00|Excavating and Loading Machine and Dragline Operators, Surface Mining|3|3|20
+H-2B|2025|4|47-5051.00|Rock Splitters, Quarry|27|26|536
+H-2B|2025|4|47-5071.00|Roustabouts, Oil and Gas|3|1|2
+H-2B|2025|4|47-5081.00|Helpers--Extraction Workers|2|1|10
+H-2B|2025|4|49-1011.00|First-Line Supervisors of Mechanics, Installers, and Repairers|2|1|1
+H-2B|2025|4|49-2011.00|Computer, Automated Teller, and Office Machine Repairers|1|0|0
+H-2B|2025|4|49-2021.00|Radio, Cellular, and Tower Equipment Installers and Repairers|1|1|45
+H-2B|2025|4|49-2022.00|Telecommunications Equipment Installers and Repairers, Except Line Installers|1|0|0
+H-2B|2025|4|49-2092.00|Electric Motor, Power Tool, and Related Repairers|2|2|6
+H-2B|2025|4|49-2093.00|Electrical and Electronics Installers and-Repairers, Transpo|1|0|0
+H-2B|2025|4|49-2096.00|Electronic Equipment Installers and Repairers, Motor Vehicles|1|1|12
+H-2B|2025|4|49-3011.00|Aircraft Mechanics and Service Technicians|2|1|1
+H-2B|2025|4|49-3021.00|Automotive Body and Related Repairers|12|5|60
+H-2B|2025|4|49-3023|Automotive Service Technicians and Mechanics|1|0|0
+H-2B|2025|4|49-3023.00|Automotive Service Technicians and Mechanics|12|8|27
+H-2B|2025|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|27|17|77
+H-2B|2025|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|4|4|17
+H-2B|2025|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|3|3|20
+H-2B|2025|4|49-3053.00|Outdoor Power Equipment and Other Small Engine Mechanics|5|4|38
+H-2B|2025|4|49-3091.00|Bicycle Repairers|4|4|11
+H-2B|2025|4|49-3092.00|Recreational Vehicle Service Technicians|1|1|2
+H-2B|2025|4|49-3093.00|Tire Repairers and Changers|2|1|5
+H-2B|2025|4|49-9021.00|Heating, Air Conditioning, and Refrigeration Mechanics and Installers|14|2|4
+H-2B|2025|4|49-9041.00|Industrial Machinery Mechanics|4|2|10
+H-2B|2025|4|49-9043.00|Maintenance Workers, Machinery|4|3|7
+H-2B|2025|4|49-9045.00|Refractory Materials Repairers, Except Brickmasons|3|0|0
+H-2B|2025|4|49-9051.00|Electrical Power-Line Installers and Repairers|1|0|0
+H-2B|2025|4|49-9052.00|Telecommunications Line Installers and Repairers|3|2|4
+H-2B|2025|4|49-9064.00|Watch and Clock Repairers|3|0|0
+H-2B|2025|4|49-9071.00|Maintenance and Repair Workers, General|60|42|197
+H-2B|2025|4|49-9081.00|Wind Turbine Service Technicians|13|7|170
+H-2B|2025|4|49-9091.00|Coin, Vending, and Amusement Machine Servicers and Repairers|1|0|0
+H-2B|2025|4|49-9095.00|Manufactured Building and Mobile Home Installers|1|1|6
+H-2B|2025|4|49-9096.00|Riggers|1|0|0
+H-2B|2025|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|202|175|2405
+H-2B|2025|4|49-9099.00|Installation, Maintenance, and Repair Workers, All Other|118|87|1644
+H-2B|2025|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|7|1|1
+H-2B|2025|4|51-2022.00|Electrical and Electronic Equipment Assemblers|1|0|0
+H-2B|2025|4|51-2041.00|Structural Metal Fabricators and Fitters|57|1|25
+H-2B|2025|4|51-2051.00|Fiberglass Laminators and Fabricators|1|1|12
+H-2B|2025|4|51-2092.00|Team Assemblers|38|32|489
+H-2B|2025|4|51-2099.00|Assemblers and Fabricators, All Other|9|8|111
+H-2B|2025|4|51-3011.00|Bakers|14|10|74
+H-2B|2025|4|51-3021.00|Butchers and Meat Cutters|5|3|30
+H-2B|2025|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|198|170|8109
+H-2B|2025|4|51-3023.00|Slaughterers and Meat Packers|11|8|198
+H-2B|2025|4|51-3091.00|Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders|1|1|21
+H-2B|2025|4|51-3092.00|Food Batchmakers|37|30|263
+H-2B|2025|4|51-3093.00|Food Cooking Machine Operators and Tenders|27|26|456
+H-2B|2025|4|51-4033.00|Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic|2|0|0
+H-2B|2025|4|51-4034.00|Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic|3|0|0
+H-2B|2025|4|51-4041.00|Machinists|4|2|4
+H-2B|2025|4|51-4051.00|Metal-Refining Furnace Operators and Tenders|1|0|0
+H-2B|2025|4|51-4072.00|Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic|4|1|25
+H-2B|2025|4|51-4081.00|Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic|2|1|24
+H-2B|2025|4|51-4111.00|Tool and Die Makers|1|0|0
+H-2B|2025|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|24|6|128
+H-2B|2025|4|51-4192.00|Layout Workers, Metal and Plastic|2|0|0
+H-2B|2025|4|51-5112.00|Printing Press Operators|1|0|0
+H-2B|2025|4|51-5113.00|Print Binding and Finishing Workers|2|1|18
+H-2B|2025|4|51-6011.00|Laundry and Dry-Cleaning Workers|80|69|1353
+H-2B|2025|4|51-6021.00|Pressers, Textile, Garment, and Related Materials|3|2|9
+H-2B|2025|4|51-6031.00|Sewing Machine Operators|4|1|9
+H-2B|2025|4|51-6041.00|Shoe and Leather Workers and Repairers|1|1|7
+H-2B|2025|4|51-6052.00|Tailors, Dressmakers, and Custom Sewers|1|1|9
+H-2B|2025|4|51-6062.00|Textile Cutting Machine Setters, Operators, and Tenders|6|2|119
+H-2B|2025|4|51-6064.00|Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders|1|1|20
+H-2B|2025|4|51-6091.00|Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers|2|0|0
+H-2B|2025|4|51-7011.00|Cabinetmakers and Bench Carpenters|4|2|22
+H-2B|2025|4|51-7021.00|Furniture Finishers|2|0|0
+H-2B|2025|4|51-7041.00|Sawing Machine Setters, Operators, and Tenders, Wood|6|4|46
+H-2B|2025|4|51-7042.00|Woodworking Machine Setters, Operators, and Tenders, Except Sawing|12|9|102
+H-2B|2025|4|51-8099.00|Plant and System Operators, All Other|1|1|1
+H-2B|2025|4|51-9012.00|Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders|8|8|13
+H-2B|2025|4|51-9022.00|Grinding and Polishing Workers, Hand|1|0|0
+H-2B|2025|4|51-9031.00|Cutters and Trimmers, Hand|6|6|86
+H-2B|2025|4|51-9032.00|Cutting and Slicing Machine Setters, Operators, and Tenders|5|4|69
+H-2B|2025|4|51-9071.00|Jewelers and Precious Stone and Metal Workers|5|4|11
+H-2B|2025|4|51-9071.06|Gem and Diamond Workers|1|1|7
+H-2B|2025|4|51-9111.00|Packaging and Filling Machine Operators and Tenders|17|13|132
+H-2B|2025|4|51-9124.00|Coating, Painting, and Spraying Machine Setters, Operators, and Tenders|2|2|5
+H-2B|2025|4|51-9161.00|Computer Numerically Controlled Tool Operators|3|0|0
+H-2B|2025|4|51-9191.00|Adhesive Bonding Machine Operators and Tenders|2|0|0
+H-2B|2025|4|51-9192.00|Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders|4|4|49
+H-2B|2025|4|51-9193.00|Cooling and Freezing Equipment Operators and Tenders|15|14|138
+H-2B|2025|4|51-9194.00|Etchers and Engravers|2|1|4
+H-2B|2025|4|51-9195.00|Molders, Shapers, and Casters, Except Metal and Plastic|6|5|39
+H-2B|2025|4|51-9195.03|Stone Cutters and Carvers, Manufacturing|4|3|45
+H-2B|2025|4|51-9195.04|Glass Blowers, Molders, Benders, and Finishers|1|1|3
+H-2B|2025|4|51-9198.00|Helpers--Production Workers|72|52|733
+H-2B|2025|4|51-9199.00|Production Workers, All Other|2|1|3
+H-2B|2025|4|53-1042.00|First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand|5|5|17
+H-2B|2025|4|53-1049.00|First-Line Supervisors of Transportation Workers, All Other|1|0|0
+H-2B|2025|4|53-2012.00|Commercial Pilots|1|1|2
+H-2B|2025|4|53-3031.00|Driver/Sales Workers|13|11|173
+H-2B|2025|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|208|101|1359
+H-2B|2025|4|53-3033.00|Light Truck Drivers|36|34|347
+H-2B|2025|4|53-3051.00|Bus Drivers, School|2|0|0
+H-2B|2025|4|53-3052.00|Bus Drivers, Transit and Intercity|7|3|31
+H-2B|2025|4|53-3053.00|Shuttle Drivers and Chauffeurs|20|14|83
+H-2B|2025|4|53-3054.00|Taxi Drivers|2|0|0
+H-2B|2025|4|53-4013.00|Rail Yard Engineers, Dinkey Operators, and Hostlers|1|1|13
+H-2B|2025|4|53-5021.00|Captains, Mates, and Pilots of Water Vessels|2|0|0
+H-2B|2025|4|53-6021.00|Parking Attendants|4|4|26
+H-2B|2025|4|53-6031.00|Automotive and Watercraft Service Attendants|3|3|34
+H-2B|2025|4|53-6099.00|Transportation Workers, All Other|33|1|40
+H-2B|2025|4|53-7041.00|Hoist and Winch Operators|1|0|0
+H-2B|2025|4|53-7051.00|Industrial Truck and Tractor Operators|30|24|608
+H-2B|2025|4|53-7061.00|Cleaners of Vehicles and Equipment|17|14|89
+H-2B|2025|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|290|241|3612
+H-2B|2025|4|53-7062.04|Recycling and Reclamation Workers|4|3|28
+H-2B|2025|4|53-7063.00|Machine Feeders and Offbearers|4|4|24
+H-2B|2025|4|53-7064.00|Packers and Packagers, Hand|90|79|2267
+H-2B|2025|4|53-7065.00|Stockers and Order Fillers|50|29|451
+H-2B|2025|4|53-7072.00|Pump Operators, Except Wellhead Pumpers|8|7|18
+H-2B|2025|4|53-7073.00|Wellhead Pumpers|3|0|0
+H-2B|2025|4|53-7081.00|Refuse and Recyclable Material Collectors|4|3|26
+H-2B|2025|4|53-7121.00|Tank Car, Truck, and Ship Loaders|3|3|28
+H-2B|2025|4|53-7199.00|Material Moving Workers, All Other|2|2|33
+H-2B|2026|4||Special Needs caregiver|1|0|0
+H-2B|2026|4|11-1021.00|General and Operations Managers|3|0|0
+H-2B|2026|4|11-2032.00|Public Relations Managers|2|0|0
+H-2B|2026|4|11-3013.00|Facilities Managers|2|0|0
+H-2B|2026|4|11-3051.00|Industrial Production Managers|1|0|0
+H-2B|2026|4|11-3071.00|Transportation, Storage, and Distribution Managers|1|0|0
+H-2B|2026|4|11-9039.00|Education Administrators, All Other|1|0|0
+H-2B|2026|4|11-9051.00|Food Service Managers|6|5|15
+H-2B|2026|4|11-9072.00|Entertainment and Recreation Managers, Except Gambling|1|0|0
+H-2B|2026|4|11-9081.00|Lodging Managers|4|4|10
+H-2B|2026|4|11-9179.00|Personal Service Managers, All Other|7|4|4
+H-2B|2026|4|13-1041.00|Compliance Officers|1|1|1
+H-2B|2026|4|13-1082.00|Project Management Specialists|2|1|2
+H-2B|2026|4|13-1121.00|Meeting, Convention, and Event Planners|1|1|1
+H-2B|2026|4|13-1151.00|Training and Development Specialists|7|4|4
+H-2B|2026|4|13-1161.00|Market Research Analysts and Marketing Specialists|2|2|2
+H-2B|2026|4|13-1161.01|Search Marketing Strategists|1|0|0
+H-2B|2026|4|13-2022.00|Appraisers of Personal and Business Property|1|1|7
+H-2B|2026|4|15-1232.00|Computer User Support Specialists|1|0|0
+H-2B|2026|4|17-1012.00|Landscape Architects|1|1|1
+H-2B|2026|4|17-2011.00|Aerospace Engineers|1|0|0
+H-2B|2026|4|17-2121.00|Marine Engineers and Naval Architects|1|1|1
+H-2B|2026|4|17-3011.00|Architectural and Civil Drafters|4|0|0
+H-2B|2026|4|17-3024.00|Electro-Mechanical and Mechatronics Technologists and Technicians|5|2|17
+H-2B|2026|4|17-3027.00|Mechanical Engineering Technologists and Technicians|1|0|0
+H-2B|2026|4|17-3029.00|Engineering Technologists and Technicians, Except Drafters, All Other|1|0|0
+H-2B|2026|4|19-1012.00|Food Scientists and Technologists|1|1|1
+H-2B|2026|4|19-4012.00|Agricultural Technicians|2|1|1
+H-2B|2026|4|21-1012.00|Educational, Guidance, and Career Counselors and Advisors|1|1|1
+H-2B|2026|4|23|238210|1|0|0
+H-2B|2026|4|23-2011.00|Paralegals and Legal Assistants|2|1|1
+H-2B|2026|4|25-3021.00|Self-Enrichment Teachers|16|14|140
+H-2B|2026|4|25-3041.00|Tutors|2|0|0
+H-2B|2026|4|25-4011.00|Archivists|3|1|89
+H-2B|2026|4|25-9042.00|Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education|1|1|5
+H-2B|2026|4|27-1013.00|Fine Artists, Including Painters, Sculptors, and Illustrators|3|1|5
+H-2B|2026|4|27-1019.00|Artists and Related Workers, All Other|2|0|0
+H-2B|2026|4|27-1023.00|Floral Designers|16|15|1312
+H-2B|2026|4|27-1024.00|Graphic Designers|2|0|0
+H-2B|2026|4|27-1025.00|Interior Designers|1|0|0
+H-2B|2026|4|27-2011.00|Actors|1|0|0
+H-2B|2026|4|27-2022.00|Coaches and Scouts|18|14|59
+H-2B|2026|4|27-3091.00|Interpreters and Translators|2|1|1
+H-2B|2026|4|27-4011.00|Audio and Video Technicians|1|1|1
+H-2B|2026|4|27-4031.00|Camera Operators, Television, Video, and Film|1|1|1
+H-2B|2026|4|29-2056.00|Veterinary Technologists and Technicians|2|2|15
+H-2B|2026|4|29-2072.00|Medical Records Specialists|1|0|0
+H-2B|2026|4|31-1121.00|Home Health Aides|16|9|16
+H-2B|2026|4|31-1122.00|Personal Care Aides|18|4|14
+H-2B|2026|4|31-1131.00|Nursing Assistants|3|1|13
+H-2B|2026|4|31-9011.00|Massage Therapists|3|1|3
+H-2B|2026|4|31-9096.00|Veterinary Assistants and Laboratory Animal Caretakers|4|3|5
+H-2B|2026|4|31-9099.00|Healthcare Support Workers, All Other|1|0|0
+H-2B|2026|4|33-1099.00|First-Line Supervisors of Protective Service Workers, All Other|1|1|20
+H-2B|2026|4|33-2011.00|Firefighters|2|2|50
+H-2B|2026|4|33-9032.00|Security Guards|4|2|15
+H-2B|2026|4|33-9091.00|Crossing Guards and Flaggers|8|8|185
+H-2B|2026|4|33-9092.00|Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers|47|37|816
+H-2B|2026|4|35-1011.00|Chefs and Head Cooks|53|27|86
+H-2B|2026|4|35-1012.00|First-Line Supervisors of Food Preparation and Serving Workers|173|158|606
+H-2B|2026|4|35-2011.00|Cooks, Fast Food|210|176|3703
+H-2B|2026|4|35-2012.00|Cooks, Institution and Cafeteria|35|16|173
+H-2B|2026|4|35-2013.00|Cooks, Private Household|7|1|1
+H-2B|2026|4|35-2014.00|Cooks, Restaurant|1321|1113|11843
+H-2B|2026|4|35-2015.00|Cooks, Short Order|189|142|2409
+H-2B|2026|4|35-2019.00|Cooks, All Other|34|28|935
+H-2B|2026|4|35-2021.00|Food Preparation Workers|305|216|2110
+H-2B|2026|4|35-3011.00|Bartenders|193|186|1281
+H-2B|2026|4|35-3023.00|Fast Food and Counter Workers|289|245|5497
+H-2B|2026|4|35-3023.01|Baristas|21|17|115
+H-2B|2026|4|35-3031.00|Waiters and Waitresses|629|538|7070
+H-2B|2026|4|35-3041.00|Food Servers, Nonrestaurant|24|23|260
+H-2B|2026|4|35-9011.00|Dining Room and Cafeteria Attendants and Bartender Helpers|223|189|2382
+H-2B|2026|4|35-9021.00|Dishwashers|334|247|2239
+H-2B|2026|4|35-9031.00|Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop|54|45|314
+H-2B|2026|4|35-9099.00|Food Preparation and Serving Related Workers, All Other|3|2|21
+H-2B|2026|4|37-1011.00|First-Line Supervisors of Housekeeping and Janitorial Workers|35|33|132
+H-2B|2026|4|37-1012.00|First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers|102|84|551
+H-2B|2026|4|37-2011.00|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|520|405|5379
+H-2B|2026|4|37-2012.00|Maids and Housekeeping Cleaners|1191|970|16354
+H-2B|2026|4|37-2019.00|Building Cleaning Workers, All Other|6|5|40
+H-2B|2026|4|37-2021.00|Pest Control Workers|2|2|7
+H-2B|2026|4|37-3011.00|Landscaping and Groundskeeping Workers|7923|5716|109664
+H-2B|2026|4|37-3012.00|Pesticide Handlers, Sprayers, and Applicators, Vegetation|29|18|176
+H-2B|2026|4|37-3013.00|Tree Trimmers and Pruners|125|89|1737
+H-2B|2026|4|37-3019.00|Grounds Maintenance Workers, All Other|26|18|396
+H-2B|2026|4|39-1014.00|First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services|6|6|22
+H-2B|2026|4|39-1022.00|First-Line Supervisors of Personal Service Workers|1|1|1
+H-2B|2026|4|39-2011.00|Animal Trainers|5|4|24
+H-2B|2026|4|39-2021.00|Animal Caretakers|239|216|3294
+H-2B|2026|4|39-3011.00|Gambling Dealers|2|2|310
+H-2B|2026|4|39-3091.00|Amusement and Recreation Attendants|463|393|10725
+H-2B|2026|4|39-3093.00|Locker Room, Coatroom, and Dressing Room Attendants|13|12|61
+H-2B|2026|4|39-4012.00|Crematory Operators|2|0|0
+H-2B|2026|4|39-5012.00|Hairdressers, Hairstylists, and Cosmetologists|5|1|1
+H-2B|2026|4|39-5092.00|Manicurists and Pedicurists|3|2|5
+H-2B|2026|4|39-5093.00|Shampooers|2|0|0
+H-2B|2026|4|39-6011.00|Baggage Porters and Bellhops|32|31|228
+H-2B|2026|4|39-6012.00|Concierges|13|13|73
+H-2B|2026|4|39-7011.00|Tour Guides and Escorts|3|3|23
+H-2B|2026|4|39-7012.00|Travel Guides|3|3|18
+H-2B|2026|4|39-9011.00|Childcare Workers|9|7|87
+H-2B|2026|4|39-9011.01|Nannies|90|64|64
+H-2B|2026|4|39-9031.00|Exercise Trainers and Group Fitness Instructors|2|2|4
+H-2B|2026|4|39-9032.00|Recreation Workers|20|17|120
+H-2B|2026|4|39-9099.00|Personal Care and Service Workers, All Other|1|0|0
+H-2B|2026|4|41-1011.00|First-Line Supervisors of Retail Sales Workers|1|1|1
+H-2B|2026|4|41-2011.00|Cashiers|50|37|407
+H-2B|2026|4|41-2021.00|Counter and Rental Clerks|4|4|18
+H-2B|2026|4|41-2031.00|Retail Salespersons|72|57|400
+H-2B|2026|4|41-3091.00|Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel|1|1|2
+H-2B|2026|4|41-9091.00|Door-to-Door Sales Workers, News and Street Vendors, and Related Workers|64|43|1510
+H-2B|2026|4|43-1011.00|First-Line Supervisors of Office and Administrative Support Workers|1|1|1
+H-2B|2026|4|43-3031.00|Bookkeeping, Accounting, and Auditing Clerks|1|1|1
+H-2B|2026|4|43-3051.00|Payroll and Timekeeping Clerks|1|0|0
+H-2B|2026|4|43-3061.00|Procurement Clerks|1|0|0
+H-2B|2026|4|43-4051.00|Customer Service Representatives|2|1|12
+H-2B|2026|4|43-4081.00|Hotel, Motel, and Resort Desk Clerks|253|210|1346
+H-2B|2026|4|43-4141.00|New Accounts Clerks|1|1|8
+H-2B|2026|4|43-4151.00|Order Clerks|1|1|1
+H-2B|2026|4|43-4161.00|Human Resources Assistants, Except Payroll and Timekeeping|1|1|7
+H-2B|2026|4|43-4171.00|Receptionists and Information Clerks|12|9|44
+H-2B|2026|4|43-5011.00|Cargo and Freight Agents|1|0|0
+H-2B|2026|4|43-5021.00|Couriers and Messengers|1|0|0
+H-2B|2026|4|43-5032.00|Dispatchers, Except Police, Fire, and Ambulance|3|1|3
+H-2B|2026|4|43-5061.00|Production, Planning, and Expediting Clerks|1|1|1
+H-2B|2026|4|43-5071.00|Shipping, Receiving, and Inventory Clerks|11|9|122
+H-2B|2026|4|43-6011.00|Executive Secretaries and Executive Administrative Assistants|2|1|1
+H-2B|2026|4|43-6014.00|Secretaries and Administrative Assistants, Except Legal, Medical, and Executive|5|2|3
+H-2B|2026|4|43-9061.00|Office Clerks, General|14|8|15
+H-2B|2026|4|43-9081.00|Proofreaders and Copy Markers|1|0|0
+H-2B|2026|4|43-9199.00|Office and Administrative Support Workers, All Other|1|0|0
+H-2B|2026|4|45-2041.00|Graders and Sorters, Agricultural Products|14|11|320
+H-2B|2026|4|45-2091.00|Agricultural Equipment Operators|9|6|73
+H-2B|2026|4|45-2092.00|Farmworkers and Laborers, Crop, Nursery, and Greenhouse|46|34|519
+H-2B|2026|4|45-2093.00|Farmworkers, Farm, Ranch, and Aquacultural Animals|8|3|10
+H-2B|2026|4|45-3031.00|Fishing and Hunting Workers|57|52|1452
+H-2B|2026|4|45-4011|Forest and Conservation Workers|1|1|35
+H-2B|2026|4|45-4011.00|Forest and Conservation Workers|314|257|15345
+H-2B|2026|4|45-4022.00|Logging Equipment Operators|1|0|0
+H-2B|2026|4|45-4029.00|Logging Workers, All Other|1|1|2
+H-2B|2026|4|47-1011.00|First-Line Supervisors of Construction Trades and Extraction Workers|8|2|5
+H-2B|2026|4|47-2021.00|Brickmasons and Blockmasons|13|8|69
+H-2B|2026|4|47-2022.00|Stonemasons|11|5|43
+H-2B|2026|4|47-2031.00|Carpenter|80|48|578
+H-2B|2026|4|47-2041.00|Carpet Installers|2|1|28
+H-2B|2026|4|47-2042.00|Floor Layers, Except Carpet, Wood, and Hard Tiles|3|3|22
+H-2B|2026|4|47-2043.00|Floor Sanders and Finishers|1|1|25
+H-2B|2026|4|47-2044.00|Tile and Stone Setters|17|13|184
+H-2B|2026|4|47-2051.00|Cement Masons and Concrete Finishers|307|231|3312
+H-2B|2026|4|47-2053.00|Terrazzo Workers and Finishers|1|1|2
+H-2B|2026|4|47-2061.00|Construction Laborers|910|671|10037
+H-2B|2026|4|47-2071.00|Paving, Surfacing, and Tamping Equipment Operators|31|17|87
+H-2B|2026|4|47-2072.00|Pile Driver Operators|1|0|0
+H-2B|2026|4|47-2073.00|Operating Engineers and Other Construction Equipment Operators|67|46|485
+H-2B|2026|4|47-2081.00|Drywall and Ceiling Tile Installers|11|7|130
+H-2B|2026|4|47-2082.00|Tapers|2|1|30
+H-2B|2026|4|47-2111.00|Electricians|11|1|10
+H-2B|2026|4|47-2121.00|Glaziers|2|0|0
+H-2B|2026|4|47-2131.00|Insulation Workers, Floor, Ceiling, and Wall|5|3|14
+H-2B|2026|4|47-2141.00|Painters, Construction and Maintenance|37|22|171
+H-2B|2026|4|47-2151.00|Pipelayers|12|7|125
+H-2B|2026|4|47-2152.00|Plumbers, Pipefitters, and Steamfitters|23|11|123
+H-2B|2026|4|47-2161.00|Plasterers and Stucco Masons|9|7|119
+H-2B|2026|4|47-2171.00|Reinforcing Iron and Rebar Workers|61|52|474
+H-2B|2026|4|47-2181.00|Roofers|113|64|1201
+H-2B|2026|4|47-2211.00|Sheet Metal Workers|3|2|8
+H-2B|2026|4|47-2221.00|Structural Iron and Steel Workers|10|4|130
+H-2B|2026|4|47-3011.00|Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters|79|52|718
+H-2B|2026|4|47-3012.00|Helpers--Carpenters|116|95|1577
+H-2B|2026|4|47-3013.00|Helpers--Electricians|4|2|6
+H-2B|2026|4|47-3014.00|Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons|50|41|410
+H-2B|2026|4|47-3015.00|Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters|21|15|136
+H-2B|2026|4|47-3016.00|Helpers--Roofers|179|115|1939
+H-2B|2026|4|47-3019.00|Helpers, Construction Trades, All Other|36|21|213
+H-2B|2026|4|47-4031.00|Fence Erectors|40|33|338
+H-2B|2026|4|47-4041.00|Hazardous Materials Removal Workers|2|2|18
+H-2B|2026|4|47-4051.00|Highway Maintenance Workers|48|40|787
+H-2B|2026|4|47-4071.00|Septic Tank Servicers and Sewer Pipe Cleaners|6|4|39
+H-2B|2026|4|47-4091.00|Segmental Pavers|46|37|327
+H-2B|2026|4|47-4099.00|Construction and Related Workers, All Other|6|5|48
+H-2B|2026|4|47-5013.00|Service Unit Operators, Oil and Gas|1|0|0
+H-2B|2026|4|47-5022.00|Excavating and Loading Machine and Dragline Operators, Surface Mining|2|2|12
+H-2B|2026|4|47-5051.00|Rock Splitters, Quarry|23|16|240
+H-2B|2026|4|47-5071.00|Roustabouts, Oil and Gas|1|1|2
+H-2B|2026|4|47-5081.00|Helpers--Extraction Workers|2|1|5
+H-2B|2026|4|49-1011.00|First-Line Supervisors of Mechanics, Installers, and Repairers|1|0|0
+H-2B|2026|4|49-2021.00|Radio, Cellular, and Tower Equipment Installers and Repairers|2|1|45
+H-2B|2026|4|49-2022.00|Telecommunications Equipment Installers and Repairers, Except Line Installers|2|0|0
+H-2B|2026|4|49-2091.00|Avionics Technicians|1|0|0
+H-2B|2026|4|49-2092.00|Electric Motor, Power Tool, and Related Repairers|1|1|3
+H-2B|2026|4|49-2094.00|Electrical and Electronics Repairers, Commercial and Industrial Equipment|1|1|10
+H-2B|2026|4|49-2096.00|Electronic Equipment Installers and Repairers, Motor Vehicles|1|1|12
+H-2B|2026|4|49-2098.00|Security and Fire Alarm Systems Installers|4|0|0
+H-2B|2026|4|49-3011.00|Aircraft Mechanics and Service Technicians|1|0|0
+H-2B|2026|4|49-3021.00|Automotive Body and Related Repairers|7|4|53
+H-2B|2026|4|49-3023.00|Automotive Service Technicians and Mechanics|19|9|25
+H-2B|2026|4|49-3031.00|Bus and Truck Mechanics and Diesel Engine Specialists|17|13|60
+H-2B|2026|4|49-3041.00|Farm Equipment Mechanics and Service Technicians|5|3|15
+H-2B|2026|4|49-3042.00|Mobile Heavy Equipment Mechanics, Except Engines|6|4|26
+H-2B|2026|4|49-3052.00|Motorcycle Mechanics|1|0|0
+H-2B|2026|4|49-3053.00|Outdoor Power Equipment and Other Small Engine Mechanics|6|4|47
+H-2B|2026|4|49-3091.00|Bicycle Repairers|8|6|18
+H-2B|2026|4|49-3092.00|Recreational Vehicle Service Technicians|4|3|6
+H-2B|2026|4|49-3093.00|Tire Repairers and Changers|2|2|4
+H-2B|2026|4|49-9011.00|Mechanical Door Repairers|1|1|5
+H-2B|2026|4|49-9021.00|Heating, Air Conditioning, and Refrigeration Mechanics and Installers|8|3|7
+H-2B|2026|4|49-9031.00|Home Appliance Repairers|3|1|2
+H-2B|2026|4|49-9041.00|Industrial Machinery Mechanics|8|5|22
+H-2B|2026|4|49-9043.00|Maintenance Workers, Machinery|39|37|607
+H-2B|2026|4|49-9044.00|Millwrights|2|2|12
+H-2B|2026|4|49-9051.00|Electrical Power-Line Installers and Repairers|5|1|22
+H-2B|2026|4|49-9052.00|Telecommunications Line Installers and Repairers|3|3|8
+H-2B|2026|4|49-9071|Janitors and Cleaners, Except Maids and Housekeeping Cleaners|1|1|10
+H-2B|2026|4|49-9071.00|Maintenance and Repair Workers, General|81|62|379
+H-2B|2026|4|49-9081.00|Wind Turbine Service Technicians|8|5|150
+H-2B|2026|4|49-9095.00|Manufactured Building and Mobile Home Installers|1|1|6
+H-2B|2026|4|49-9096.00|Riggers|4|1|4
+H-2B|2026|4|49-9098.00|Helpers--Installation, Maintenance, and Repair Workers|154|127|1624
+H-2B|2026|4|49-9099.00|Installation, Maintenance, and Repair Workers, All Other|91|72|1354
+H-2B|2026|4|51-1011.00|First-Line Supervisors of Production and Operating Workers|2|1|1
+H-2B|2026|4|51-2041.00|Structural Metal Fabricators and Fitters|3|0|0
+H-2B|2026|4|51-2051.00|Fiberglass Laminators and Fabricators|1|1|12
+H-2B|2026|4|51-2092.00|Team Assemblers|32|24|361
+H-2B|2026|4|51-2099.00|Assemblers and Fabricators, All Other|16|9|114
+H-2B|2026|4|51-3011.00|Bakers|19|14|150
+H-2B|2026|4|51-3021.00|Butchers and Meat Cutters|9|6|85
+H-2B|2026|4|51-3022.00|Meat, Poultry, and Fish Cutters and Trimmers|281|213|7225
+H-2B|2026|4|51-3023.00|Slaughterers and Meat Packers|13|11|193
+H-2B|2026|4|51-3091.00|Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders|1|1|12
+H-2B|2026|4|51-3092.00|Food Batchmakers|30|27|200
+H-2B|2026|4|51-3093.00|Food Cooking Machine Operators and Tenders|21|21|324
+H-2B|2026|4|51-4041.00|Machinists|4|1|10
+H-2B|2026|4|51-4072.00|Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic|1|1|5
+H-2B|2026|4|51-4081.00|Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic|2|1|24
+H-2B|2026|4|51-4121.00|Welders, Cutters, Solderers, and Brazers|26|6|88
+H-2B|2026|4|51-4122.00|Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders|1|0|0
+H-2B|2026|4|51-5112.00|Printing Press Operators|1|1|35
+H-2B|2026|4|51-5113.00|Print Binding and Finishing Workers|1|0|0
+H-2B|2026|4|51-6011.00|Laundry and Dry-Cleaning Workers|98|74|1676
+H-2B|2026|4|51-6021.00|Pressers, Textile, Garment, and Related Materials|6|5|66
+H-2B|2026|4|51-6031.00|Sewing Machine Operators|5|2|34
+H-2B|2026|4|51-6052.00|Tailors, Dressmakers, and Custom Sewers|3|2|8
+H-2B|2026|4|51-6062.00|Textile Cutting Machine Setters, Operators, and Tenders|2|2|140
+H-2B|2026|4|51-6064.00|Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders|3|2|16
+H-2B|2026|4|51-6093.00|Upholsterers|1|1|1
+H-2B|2026|4|51-7011.00|Cabinetmakers and Bench Carpenters|5|5|58
+H-2B|2026|4|51-7021.00|Furniture Finishers|1|0|0
+H-2B|2026|4|51-7041.00|Sawing Machine Setters, Operators, and Tenders, Wood|6|6|98
+H-2B|2026|4|51-7042.00|Woodworking Machine Setters, Operators, and Tenders, Except Sawing|16|12|156
+H-2B|2026|4|51-9012.00|Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders|8|7|17
+H-2B|2026|4|51-9021.00|Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders|1|0|0
+H-2B|2026|4|51-9022.00|Grinding and Polishing Workers, Hand|2|2|22
+H-2B|2026|4|51-9031.00|Cutters and Trimmers, Hand|5|4|68
+H-2B|2026|4|51-9032.00|Cutting and Slicing Machine Setters, Operators, and Tenders|6|5|87
+H-2B|2026|4|51-9061.00|Inspectors, Testers, Sorters, Samplers, and Weighers|1|0|0
+H-2B|2026|4|51-9071.00|Jewelers and Precious Stone and Metal Workers|10|10|36
+H-2B|2026|4|51-9071.06|Gem and Diamond Workers|5|3|7
+H-2B|2026|4|51-9081.00|Dental Laboratory Technicians|1|0|0
+H-2B|2026|4|51-9111.00|Packaging and Filling Machine Operators and Tenders|14|12|124
+H-2B|2026|4|51-9124.00|Coating, Painting, and Spraying Machine Setters, Operators, and Tenders|14|13|201
+H-2B|2026|4|51-9161.00|Computer Numerically Controlled Tool Operators|1|1|42
+H-2B|2026|4|51-9192.00|Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders|1|1|55
+H-2B|2026|4|51-9193.00|Cooling and Freezing Equipment Operators and Tenders|13|9|60
+H-2B|2026|4|51-9194.00|Etchers and Engravers|1|1|4
+H-2B|2026|4|51-9195.00|Molders, Shapers, and Casters, Except Metal and Plastic|5|5|90
+H-2B|2026|4|51-9195.03|Stone Cutters and Carvers, Manufacturing|7|6|73
+H-2B|2026|4|51-9195.04|Glass Blowers, Molders, Benders, and Finishers|1|1|3
+H-2B|2026|4|51-9196.00|Paper Goods Machine Setters, Operators, and Tenders|1|0|0
+H-2B|2026|4|51-9198.00|Helpers--Production Workers|66|45|681
+H-2B|2026|4|51-9199.00|Production Workers, All Other|9|2|81
+H-2B|2026|4|53-1042.00|First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand|2|1|1
+H-2B|2026|4|53-2012.00|Commercial Pilots|3|2|4
+H-2B|2026|4|53-3031.00|Driver/Sales Workers|23|18|294
+H-2B|2026|4|53-3032.00|Heavy and Tractor-Trailer Truck Drivers|110|75|931
+H-2B|2026|4|53-3033.00|Light Truck Drivers|42|32|349
+H-2B|2026|4|53-3052.00|Bus Drivers, Transit and Intercity|2|1|7
+H-2B|2026|4|53-3053.00|Shuttle Drivers and Chauffeurs|31|22|175
+H-2B|2026|4|53-4013.00|Rail Yard Engineers, Dinkey Operators, and Hostlers|1|0|0
+H-2B|2026|4|53-6021.00|Parking Attendants|14|13|66
+H-2B|2026|4|53-6031.00|Automotive and Watercraft Service Attendants|3|2|31
+H-2B|2026|4|53-6099.00|Transportation Workers, All Other|1|1|3
+H-2B|2026|4|53-7021.00|Crane and Tower Operators|6|4|115
+H-2B|2026|4|53-7041.00|Hoist and Winch Operators|2|1|30
+H-2B|2026|4|53-7051.00|Industrial Truck and Tractor Operators|42|29|393
+H-2B|2026|4|53-7061.00|Cleaners of Vehicles and Equipment|25|16|136
+H-2B|2026|4|53-7062.00|Laborers and Freight, Stock, and Material Movers, Hand|347|255|3538
+H-2B|2026|4|53-7062.04|Recycling and Reclamation Workers|15|10|97
+H-2B|2026|4|53-7063.00|Machine Feeders and Offbearers|11|7|60
+H-2B|2026|4|53-7064.00|Packers and Packagers, Hand|109|86|2920
+H-2B|2026|4|53-7065.00|Stockers and Order Fillers|58|39|510
+H-2B|2026|4|53-7072.00|Pump Operators, Except Wellhead Pumpers|16|10|50
+H-2B|2026|4|53-7081.00|Refuse and Recyclable Material Collectors|5|3|26
+H-2B|2026|4|53-7121.00|Tank Car, Truck, and Ship Loaders|1|1|2
+H-2B|2026|4|53-7199.00|Material Moving Workers, All Other|7|7|52
