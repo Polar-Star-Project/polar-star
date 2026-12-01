@@ -1,12 +1,10 @@
 # Weekly to-do, 2026-12-01
 
-36 items. Nothing here changes the page by itself.
+37 items. Nothing here changes the page by itself.
 
-## Refresh steps that failed (3)
+## Refresh steps that failed (1)
 
-- `flights`: failed — 26-11-13/aa: got 1,195,376,640 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 15 day(s) left to read (2026-11-14 to 2026-11-29); the next run carries on. / Flights not read for 2026-11-11, 2026-11-12, 2026-11-13; the refresh marks this step failed so the gap is seen
-- `oflc`: failed — t out as private people / plain download refused (https://www.dol.gov/media/H-2B_Disclosure_Data_FY2026_Q4.xlsx returned 403); retrying in a browser / H-2B FY2026 4: 20,741 applications, 266,330 workers certified, 9,719 employers named, 513 left out as private people / oflc: 5 files read, 1 not read
-- `tests`: failed — lda.gov: no LDA_API_KEY (15 requests a minute) /   ACME BRAVO INC: 1 reports, ICE 1, IMM 1 /   ACME ALPHA INC: 1 reports, ICE 1, IMM 1 / 8 of 8 contractors lobbied / ORGANIZATIONS WITHOUT A DESCRIPTION in social_orgs_desc.csv: Org A; Org B / 446 tests passed, 1 failed
+- `flights`: failed — 26-11-14/aa: got 1,038,090,240 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 14 day(s) left to read (2026-11-16 to 2026-11-29); the next run carries on. / Flights not read for 2026-11-12, 2026-11-13, 2026-11-14; the refresh marks this step failed so the gap is seen
 
 ## Disputes whose docket has filings the weekly step could not read yet (no docket text on CourtListener; they are retried each week) (5)
 
@@ -47,14 +45,17 @@
 - FSU College of Law Farmworker and Immigration Rights Clinic: fetch failed: website unreachable
 - Pima Monthly Meeting Migration Action Committee (Bond Fund for Immigrants): fetch failed: website unreachable
 
-## Sources older than they should be (6)
+## Sources older than they should be (9)
 
-- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 127 days; nothing newer posted, checked 2026-11-24)
-- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 127 days; nothing newer posted, checked 2026-11-24)
-- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1151 days; nothing newer posted, checked 2026-11-24)
-- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 127 days; nothing newer posted, checked 2026-11-24)
-- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 81 days)
-- Removals from detention by destination country (ICE detention records) (2026-07-31, 116 days; nothing newer posted, checked 2026-11-24)
+- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
+- Flights (2026-11-15, 16 days)
+- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
+- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1158 days; nothing newer posted, checked 2026-12-01)
+- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
+- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 88 days)
+- Removals from detention by destination country (ICE detention records) (2026-07-31, 123 days; nothing newer posted, checked 2026-12-01)
+- PACs focused on US policy toward one country, and their contributions and spending (2026-11-08, 23 days)
+- Registered foreign agents and the foreign principals they work for (2026-11-09, 22 days)
 
 ## Court dockets not found yet (they are retried each week) (6)
 

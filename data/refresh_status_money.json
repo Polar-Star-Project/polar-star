@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T00:08:42+00:00",
+ "started": "2026-12-01T09:44:51+00:00",
  "steps": {
   "lobbying": "ok",
   "vendorlobby": "ok",
@@ -18,20 +18,20 @@
  "minutes": {
   "lobbying": 0.7,
   "vendorlobby": 0.0,
-  "fec": 6.0,
-  "jfc": 9.1,
-  "politicians": 1.0,
-  "donors": 13.8,
-  "membercom": 2.6,
+  "fec": 5.1,
+  "jfc": 6.8,
+  "politicians": 0.0,
+  "donors": 7.9,
+  "membercom": 1.0,
   "fara": 0.0,
-  "firms": 18.3,
+  "firms": 15.1,
   "firmbase": 0.0,
-  "sec": 0.1,
+  "sec": 0.0,
   "topdonors": 0.0,
   "countrypacs": 0.0
  },
  "errors": {},
- "earlier_run_started": "2026-11-24T16:35:01+00:00",
- "finished": "2026-12-01T01:00:13+00:00",
+ "earlier_run_started": "2026-12-01T00:08:42+00:00",
+ "finished": "2026-12-01T10:21:31+00:00",
  "page_rebuilt": false
 }

@@ -10,7 +10,7 @@ S001172|Adrian Smith|H|R|NE|3|https://adriansmith.house.gov||1
 E000297|Adriano Espaillat|H|D|NY|13|https://espaillat.house.gov||1
 W000832|Aisha Wahab|H|D|CA|14|https://wahab.house.gov/||1
 G000553|Al Green|H|D|TX|9|https://algreen.house.gov|House Committee on Homeland Security;House Committee on Homeland Security: Border Security and Enforcement|1
-A000383|Alan Armstrong|S|R|OK||https://www.armstrong.senate.gov||1
+A000383|Alan Armstrong|S|R|OK||https://www.armstrong.senate.gov||
 P000145|Alex Padilla|S|D|CA||https://www.padilla.senate.gov|Senate Committee on the Judiciary;Senate Committee on the Judiciary: Border Security and Immigration (Ranking Member)|1
 O000172|Alexandria Ocasio-Cortez|H|D|NY|14|https://ocasio-cortez.house.gov||1
 A000370|Alma S. Adams|H|D|NC|12|https://adams.house.gov||1
@@ -26,7 +26,7 @@ B001282|Andy Barr|H|R|KY|6|https://barr.house.gov||1
 B001302|Andy Biggs|H|R|AZ|5|https://biggs.house.gov|House Committee on the Judiciary;House Committee on the Judiciary: Immigration Integrity, Security, and Enforcement|1
 H001052|Andy Harris|H|R|MD|1|https://harris.house.gov||1
 K000394|Andy Kim|S|D|NJ||https://www.kim.senate.gov|Senate Committee on Homeland Security and Governmental Affairs|1
-A000382|Angela D. Alsobrooks|S|D|MD||https://www.alsobrooks.senate.gov||1
+A000382|Angela D. Alsobrooks|S|D|MD||https://alsobrooks.senate.gov||1
 C001119|Angie Craig|H|D|MN|2|https://craig.house.gov||1
 K000383|Angus S. King, Jr.|S|I|ME||https://www.king.senate.gov||1
 W000812|Ann Wagner|H|R|MO|2|https://wagner.house.gov||1
@@ -108,14 +108,14 @@ G000599|Daniel S. Goldman|H|D|NY|10|https://goldman.house.gov|House Committee on
 W000806|Daniel Webster|H|R|FL|11|https://webster.house.gov||1
 D000096|Danny K. Davis|H|D|IL|7|https://davis.house.gov||1
 L000585|Darin LaHood|H|R|IL|16|https://lahood.house.gov||1
-G000608|Darline Graham|S|R|SC||https://www.dgraham.senate.gov||1
+G000608|Darline Graham|S|R|SC||https://www.dgraham.senate.gov|Senate Committee on the Judiciary;Senate Committee on the Judiciary: Border Security and Immigration|1
 I000056|Darrell Issa|H|R|CA|48|https://issa.house.gov|House Committee on the Judiciary|1
 S001200|Darren Soto|H|D|FL|9|https://soto.house.gov||1
 M001241|Dave Min|H|D|CA|47|https://min.house.gov||1
 V000129|David G. Valadao|H|R|CA|22|https://valadao.house.gov||1
 T000490|David J. Taylor|H|R|OH|2|https://taylor.house.gov||1
 K000392|David Kustoff|H|R|TN|8|https://kustoff.house.gov||1
-M001243|David McCormick|S|R|PA||https://www.mccormick.senate.gov||1
+M001243|David McCormick|S|R|PA||https://mccormick.senate.gov||1
 J000295|David P. Joyce|H|R|OH|14|https://joyce.house.gov|House Committee on Homeland Security|1
 R000603|David Rouzer|H|R|NC|7|https://rouzer.house.gov||1
 S001183|David Schweikert|H|R|AZ|1|https://schweikert.house.gov||1
@@ -256,7 +256,7 @@ H001061|John Hoeven|S|R|ND||https://www.hoeven.senate.gov||1
 M001239|John J. McGuire III|H|R|VA|5|https://mcguire.house.gov||1
 J000307|John James|H|R|MI|10|https://james.house.gov||1
 J000302|John Joyce|H|R|PA|13|https://johnjoyce.house.gov||1
-K000393|John Kennedy|S|R|LA||https://www.kennedy.senate.gov/public|Senate Committee on Appropriations: Department of Homeland Security;Senate Committee on the Judiciary;Senate Committee on the Judiciary: Border Security and Immigration|1
+K000393|John Kennedy|S|R|LA||https://www.kennedy.senate.gov|Senate Committee on Appropriations: Department of Homeland Security;Senate Committee on the Judiciary;Senate Committee on the Judiciary: Border Security and Immigration|1
 C001051|John R. Carter|H|R|TX|31|https://carter.house.gov||1
 C001114|John R. Curtis|S|R|UT||https://www.curtis.senate.gov||1
 M001194|John R. Moolenaar|H|R|MI|2|https://moolenaar.house.gov||1
@@ -291,7 +291,8 @@ S001224|Keith Self|H|R|TX|3|https://keithself.house.gov||1
 M001234|Kelly Morrison|H|D|MN|3|https://morrison.house.gov||1
 C000059|Ken Calvert|H|R|CA|41|https://calvert.house.gov||1
 C001096|Kevin Cramer|S|R|ND||https://www.cramer.senate.gov||1
-H001082|Kevin Hern|H|R|OK|1|https://hern.house.gov||1
+H001082|Kevin Hern|S|R|OK||https://www.hern.senate.gov||1
+T000493|Kevin Hern|H|R|OK|1|||1
 K000401|Kevin Kiley|H|I|CA|3|https://kiley.house.gov|House Committee on the Judiciary|1
 M001225|Kevin Mullin|H|D|CA|15|https://kevinmullin.house.gov||1
 S001216|Kim Schrier|H|D|WA|8|https://schrier.house.gov||1
