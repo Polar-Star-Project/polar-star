@@ -5,13 +5,29 @@
  "window": {
   "from": "2023-10-01",
   "to": "2026-09-30",
-  "read": "2026-11-24"
+  "read": "2026-12-01"
  },
  "assistance": {
   "93.676": {
    "awards": 550,
    "claims": 550,
    "private_or_no_uei_counted": 0
+  }
+ },
+ "manifest": {
+  "project": "polar_star",
+  "contract_version": 2,
+  "generated_at": "2026-12-01T04:49:22+00:00",
+  "clew_core_commit": "0deab30",
+  "normalization_version": 1,
+  "sources": [
+   "ps_usaspending_assistance_93676",
+   "usaspending:other_money"
+  ],
+  "counts": {
+   "entities": 645,
+   "claims": 1122,
+   "sources": 2
   }
  }
 }
