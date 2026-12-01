@@ -17,8 +17,8 @@
  "manifest": {
   "project": "polar_star",
   "contract_version": 2,
-  "generated_at": "2026-12-01T04:49:22+00:00",
-  "clew_core_commit": "0deab30",
+  "generated_at": "2026-12-01T09:34:19+00:00",
+  "clew_core_commit": "c092a96",
   "normalization_version": 1,
   "sources": [
    "ps_usaspending_assistance_93676",

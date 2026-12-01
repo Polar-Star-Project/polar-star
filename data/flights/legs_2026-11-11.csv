@@ -1,0 +1,12 @@
+date,registration,hex,aircraft_type,callsign,departed_utc,arrived_utc,origin,origin_country,origin_certain,dest,dest_country,dest_certain,kind,basis
+2026-11-11,N319NV,a36980,A319,GXA6183,00:24,00:56,EYW,US,False,OPF,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N319NV,a36980,A319,GXA6181,15:42,17:49,OPF,US,True,AEX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N319NV,a36980,A319,GXA6182,19:40,20:46,AEX,US,True,HRL,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N319NV,a36980,A319,GXA6183,22:48,23:47,HRL,US,True,NBG,US,False,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N318NV,a365c9,A319,GXA6121,14:16,14:49,AEX,US,True,IAH,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N318NV,a365c9,A319,GXA6122,16:00,17:57,IAH,US,True,TGZ,MX,False,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N318NV,a365c9,A319,GKA6123,20:22,22:33,VSA,MX,False,AEX,US,True,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N771KW,aa6db4,B772,EAL8289,20:23,22:14,MCI,US,True,HRL,US,True,domestic,"contractor aircraft; day includes HRL (Harlingen, TX)"
+2026-11-11,N966AD,ad7274,A321,NASH60,06:19,13:08,AEX,US,True,OPF,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N966AD,ad7274,A321,GXA6173,14:29,15:08,OPF,US,True,GGT,BS,False,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-11,N966AD,ad7274,A321,GXA6174,22:28,23:18,TYM,BS,False,MIA,US,True,international,"contractor aircraft; day includes AEX (Alexandria, LA)"

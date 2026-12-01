@@ -1,14 +1,15 @@
 {
- "started": "2026-12-01T00:08:41+00:00",
+ "started": "2026-12-01T06:25:30+00:00",
  "steps": {
   "flights": "failed"
  },
  "minutes": {
-  "flights": 209.6
+  "flights": 197.8
  },
  "errors": {
-  "flights": "craft / /tmp/adsb_2026-11-11/aa: got 1,656,750,080 of 2,000,000,000 bytes. Run again to resume. / /tmp/adsb_2026-11-12/aa: got 1,814,036,480 of 2,000,000,000 bytes. Run again to resume. / /tmp/adsb_2026-11-13/aa: got 1,195,376,640 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 15 day(s) left to read (2026-11-14 to 2026-11-29); the next run carries on. / Flights not read for 2026-11-11, 2026-11-12, 2026-11-13; the refresh marks this step failed so the gap is seen"
+  "flights": "craft / /tmp/adsb_2026-11-12/ab: got 1,289,748,480 of 1,753,615,872 bytes. Run again to resume. / /tmp/adsb_2026-11-13/ab: got 1,289,748,480 of 1,527,801,344 bytes. Run again to resume. / /tmp/adsb_2026-11-14/aa: got 1,038,090,240 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 14 day(s) left to read (2026-11-16 to 2026-11-29); the next run carries on. / Flights not read for 2026-11-12, 2026-11-13, 2026-11-14; the refresh marks this step failed so the gap is seen"
  },
- "finished": "2026-12-01T03:38:14+00:00",
+ "earlier_run_started": "2026-12-01T00:08:41+00:00",
+ "finished": "2026-12-01T09:43:20+00:00",
  "page_rebuilt": false
 }
