@@ -77,7 +77,10 @@
   "separations/2026-08": "separations_202608_1",
   "employment/2026-09": "employment_202609_1",
   "accessions/2026-09": "accessions_202609_1",
-  "separations/2026-09": "separations_202609_1"
+  "separations/2026-09": "separations_202609_1",
+  "employment/2026-10": "employment_202610_1",
+  "accessions/2026-10": "accessions_202610_1",
+  "separations/2026-10": "separations_202610_1"
  },
- "read": "2026-12-01"
+ "read": "2026-12-08"
 }

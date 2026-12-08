@@ -1,10 +1,10 @@
-# Weekly to-do, 2026-12-01
+# Weekly to-do, 2026-12-08
 
-37 items. Nothing here changes the page by itself.
+42 items. Nothing here changes the page by itself.
 
 ## Refresh steps that failed (1)
 
-- `flights`: failed — 26-11-14/aa: got 1,038,090,240 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 14 day(s) left to read (2026-11-16 to 2026-11-29); the next run carries on. / Flights not read for 2026-11-12, 2026-11-13, 2026-11-14; the refresh marks this step failed so the gap is seen
+- `flights`: failed — 26-11-18/aa: got 1,321,205,760 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 18 day(s) left to read (2026-11-19 to 2026-12-06); the next run carries on. / Flights not read for 2026-11-16, 2026-11-17, 2026-11-18; the refresh marks this step failed so the gap is seen
 
 ## Disputes whose docket has filings the weekly step could not read yet (no docket text on CourtListener; they are retried each week) (5)
 
@@ -20,12 +20,14 @@
 
 ## Dispute source links that did not load (2)
 
-- https://www.mass.gov/executive-orders/no-650-protecting-access-to-essential-services-and-keeping-massachusetts-communities-safe (failed 2026-12-01)
-- https://www.newarknj.gov/m/newsflash/Archive/Item/107?arcId=157 (failed 2026-12-01)
+- https://www.mass.gov/executive-orders/no-650-protecting-access-to-essential-services-and-keeping-massachusetts-communities-safe (failed 2026-12-08)
+- https://www.newarknj.gov/m/newsflash/Archive/Item/107?arcId=157 (failed 2026-12-08)
 
-## Help lines checked by hand that need checking again (1)
+## Help lines checked by hand that need checking again (3)
 
-- `hn`: hides in 5 days — check again on https://sreci.gob.hn/ and update the date in hotlines_manual.csv
+- `dril`: hides in 6 days — check again on https://www.ice.gov/enforcementconcerns and update the date in hotlines_manual.csv
+- `ciam`: hides in 6 days — check again on https://embamex.sre.gob.mx/eua/index.php/en/telefonos-utiles and update the date in hotlines_manual.csv
+- `hn`: expired 2 days ago — check again on https://sreci.gob.hn/ and update the date in hotlines_manual.csv
 
 ## Help lines hidden this week (not confirmed, no check by hand) (4)
 
@@ -34,11 +36,14 @@
 - `gt`: no source page could be reached
 - `sv`: no source page could be reached
 
-## Organizations hidden on the Organizations tab (fix the row in family_orgs.csv, or remove it) (8)
+## Organizations hidden on the Organizations tab (fix the row in family_orgs.csv, or remove it) (11)
 
+- Global Refuge (formerly Lutheran Immigration and Refugee Service): the phone is no longer on the page named
 - Interfaith Immigration Coalition: fetch failed: website unreachable
+- Jesuit Refugee Service/USA: the phone is no longer on the page named
 - DHS Office of Inspector General Hotline: fetch failed: website unreachable
 - Immigrant Defenders Law Center (ImmDef): fetch failed: phone page unreachable
+- Georgia Asylum and Immigration Network (GAIN): the phone is no longer on the page named
 - Americans for Immigrant Justice: fetch failed: website unreachable
 - Advocates for Immigrants in Detention Northwest (AIDNW): fetch failed: website unreachable
 - Interfaith Welcome Coalition: fetch failed: website unreachable
@@ -47,15 +52,15 @@
 
 ## Sources older than they should be (9)
 
-- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
-- Flights (2026-11-15, 16 days)
-- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
-- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1158 days; nothing newer posted, checked 2026-12-01)
-- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)
-- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 88 days)
-- Removals from detention by destination country (ICE detention records) (2026-07-31, 123 days; nothing newer posted, checked 2026-12-01)
-- PACs focused on US policy toward one country, and their contributions and spending (2026-11-08, 23 days)
-- Registered foreign agents and the foreign principals they work for (2026-11-09, 22 days)
+- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)
+- Flights (2026-11-15, 23 days)
+- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)
+- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1165 days; nothing newer posted, checked 2026-12-08)
+- Records that stopped being published (checked by hand) (2026-10-08, 61 days)
+- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)
+- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 95 days)
+- Removals from detention by destination country (ICE detention records) (2026-07-31, 130 days; nothing newer posted, checked 2026-12-08)
+- PACs focused on US policy toward one country, and their contributions and spending (2026-11-08, 30 days)
 
 ## Court dockets not found yet (they are retried each week) (6)
 

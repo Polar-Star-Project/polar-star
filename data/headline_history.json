@@ -166,5 +166,18 @@
    "refusals": 48,
    "inspections": 192
   }
+ },
+ {
+  "date": "2026-12-08",
+  "v": {
+   "held": 63084,
+   "deaths": 77,
+   "agreements": 2853,
+   "contract_musd": 16092,
+   "facilities": 208,
+   "allegations": 1126,
+   "refusals": 48,
+   "inspections": 192
+  }
  }
 ]

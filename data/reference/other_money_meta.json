@@ -6,7 +6,7 @@
   2025,
   2026
  ],
- "read": "2026-12-01",
+ "read": "2026-12-08",
  "programs": {
   "CBP/holding": {
    "total_musd": 1810.2,
@@ -27,11 +27,11 @@
    }
   },
   "CBP/medical": {
-   "total_musd": 645.7,
+   "total_musd": 645.9,
    "by_fy_musd": {
     "2024": 317.8,
     "2025": 194.7,
-    "2026": 133.2
+    "2026": 133.4
    },
    "private_people_left_out": 2,
    "all_payees_read": true,

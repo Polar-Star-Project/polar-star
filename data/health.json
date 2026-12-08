@@ -1,21 +1,21 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-08",
  "stale": [
-  "Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)",
-  "Flights (2026-11-15, 16 days)",
-  "Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)",
-  "Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1158 days; nothing newer posted, checked 2026-12-01)",
-  "Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 134 days; nothing newer posted, checked 2026-12-01)",
-  "ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 88 days)",
-  "Removals from detention by destination country (ICE detention records) (2026-07-31, 123 days; nothing newer posted, checked 2026-12-01)",
-  "PACs focused on US policy toward one country, and their contributions and spending (2026-11-08, 23 days)",
-  "Registered foreign agents and the foreign principals they work for (2026-11-09, 22 days)"
+  "Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)",
+  "Flights (2026-11-15, 23 days)",
+  "Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)",
+  "Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1165 days; nothing newer posted, checked 2026-12-08)",
+  "Records that stopped being published (checked by hand) (2026-10-08, 61 days)",
+  "Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 141 days; nothing newer posted, checked 2026-12-08)",
+  "ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 95 days)",
+  "Removals from detention by destination country (ICE detention records) (2026-07-31, 130 days; nothing newer posted, checked 2026-12-08)",
+  "PACs focused on US policy toward one country, and their contributions and spending (2026-11-08, 30 days)"
  ],
  "layers": {
   "facilities": 561,
-  "agreements_287g": 1216,
+  "agreements_287g": 1221,
   "airports": 197,
-  "flight_routes": 2044,
-  "flight_tracks_recent": 133
+  "flight_routes": 2048,
+  "flight_tracks_recent": 124
  }
 }

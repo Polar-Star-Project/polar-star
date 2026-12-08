@@ -1,8 +1,8 @@
 {
- "read": "2026-12-01",
- "agreements": 2321,
- "named": 442,
- "contacts": 999,
+ "read": "2026-12-08",
+ "agreements": 2336,
+ "named": 446,
+ "contacts": 1007,
  "parser": 2,
- "commit": "ecace824f690b425d735a823c0ce4ea2574f04ed"
+ "commit": "ef8f892ce48e83cffcd98378efa8b88ef2efc56a"
 }

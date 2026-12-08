@@ -637,7 +637,7 @@
 {"global_id": "uei:ZJ9HA84KDTJ9", "identifiers": {"uei": ["uei:ZJ9HA84KDTJ9"]}, "names": ["GUARDIAN CENTERS OF GEORGIA, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZKTGRL7XJNN3", "identifiers": {"uei": ["uei:ZKTGRL7XJNN3"]}, "names": ["BLUEGRASS COMMUNITY & TECHNICAL COLLEGE"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZNP3WJKLFEW3", "identifiers": {"uei": ["uei:ZNP3WJKLFEW3"]}, "names": ["HUMANGO SOLUTIONS, LLC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
-{"global_id": "uei:ZNWLBCD4KMS9", "identifiers": {"uei": ["uei:ZNWLBCD4KMS9"]}, "names": ["ALLIED SERVICES IN ACTION INC", "ASIAN SERVICES IN ACTION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
+{"global_id": "uei:ZNWLBCD4KMS9", "identifiers": {"uei": ["uei:ZNWLBCD4KMS9"]}, "names": ["ALLIED SERVICES IN ACTION INC"], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
 {"global_id": "uei:ZNZBBWBJQC58", "identifiers": {"uei": ["uei:ZNZBBWBJQC58"]}, "names": ["SEAMEN'S SOCIETY FOR CHILDREN AND FAMILIES"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZRF2LJJ89FU7", "identifiers": {"uei": ["uei:ZRF2LJJ89FU7"]}, "names": ["SOMALI FAMILY SERVICE OF SAN DIEGO"], "project": "polar-star", "source_id": "ps_usaspending_assistance_93676", "type": "org"}
 {"global_id": "uei:ZX23KR32ZH32", "identifiers": {"uei": ["uei:ZX23KR32ZH32"]}, "names": ["CADUCEUS INC."], "project": "polar-star", "source_id": "usaspending:other_money", "type": "org"}
