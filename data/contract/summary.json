@@ -1,32 +1,32 @@
 {
- "entities": 645,
- "claims": 1122,
+ "entities": 667,
+ "claims": 1346,
  "payee_rows_without_uei": 0,
  "window": {
   "from": "2023-10-01",
   "to": "2026-09-30",
-  "read": "2026-12-08"
+  "read": "2026-12-15"
  },
  "assistance": {
   "93.676": {
-   "awards": 550,
-   "claims": 550,
-   "private_or_no_uei_counted": 0
+   "awards": 777,
+   "claims": 774,
+   "private_or_no_uei_counted": 3
   }
  },
  "manifest": {
   "project": "polar_star",
   "contract_version": 2,
-  "generated_at": "2026-12-08T07:03:53+00:00",
-  "clew_core_commit": "38655cd",
+  "generated_at": "2026-12-15T13:42:51+00:00",
+  "clew_core_commit": "1d041e2",
   "normalization_version": 1,
   "sources": [
    "ps_usaspending_assistance_93676",
    "usaspending:other_money"
   ],
   "counts": {
-   "entities": 645,
-   "claims": 1122,
+   "entities": 667,
+   "claims": 1346,
    "sources": 2
   }
  }

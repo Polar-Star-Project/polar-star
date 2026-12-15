@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Polar Star Project: alerts from the records</title>
 <id>tag:polar-star,2026:watch</id>
-<updated>2026-12-08T00:00:00Z</updated>
+<updated>2026-12-15T00:00:00Z</updated>
 <link rel="alternate" href="./"/>
 <author><name>Polar Star Project</name></author>
 <entry>
@@ -10,7 +10,7 @@
 <id>tag:polar-star,2026:watch/ice-detention-stats/2026-10-09</id>
 <updated>2026-10-09T00:00:00Z</updated>
 <link href="./"/>
-<summary>ICE's last detention statistics file is dated July 20, 2026: 141 days with no new file when ICE's page was checked on December 8, 2026. Congress asked for this file every two weeks, so about 10 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
+<summary>ICE's last detention statistics file is dated July 20, 2026: 148 days with no new file when ICE's page was checked on December 15, 2026. Congress asked for this file every two weeks, so about 10 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
 </entry>
 <entry>
 <title>Share of people in ICE detention held more than a year</title>
@@ -125,6 +125,13 @@
 <summary>54 of the 281 people held here on August 6, 2026 had been in ICE detention more than a year (19%), against 6.3% of everyone held. At the national share, a count this high would come up by chance less than once in 100. Long stays often come from cases still in court or on appeal; the records do not say which.</summary>
 </entry>
 <entry>
+<title>Lawsuit, New York City, NY (2025-07-24)</title>
+<id>tag:polar-star,2026:dispute/26552f48fd/2026-12-14</id>
+<updated>2026-12-14T00:00:00Z</updated>
+<link href="./#disp"/>
+<summary>The Justice Department sued New York City over its laws that limit city help with federal immigration enforcement (United States v. City of New York, E.D.N.Y.). Latest on record (2026-12-14): From the court's docket: NOTICE OF APPEAL as to 80 Clerk's Judgment, 79 Order on Motion to Dismiss for Failure to State a Claim, Memorandum &amp; Opinion by United States of America. (Lindefjeld, Robert) (Entered: 12/14/2026) Source: https://www.justice.gov/opa/pr/justice-department-sues-new-york-city-over-sanctuary-policies</summary>
+</entry>
+<entry>
 <title>Lawsuit, California, CA (2025-11-17)</title>
 <id>tag:polar-star,2026:dispute/683b4f5f96/2026-11-17</id>
 <updated>2026-11-17T00:00:00Z</updated>
@@ -151,13 +158,6 @@
 <updated>2026-10-16T00:00:00Z</updated>
 <link href="./#disp"/>
 <summary>The Justice Department sued Illinois over two 2025 state laws, the Illinois Bivens Act and the Courts Access, Safety, and Participation Act (United States v. Illinois, S.D. Ill.). Latest on record (2026-10-16): The court denied Illinois's motion to dismiss and set a bench trial for January 24, 2028. Source: https://www.justice.gov/opa/pr/justice-department-sues-jb-pritzker-kwame-raoul-over-illinois-bivens-act</summary>
-</entry>
-<entry>
-<title>Lawsuit, New York City, NY (2025-07-24)</title>
-<id>tag:polar-star,2026:dispute/26552f48fd/2026-10-16</id>
-<updated>2026-10-16T00:00:00Z</updated>
-<link href="./#disp"/>
-<summary>The Justice Department sued New York City over its laws that limit city help with federal immigration enforcement (United States v. City of New York, E.D.N.Y.). Latest on record (2026-10-16): The court dismissed the case and entered judgment for the city. Source: https://www.justice.gov/opa/pr/justice-department-sues-new-york-city-over-sanctuary-policies</summary>
 </entry>
 <entry>
 <title>Lawsuit, California, CA (2026-10-15)</title>
