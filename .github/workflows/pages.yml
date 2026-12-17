@@ -29,6 +29,7 @@ jobs:
           cp site/more-data.js _site/
           cp site/persons-data.js _site/
           cp site/pol-data.js _site/
+          if [ -f site/h2-data.js ]; then cp site/h2-data.js _site/; fi   # the first weekly rebuild after the H-2 section writes it
           cp site/watch.xml _site/
           printf 'User-agent: *\nAllow: /\nSitemap: https://polarstarproject.org/sitemap.xml\n' > _site/robots.txt
           # the plain facility pages and the sitemap that lists them: built by the weekly run in the working repository and
@@ -52,7 +53,8 @@ jobs:
         run: |
           u=https://polarstarproject.org
           urls="$u/ $u/f/"
-          for f in more-data persons-data pol-data flights-data; do
+          for f in more-data persons-data pol-data flights-data h2-data; do
+            [ -f "site/$f.js" ] || continue
             v=$(grep -o "window\.[A-Z_]*={\"v\":\"[0-9a-f]*\"" "site/$f.js" | head -1 | grep -o '[0-9a-f]\{12\}')
             [ -n "$v" ] && urls="$urls $u/$f.js?v=$v"
           done
