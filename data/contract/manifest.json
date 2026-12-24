@@ -1,8 +1,8 @@
 {
  "project": "polar_star",
  "contract_version": 2,
- "generated_at": "2026-12-15T13:42:51+00:00",
- "clew_core_commit": "1d041e2",
+ "generated_at": "2026-12-21T23:32:12+00:00",
+ "clew_core_commit": "9513e34",
  "normalization_version": 1,
  "sources": [
   "ps_usaspending_assistance_93676",

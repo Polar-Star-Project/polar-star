@@ -1,15 +1,13 @@
 {
- "started": "2026-12-15T08:45:26+00:00",
+ "started": "2026-12-21T20:19:04+00:00",
  "steps": {
-  "flights": "failed"
+  "flights": "ok"
  },
  "minutes": {
-  "flights": 204.5
+  "flights": 153.2
  },
- "errors": {
-  "flights": "ircraft / /tmp/adsb_2026-11-17/aa: got 754,974,720 of 2,000,000,000 bytes. Run again to resume. / /tmp/adsb_2026-11-18/aa: got 1,593,835,520 of 2,000,000,000 bytes. Run again to resume. / /tmp/adsb_2026-11-19/aa: got 1,646,264,320 of 2,000,000,000 bytes. Run again to resume. / paused (time is up for this run): 24 day(s) left to read (2026-11-20 to 2026-12-13); the next run carries on. / Flights not read for 2026-11-17, 2026-11-18, 2026-11-19; the refresh marks this step failed so the gap is seen"
- },
- "earlier_run_started": "2026-12-08T00:35:08+00:00",
- "finished": "2026-12-15T12:09:54+00:00",
+ "errors": {},
+ "earlier_run_started": "2026-12-15T08:45:26+00:00",
+ "finished": "2026-12-21T22:52:16+00:00",
  "page_rebuilt": false
 }

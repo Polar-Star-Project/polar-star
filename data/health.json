@@ -1,20 +1,20 @@
 {
- "built": "2026-12-15",
+ "built": "2026-12-22",
  "stale": [
-  "Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 148 days; nothing newer posted, checked 2026-12-15)",
-  "Flights (2026-11-16, 29 days)",
-  "Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 148 days; nothing newer posted, checked 2026-12-15)",
-  "Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1172 days; nothing newer posted, checked 2026-12-15)",
-  "Records that stopped being published (checked by hand) (2026-10-08, 68 days)",
-  "Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 148 days; nothing newer posted, checked 2026-12-15)",
-  "ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 102 days)",
-  "Removals from detention by destination country (ICE detention records) (2026-07-31, 137 days; nothing newer posted, checked 2026-12-15)"
+  "Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 155 days; nothing newer posted, checked 2026-12-21)",
+  "Flights (2026-11-27, 25 days)",
+  "Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 155 days; nothing newer posted, checked 2026-12-21)",
+  "Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1179 days; nothing newer posted, checked 2026-12-21)",
+  "Records that stopped being published (checked by hand) (2026-10-08, 75 days)",
+  "Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 155 days; nothing newer posted, checked 2026-12-21)",
+  "ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 109 days)",
+  "Removals from detention by destination country (ICE detention records) (2026-07-31, 144 days; nothing newer posted, checked 2026-12-21)"
  ],
  "layers": {
   "facilities": 561,
-  "agreements_287g": 1224,
-  "airports": 197,
-  "flight_routes": 2050,
-  "flight_tracks_recent": 136
+  "agreements_287g": 1231,
+  "airports": 202,
+  "flight_routes": 2074,
+  "flight_tracks_recent": 140
  }
 }

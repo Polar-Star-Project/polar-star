@@ -1,12 +1,12 @@
 {
- "started": "2026-12-15T08:45:47+00:00",
+ "started": "2026-12-21T22:53:01+00:00",
  "steps": {
   "lobbying": "ok",
   "vendorlobby": "ok",
   "fec": "ok",
   "jfc": "ok",
   "politicians": "ok",
-  "donors": "ok",
+  "donors": "failed",
   "membercom": "ok",
   "fara": "ok",
   "firms": "ok",
@@ -16,22 +16,24 @@
   "countrypacs": "ok"
  },
  "minutes": {
-  "lobbying": 0.6,
+  "lobbying": 0.7,
   "vendorlobby": 0.0,
-  "fec": 5.6,
-  "jfc": 11.5,
-  "politicians": 0.7,
-  "donors": 14.3,
-  "membercom": 2.5,
+  "fec": 4.8,
+  "jfc": 9.0,
+  "politicians": 0.0,
+  "donors": 4.7,
+  "membercom": 0.9,
   "fara": 0.0,
-  "firms": 18.5,
+  "firms": 17.3,
   "firmbase": 0.0,
-  "sec": 0.1,
-  "topdonors": 50.0,
-  "countrypacs": 17.6
+  "sec": 0.0,
+  "topdonors": 50.1,
+  "countrypacs": 0.0
  },
- "errors": {},
- "earlier_run_started": "2026-12-08T00:35:09+00:00",
- "finished": "2026-12-15T10:47:14+00:00",
+ "errors": {
+  "donors": "GEO 'GEO SECURE SERVICES' 2026: 287 records read / GEO 'GEO CARE' 2024: 205 records read / GEO 'GEO CARE' 2026: 126 records read / GEO 'GEO TRANSPORT' 2024: 147 records read / GEO 'GEO TRANSPORT' 2026: 167 records read / FEC did not answer /schedules/schedule_a/: HTTP Error 504: Gateway Timeout. Nothing written."
+ },
+ "earlier_run_started": "2026-12-15T08:45:47+00:00",
+ "finished": "2026-12-22T00:20:36+00:00",
  "page_rebuilt": false
 }

@@ -1,0 +1,9 @@
+date,registration,hex,aircraft_type,callsign,departed_utc,arrived_utc,origin,origin_country,origin_certain,dest,dest_country,dest_certain,kind,basis
+2026-11-26,N319NV,a36980,A319,GXA118,11:35,14:14,AEX,US,True,AZA,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N319NV,a36980,A319,NASH46,18:13,21:16,AZA,US,True,IZT,MX,False,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N966AD,ad7274,A321,GXA6173,01:21,02:48,GGT,BS,False,OPF,US,True,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N966AD,ad7274,A321,GXA6174,06:21,10:08,OPF,US,True,ELP,US,False,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N966AD,ad7274,A321,GXA172,11:53,13:33,ELP,US,False,AEX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N974DC,ad92cf,E45X,LYM970,13:38,15:24,APA,US,True,AEX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-26,N289GX,a2f016,A320,GXA1648,19:09,19:56,AZA,US,True,PSP,US,True,domestic,"contractor aircraft; day includes AZA (Mesa, AZ)"
+2026-11-26,N289GX,a2f016,A320,GXA4602,23:15,23:59,PSP,US,True,INW,US,False,domestic,"contractor aircraft; day includes AZA (Mesa, AZ)"
