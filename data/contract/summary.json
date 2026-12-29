@@ -17,7 +17,7 @@
  "manifest": {
   "project": "polar_star",
   "contract_version": 2,
-  "generated_at": "2026-12-21T23:32:12+00:00",
+  "generated_at": "2026-12-29T00:35:42+00:00",
   "clew_core_commit": "9513e34",
   "normalization_version": 1,
   "sources": [

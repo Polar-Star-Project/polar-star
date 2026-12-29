@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Polar Star Project: alerts from the records</title>
 <id>tag:polar-star,2026:watch</id>
-<updated>2026-12-22T00:00:00Z</updated>
+<updated>2026-12-29T00:00:00Z</updated>
 <link rel="alternate" href="./"/>
 <author><name>Polar Star Project</name></author>
 <entry>
@@ -10,7 +10,7 @@
 <id>tag:polar-star,2026:watch/ice-detention-stats/2026-10-09</id>
 <updated>2026-10-09T00:00:00Z</updated>
 <link href="./"/>
-<summary>ICE's last detention statistics file is dated July 20, 2026: 154 days with no new file when ICE's page was checked on December 21, 2026. Congress asked for this file every two weeks, so about 11 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
+<summary>ICE's last detention statistics file is dated July 20, 2026: 161 days with no new file when ICE's page was checked on December 28, 2026. Congress asked for this file every two weeks, so about 11 updates have been missed. The requirement was added in the fiscal 2020 DHS appropriations law; reporting has noted debate over whether it still binds ICE.</summary>
 </entry>
 <entry>
 <title>Share of people in ICE detention held more than a year</title>
@@ -123,6 +123,13 @@
 <updated>2026-10-09T00:00:00Z</updated>
 <link href="./"/>
 <summary>54 of the 281 people held here on August 6, 2026 had been in ICE detention more than a year (19%), against 6.3% of everyone held. At the national share, a count this high would come up by chance less than once in 100. Long stays often come from cases still in court or on appeal; the records do not say which.</summary>
+</entry>
+<entry>
+<title>Lawsuit, Los Angeles, CA (2025-06-30)</title>
+<id>tag:polar-star,2026:dispute/eb9f414592/2026-12-28</id>
+<updated>2026-12-28T00:00:00Z</updated>
+<link href="./#disp"/>
+<summary>The Justice Department sued Los Angeles over its ordinance barring the use of city resources for federal immigration enforcement (United States v. City of Los Angeles, C.D. Cal.). Latest on record (2026-12-28): From the court's docket: Judgment Source: https://www.justice.gov/opa/pr/justice-department-files-lawsuit-against-sanctuary-city-policies-los-angeles-california</summary>
 </entry>
 <entry>
 <title>Lawsuit, New York City, NY (2025-07-24)</title>
@@ -305,13 +312,6 @@
 <updated>2026-06-22T00:00:00Z</updated>
 <link href="./#disp"/>
 <summary>The Justice Department served grand jury subpoenas on Minnesota state, city and county officials in an investigation of alleged obstruction of immigration enforcement during Operation Metro Surge. Latest on record (2026-06-22): The federal court in Minnesota quashed the subpoenas. Source: https://ag.state.mn.us/Office/Communications/2026/06/22_Metro-Surge-Subpoenas.asp</summary>
-</entry>
-<entry>
-<title>Lawsuit, Los Angeles, CA (2025-06-30)</title>
-<id>tag:polar-star,2026:dispute/eb9f414592/2026-06-20</id>
-<updated>2026-06-20T00:00:00Z</updated>
-<link href="./#disp"/>
-<summary>The Justice Department sued Los Angeles over its ordinance barring the use of city resources for federal immigration enforcement (United States v. City of Los Angeles, C.D. Cal.). Latest on record (2026-06-20): The court granted the city's motion to dismiss. Source: https://www.justice.gov/opa/pr/justice-department-files-lawsuit-against-sanctuary-city-policies-los-angeles-california</summary>
 </entry>
 <entry>
 <title>Lawsuit, Romulus, MI (2026-03-24)</title>

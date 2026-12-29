@@ -1,13 +1,13 @@
 {
- "started": "2026-12-21T20:19:04+00:00",
+ "started": "2026-12-28T21:34:05+00:00",
  "steps": {
   "flights": "ok"
  },
  "minutes": {
-  "flights": 153.2
+  "flights": 203.0
  },
  "errors": {},
- "earlier_run_started": "2026-12-15T08:45:26+00:00",
- "finished": "2026-12-21T22:52:16+00:00",
+ "earlier_run_started": "2026-12-21T20:19:04+00:00",
+ "finished": "2026-12-29T00:57:03+00:00",
  "page_rebuilt": false
 }

@@ -1,0 +1,9 @@
+date,registration,hex,aircraft_type,callsign,departed_utc,arrived_utc,origin,origin_country,origin_certain,dest,dest_country,dest_certain,kind,basis
+2026-11-30,N630VA,a83f98,A320,NASH22,00:17,06:11,TAM,MX,False,AEX,US,True,international,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-30,N630VA,a83f98,A320,GXA155,14:58,16:43,AEX,US,True,MIA,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-30,N276GX,a2bd72,A320,GXA157,00:00,00:43,TIX,US,False,OPF,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-30,N276GX,a2bd72,A320,NASH53,12:37,13:30,OPF,US,True,JAX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-30,N276GX,a2bd72,A320,NASH53,15:29,21:22,JAX,US,True,AEX,US,True,domestic,"contractor aircraft; day includes AEX (Alexandria, LA)"
+2026-11-30,N837VA,ab7437,A320,NASH53,00:21,02:43,HRL,US,False,OPF,US,True,domestic,"contractor aircraft; day includes HRL (Harlingen, TX)"
+2026-11-30,N837VA,ab7437,A320,GXA200,16:18,16:58,MIA,US,True,GGT,BS,False,international,"contractor aircraft; day includes HRL (Harlingen, TX)"
+2026-11-30,N837VA,ab7437,A320,GXA201,23:40,23:59,GGT,BS,False,MAY,BS,False,international,"contractor aircraft; day includes HRL (Harlingen, TX)"
