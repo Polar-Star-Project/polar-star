@@ -1,5 +1,5 @@
 {
- "started": "2026-12-29T02:32:28+00:00",
+ "started": "2026-12-30T09:15:28+00:00",
  "steps": {
   "flights": "ok",
   "disputes": "ok",
@@ -107,7 +107,7 @@
  "errors": {
   "flights": "2026-11-08: 163 contractor legs read, 1 kept on an ICE pattern, 1 aircraft / 2026-11-09: 180 contractor legs read, 9 kept on an ICE pattern, 4 aircraft / stopped after 60 minutes"
  },
- "earlier_run_started": "2026-12-28T21:34:05+00:00",
- "finished": "2026-12-29T02:35:15+00:00",
+ "earlier_run_started": "2026-12-30T09:14:41+00:00",
+ "finished": "2026-12-30T09:18:16+00:00",
  "page_rebuilt": true
 }

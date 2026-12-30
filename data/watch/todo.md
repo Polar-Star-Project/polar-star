@@ -1,6 +1,6 @@
-# Weekly to-do, 2026-12-29
+# Weekly to-do, 2026-12-30
 
-50 items. Nothing here changes the page by itself.
+52 items. Nothing here changes the page by itself.
 
 ## Disputes whose docket has filings the weekly step could not read yet (no docket text on CourtListener; they are retried each week) (3)
 
@@ -28,9 +28,9 @@
 
 ## Help lines checked by hand that need checking again (3)
 
-- `dril`: expired 15 days ago — check again on https://www.ice.gov/enforcementconcerns and update the date in hotlines_manual.csv
-- `ciam`: expired 15 days ago — check again on https://embamex.sre.gob.mx/eua/index.php/en/telefonos-utiles and update the date in hotlines_manual.csv
-- `hn`: expired 23 days ago — check again on https://sreci.gob.hn/ and update the date in hotlines_manual.csv
+- `dril`: expired 16 days ago — check again on https://www.ice.gov/enforcementconcerns and update the date in hotlines_manual.csv
+- `ciam`: expired 16 days ago — check again on https://embamex.sre.gob.mx/eua/index.php/en/telefonos-utiles and update the date in hotlines_manual.csv
+- `hn`: expired 24 days ago — check again on https://sreci.gob.hn/ and update the date in hotlines_manual.csv
 
 ## Help lines hidden this week (not confirmed, no check by hand) (4)
 
@@ -59,16 +59,18 @@
 - Pima Monthly Meeting Migration Action Committee (Bond Fund for Immigrants): fetch failed: website unreachable
 - New Sanctuary Movement of Philadelphia (Community Fund for Bond and Legal Support): fetch failed: website unreachable
 
-## Sources older than they should be (8)
+## Sources older than they should be (10)
 
-- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 162 days; nothing newer posted, checked 2026-12-28)
-- Flights (2026-11-30, 29 days)
-- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 162 days; nothing newer posted, checked 2026-12-28)
-- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1186 days; nothing newer posted, checked 2026-12-28)
-- Records that stopped being published (checked by hand) (2026-10-08, 82 days)
-- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 162 days; nothing newer posted, checked 2026-12-28)
-- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 116 days)
-- Removals from detention by destination country (ICE detention records) (2026-07-31, 151 days; nothing newer posted, checked 2026-12-28)
+- Contract type, guaranteed beds and inspection rating per facility (2026-07-20, 163 days; nothing newer posted, checked 2026-12-28)
+- Flights (2026-11-30, 30 days)
+- Members' statements about visits and refusals (2026-12-08, 22 days)
+- Population, solitary confinement and contract terms per facility (ICE detention statistics workbooks) (2026-07-20, 163 days; nothing newer posted, checked 2026-12-28)
+- Removals, returns and expulsions by fiscal year (yearbook table 39) (2023-09-30, 1187 days; nothing newer posted, checked 2026-12-28)
+- Records that stopped being published (checked by hand) (2026-10-08, 83 days)
+- Alternatives to detention, book-ins, removals, length of stay, bond, segregation reasons, parents of US citizens and TPS countries (ICE detention statistics) (2026-07-20, 163 days; nothing newer posted, checked 2026-12-28)
+- ICE detainers sent to jails and prisons (ICE records released to the Deportation Data Project) (2026-09-04, 117 days)
+- Removals from detention by destination country (ICE detention records) (2026-07-31, 152 days; nothing newer posted, checked 2026-12-28)
+- Registered foreign agents and the foreign principals they work for (2026-12-08, 22 days)
 
 ## Court dockets not found yet (they are retried each week) (6)
 
